@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "necrobinder-osty-summon-mid",
+  "character": "necrobinder",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_NECROBINDER:0:2",
+    "STRIKE_NECROBINDER:0:3",
+    "STRIKE_NECROBINDER:0:2",
+    "BODYGUARD:0:1",
+    "SPUR:0:1",
+    "UNLEASH:1:1",
+    "DEFEND_NECROBINDER:0:1",
+    "DEFEND_NECROBINDER:0:3",
+    "DEFEND_NECROBINDER:0:4",
+    "UNLEASH:0:1",
+    "FETCH:0:1",
+    "AFTERLIFE:0:1",
+    "STRIKE_NECROBINDER:0:1",
+    "SACRIFICE:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_NECROBINDER:0:2",
+      "DEFEND_NECROBINDER:0:3",
+      "BODYGUARD:0:1",
+      "DEFEND_NECROBINDER:0:4",
+      "UNLEASH:0:1",
+      "UNLEASH:1:1",
+      "STRIKE_NECROBINDER:0:3",
+      "DEFEND_NECROBINDER:0:2",
+      "SPUR:0:1",
+      "DEFEND_NECROBINDER:0:1"
+    ],
+    [
+      "UNLEASH:1:1",
+      "FETCH:0:1",
+      "STRIKE_NECROBINDER:0:2",
+      "STRIKE_NECROBINDER:0:1",
+      "UNLEASH:0:1",
+      "SACRIFICE:0:1",
+      "DEFEND_NECROBINDER:0:3",
+      "DEFEND_NECROBINDER:0:4",
+      "BODYGUARD:0:1",
+      "STRIKE_NECROBINDER:0:3"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "SPUR:0:1"
+      },
+      {
+        "card": "BODYGUARD:0:1"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:2"
+      }
+    ],
+    [
+      {
+        "card": "UNLEASH:1:1",
+        "target": "B"
+      },
+      {
+        "card": "UNLEASH:0:1",
+        "target": "B"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:1"
+      }
+    ],
+    [
+      {
+        "card": "AFTERLIFE:0:1"
+      },
+      {
+        "card": "FETCH:0:1",
+        "target": "C"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:3"
+      },
+      {
+        "card": "STRIKE_NECROBINDER:0:1",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "SACRIFICE:0:1"
+      },
+      {
+        "card": "BODYGUARD:0:1"
+      },
+      {
+        "card": "UNLEASH:0:1",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "FETCH:0:1",
+        "target": "C"
+      },
+      {
+        "card": "UNLEASH:1:1",
+        "target": "C"
+      },
+      {
+        "card": "SPUR:0:1"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:2"
+      }
+    ]
+  ]
+}

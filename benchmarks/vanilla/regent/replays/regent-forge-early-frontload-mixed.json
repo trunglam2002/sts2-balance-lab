@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-forge-early",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "frontload",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_REGENT:0:1",
+    "STRIKE_REGENT:0:3",
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:4",
+    "WROUGHT_IN_WAR:0:1",
+    "REFINE_BLADE:0:1",
+    "STRIKE_REGENT:0:4",
+    "DEFEND_REGENT:0:2",
+    "DEFEND_REGENT:0:3",
+    "FALLING_STAR:0:1",
+    "VENERATE:0:1",
+    "STRIKE_REGENT:0:1",
+    "BULWARK:0:1"
+  ],
+  "reshuffles": [],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "REFINE_BLADE:0:1"
+      },
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "A"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      }
+    ]
+  ]
+}

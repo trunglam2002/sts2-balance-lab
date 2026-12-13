@@ -1,0 +1,3215 @@
+[
+  {
+    "name": "Abundance",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "ABUNDANCE",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Apotheosis",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust",
+      "Innate"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "APOTHEOSIS",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Apparition",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Intangible",
+        "amount": 1,
+        "power_key": "Intangible"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust",
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "IntangiblePower": 1,
+      "Intangible": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "APPARITION",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "remove_ethereal": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Ascender's Bane",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal",
+      "Unplayable",
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "ASCENDERS_BANE",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bad Luck",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 13,
+    "keywords": [
+      "Unplayable",
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BAD_LUCK",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Beckon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 6,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BECKON",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Brightest Flame",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "MaxHp": 2,
+      "Energy": 2,
+      "Cards": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BRIGHTEST_FLAME",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Burn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": 2,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BURN",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Byrd Swoop",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 14,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 14
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BYRD_SWOOP",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Byrdonis Egg",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "quest",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BYRDONIS_EGG",
+    "type": "Quest",
+    "rarity": "Quest",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Caltrops",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Thorns",
+        "amount": 3,
+        "power_key": "Thorns"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "ThornsPower": 3,
+      "Thorns": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CALTROPS",
+    "type": "Power",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "thornspower": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Clash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 14,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 14
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CLASH",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Clumsy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal",
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CLUMSY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Curse of the Bell",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable",
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CURSE_OF_THE_BELL",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dazed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal",
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DAZED",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Debris",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEBRIS",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Debt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Gold": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEBT",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Decay",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": 2,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DECAY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Disintegration",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Disintegration",
+        "amount": 6,
+        "power_key": "Disintegration"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DisintegrationPower": 6,
+      "Disintegration": 6
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "DISINTEGRATION",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Distraction",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DISTRACTION",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Doubt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Weak",
+        "amount": 1,
+        "power_key": "Weak"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "WeakPower": 1,
+      "Weak": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DOUBT",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dowsing",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "quest",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "ABUNDANCE"
+    ],
+    "vars": {
+      "Rooms": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DOWSING",
+    "type": "Quest",
+    "rarity": "Quest",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dual Wield",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DUAL_WIELD",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Enlightenment",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ENLIGHTENMENT",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "description_changed": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Enthralled",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ENTHRALLED",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Entrench",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ENTRENCH",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Exterminate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "event",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": 4,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 3,
+      "Repeat": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "EXTERMINATE",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Feeding Frenzy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 5,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthPower": 5,
+      "Strength": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FEEDING_FRENZY",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strength": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Folly",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Innate",
+      "Ethereal",
+      "Unplayable",
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FOLLY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Frantic Escape",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "FRANTIC_ESCAPE",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Fuel",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FUEL",
+    "type": "Skill",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Giant Rock",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "token",
+    "damage": 20,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 20
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "GIANT_ROCK",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Greed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable",
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "GREED",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Guilty",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Combats": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "GUILTY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Hello World",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HELLO_WORLD",
+    "type": "Power",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_innate": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Infection",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INFECTION",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Injury",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INJURY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Lantern Key",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "quest",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "gloryActIndex": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "LANTERN_KEY",
+    "type": "Quest",
+    "rarity": "Quest",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Luminesce",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust",
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "LUMINESCE",
+    "type": "Skill",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Mad Science",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 12,
+    "block": 8,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "SappingWeak": 2,
+      "SappingVulnerable": 2,
+      "ViolenceHits": 3,
+      "ChokingDamage": 6,
+      "EnergizedEnergy": 2,
+      "WisdomCards": 3,
+      "ExpertiseStrength": 2,
+      "ExpertiseDexterity": 2,
+      "CuriousReduction": 1,
+      "Damage": 12,
+      "Block": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": {
+      "attack": {
+        "type": "Attack",
+        "description": "UNKNOWN",
+        "damage": 12,
+        "riders": [
+          {
+            "id": "SAPPING",
+            "name": "Sapping",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "VIOLENCE",
+            "name": "Violence",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "CHOKING",
+            "name": "Choking",
+            "description": "UNKNOWN"
+          }
+        ]
+      },
+      "skill": {
+        "type": "Skill",
+        "description": "UNKNOWN",
+        "block": 8,
+        "riders": [
+          {
+            "id": "ENERGIZED",
+            "name": "Energized",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "WISDOM",
+            "name": "Wisdom",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "CHAOS",
+            "name": "Chaos",
+            "description": "UNKNOWN"
+          }
+        ]
+      },
+      "power": {
+        "type": "Power",
+        "description": "UNKNOWN",
+        "riders": [
+          {
+            "id": "EXPERTISE",
+            "name": "Expertise",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "CURIOUS",
+            "name": "Curious",
+            "description": "UNKNOWN"
+          },
+          {
+            "id": "IMPROVEMENT",
+            "name": "Improvement",
+            "description": "UNKNOWN"
+          }
+        ]
+      }
+    },
+    "id": "MAD_SCIENCE",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_innate": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Maul",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Increase": 2,
+      "Damage": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MAUL",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1",
+        "increase": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Metamorphosis",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "METAMORPHOSIS",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Mind Rot",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Mind Rot",
+        "amount": 1,
+        "power_key": "MindRot"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "MindRotPower": 1,
+      "MindRot": 1
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "MIND_ROT",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Minion Dive Bomb",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "token",
+    "damage": 13,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": [
+      "Minion"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MINION_DIVE_BOMB",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Minion Sacrifice",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": 7,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": [
+      "Minion"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MINION_SACRIFICE",
+    "type": "Skill",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Minion Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "token",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": [
+      "Strike",
+      "Minion"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 6,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MINION_STRIKE",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Neow's Fury",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "Cards": 2
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "NEOWS_FURY",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Normality",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 3,
+      "numOfCardsPerTurn": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "NORMALITY",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Outmaneuver",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "OUTMANEUVER",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Peck",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 2,
+    "block": "UNKNOWN",
+    "hit_count": 3,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 2,
+      "Repeat": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PECK",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "repeat": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Poor Sleep",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain",
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "POOR_SLEEP",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rebound",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REBOUND",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Regret",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REGRET",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Relax",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": 16,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 16,
+      "Cards": 2,
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RELAX",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2",
+        "cards": "+1",
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rip and Tear",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "RandomEnemy",
+    "color": "event",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RIP_AND_TEAR",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Shame",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Frail": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SHAME",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Shiv",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "token",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": [
+      "Shiv"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SHIV",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Slimed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SLIMED",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sloth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Sloth",
+        "amount": 3,
+        "power_key": "Sloth"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "SlothPower": 3,
+      "Sloth": 3
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "SLOTH",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Soot",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "SOOT",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Soul",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SOUL",
+    "type": "Skill",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sovereign Blade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "token",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": 1,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "CalculationBase": 0,
+      "CalculationExtra": 1,
+      "Repeat": 1,
+      "baseDamage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SOVEREIGN_BLADE",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Spoils Map",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "quest",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Gold": 600
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SPOILS_MAP",
+    "type": "Quest",
+    "rarity": "Quest",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Spore Mind",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SPORE_MIND",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Squash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 2,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "VulnerablePower": 2,
+      "Vulnerable": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SQUASH",
+    "type": "Attack",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Stack",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": 0,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 0,
+      "CalculationExtra": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STACK",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sweeping Gaze",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "RandomEnemy",
+    "color": "token",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust",
+      "Ethereal"
+    ],
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 10,
+      "Damage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SWEEPING_GAZE",
+    "type": "Attack",
+    "rarity": "Token",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Toric Toughness",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Turns": 2,
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TORIC_TOUGHNESS",
+    "type": "Skill",
+    "rarity": "Event",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Toxic",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TOXIC",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Void",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal",
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "VOID",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Waste Away",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "token",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Waste Away",
+        "amount": 1,
+        "power_key": "WasteAway"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "WasteAwayPower": 1,
+      "WasteAway": 1
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "WASTE_AWAY",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Whistle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "event",
+    "damage": 33,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 33
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WHISTLE",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+11"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Wish",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "event",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WISH",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Wither",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WITHER",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Wound",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "status",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WOUND",
+    "type": "Status",
+    "rarity": "Status",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Writhe",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "None",
+    "color": "curse",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Innate",
+      "Unplayable"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WRITHE",
+    "type": "Curse",
+    "rarity": "Curse",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": "UNKNOWN"
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "BLACK_BLOOD",
+    "name": "Black Blood",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "ironclad",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BRIMSTONE",
+    "name": "Brimstone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BURNING_BLOOD",
+    "name": "Burning Blood",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "ironclad",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CHARONS_ASHES",
+    "name": "Charon's Ashes",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DEMON_TONGUE",
+    "name": "Demon Tongue",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAPER_PHROG",
+    "name": "Paper Phrog",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RED_SKULL",
+    "name": "Red Skull",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RUINED_HELMET",
+    "name": "Ruined Helmet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SELF_FORMING_CLAY",
+    "name": "Self-Forming Clay",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "ironclad",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  }
+]

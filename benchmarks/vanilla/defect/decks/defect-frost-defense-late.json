@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-frost-defense-late",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "frost-defense",
+  "stage": "late",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "COLD_SNAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "COOLHEADED",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "GLACIER",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFRAGMENT",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "CAPACITOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SWEEPING_BEAM",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "CAPACITOR",
+    "COLD_SNAP",
+    "COOLHEADED",
+    "DEFRAGMENT",
+    "GLACIER",
+    "SWEEPING_BEAM"
+  ],
+  "gameplay_strategy": "Build Frost before enemy attacks and Evoke it when facing heavy hits.",
+  "trade_offs": "Frost occupies slots that could produce damage. Block may expire before use.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "COLD_SNAP": 1,
+      "COOLHEADED": 1,
+      "GLACIER": 2,
+      "DEFRAGMENT": 1,
+      "CAPACITOR": 1,
+      "SWEEPING_BEAM": 1
+    },
+    "removed": {
+      "STRIKE_DEFECT": 2
+    },
+    "added_by_rarity": {
+      "Common": 3,
+      "Uncommon": 3,
+      "Rare": 1
+    },
+    "upgrade_budget": 2,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

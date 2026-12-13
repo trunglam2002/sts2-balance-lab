@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "strength-late",
+  "archetype": "strength",
+  "stage": "late",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "ordinary_reference",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "INFLAME",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "TWIN_STRIKE",
+      "count": 2,
+      "upgrade": 1
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "THUNDERCLAP",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "UPPERCUT",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "SHRUG_IT_OFF",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "DEMON_FORM",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "POMMEL_STRIKE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "INFLAME",
+    "TWIN_STRIKE",
+    "DEMON_FORM"
+  ],
+  "support_cards": [
+    "BASH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "POMMEL_STRIKE",
+    "SHRUG_IT_OFF",
+    "STRIKE_IRONCLAD",
+    "THUNDERCLAP",
+    "UPPERCUT"
+  ],
+  "gameplay_strategy": "Set up Inflame or Demon Form, then land Twin Strike after Bash or Uppercut.",
+  "setup_requirements": "A Strength power and enough attacks to exploit it. Demon Form needs a full turn before payoff.",
+  "trade_offs": "Power setup competes with immediate damage and Block. Multi-hit pays off when Strength is online.",
+  "acquisition_assumptions": {
+    "added": {
+      "INFLAME": 1,
+      "TWIN_STRIKE": 2,
+      "IRON_WAVE": 1,
+      "THUNDERCLAP": 1,
+      "UPPERCUT": 1,
+      "SHRUG_IT_OFF": 1,
+      "DEMON_FORM": 1,
+      "POMMEL_STRIKE": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 3
+    },
+    "upgrade_budget": 8,
+    "added_by_rarity": {
+      "Common": 6,
+      "Uncommon": 2,
+      "Rare": 1
+    },
+    "note": "Assume these rewards, removals and upgrades are obtained by this stage.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "silent-discard-sly-early",
+  "character": "silent",
+  "tier": "A",
+  "scenario": "scaling",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "STRIKE_SILENT:0:5",
+    "SURVIVOR:0:1",
+    "STRIKE_SILENT:0:2",
+    "STRIKE_SILENT:0:3",
+    "MEMENTO_MORI:0:1",
+    "STRIKE_SILENT:0:4",
+    "REFLEX:0:1",
+    "DEFEND_SILENT:0:3",
+    "DEFEND_SILENT:0:1",
+    "DEFEND_SILENT:0:2",
+    "DEFEND_SILENT:0:4",
+    "NEUTRALIZE:0:1",
+    "DEFEND_SILENT:0:5",
+    "STRIKE_SILENT:0:1",
+    "PREPARED:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_SILENT:0:1",
+      "DEFEND_SILENT:0:4",
+      "DEFEND_SILENT:0:1",
+      "STRIKE_SILENT:0:2",
+      "REFLEX:0:1",
+      "NEUTRALIZE:0:1",
+      "STRIKE_SILENT:0:5",
+      "DEFEND_SILENT:0:5",
+      "DEFEND_SILENT:0:3",
+      "MEMENTO_MORI:0:1",
+      "DEFEND_SILENT:0:2",
+      "STRIKE_SILENT:0:4",
+      "STRIKE_SILENT:0:3",
+      "SURVIVOR:0:1"
+    ],
+    [
+      "DEFEND_SILENT:0:5",
+      "DEFEND_SILENT:0:2",
+      "DEFEND_SILENT:0:4",
+      "MEMENTO_MORI:0:1",
+      "REFLEX:0:1",
+      "STRIKE_SILENT:0:5",
+      "NEUTRALIZE:0:1",
+      "STRIKE_SILENT:0:2",
+      "STRIKE_SILENT:0:1",
+      "DEFEND_SILENT:0:3",
+      "DEFEND_SILENT:0:1",
+      "PREPARED:0:1",
+      "STRIKE_SILENT:0:4"
+    ],
+    [
+      "DEFEND_SILENT:0:3",
+      "STRIKE_SILENT:0:3",
+      "DEFEND_SILENT:0:2",
+      "MEMENTO_MORI:0:1",
+      "SURVIVOR:0:1",
+      "DEFEND_SILENT:0:5",
+      "STRIKE_SILENT:0:2",
+      "STRIKE_SILENT:0:5",
+      "NEUTRALIZE:0:1",
+      "REFLEX:0:1",
+      "DEFEND_SILENT:0:4"
+    ],
+    [
+      "MEMENTO_MORI:0:1",
+      "PREPARED:0:1",
+      "STRIKE_SILENT:0:3",
+      "DEFEND_SILENT:0:3",
+      "DEFEND_SILENT:0:5",
+      "STRIKE_SILENT:0:4",
+      "DEFEND_SILENT:0:4",
+      "SURVIVOR:0:1",
+      "REFLEX:0:1",
+      "NEUTRALIZE:0:1",
+      "DEFEND_SILENT:0:2",
+      "STRIKE_SILENT:0:2",
+      "STRIKE_SILENT:0:1",
+      "STRIKE_SILENT:0:5",
+      "DEFEND_SILENT:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "discard",
+      "value": "REFLEX:0:1"
+    },
+    {
+      "kind": "discard",
+      "value": "REFLEX:0:1"
+    },
+    {
+      "kind": "discard",
+      "value": "STRIKE_SILENT:0:3"
+    },
+    {
+      "kind": "discard",
+      "value": "STRIKE_SILENT:0:1"
+    },
+    {
+      "kind": "discard",
+      "value": "STRIKE_SILENT:0:3"
+    },
+    {
+      "kind": "discard",
+      "value": "STRIKE_SILENT:0:3"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "SURVIVOR:0:1"
+      },
+      {
+        "card": "MEMENTO_MORI:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:5",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:2"
+      },
+      {
+        "card": "NEUTRALIZE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:4"
+      },
+      {
+        "card": "PREPARED:0:1"
+      },
+      {
+        "card": "NEUTRALIZE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:5"
+      },
+      {
+        "card": "MEMENTO_MORI:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_SILENT:0:3"
+      }
+    ],
+    [
+      {
+        "card": "SURVIVOR:0:1"
+      }
+    ],
+    [
+      {
+        "card": "NEUTRALIZE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "MEMENTO_MORI:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:5",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:3"
+      },
+      {
+        "card": "PREPARED:0:1"
+      },
+      {
+        "card": "STRIKE_SILENT:0:4",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_SILENT:0:1"
+      }
+    ],
+    [
+      {
+        "card": "SURVIVOR:0:1"
+      },
+      {
+        "card": "MEMENTO_MORI:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:4"
+      },
+      {
+        "card": "NEUTRALIZE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:2",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:5",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_SILENT:0:3"
+      },
+      {
+        "card": "PREPARED:0:1"
+      },
+      {
+        "card": "MEMENTO_MORI:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_SILENT:0:5"
+      }
+    ]
+  ]
+}

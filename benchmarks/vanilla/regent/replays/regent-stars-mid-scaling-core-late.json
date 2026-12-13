@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-stars-mid",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "scaling",
+  "draw": "core-late",
+  "strategy": "package-policy",
+  "seed": 6042,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:4",
+    "DEFEND_REGENT:0:2",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:1",
+    "FALLING_STAR:0:1",
+    "VENERATE:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:3",
+    "COMET:0:1",
+    "GATHER_LIGHT:0:1",
+    "GATHER_LIGHT:0:2",
+    "SOLAR_STRIKE:1:1",
+    "ASTRAL_PULSE:1:1"
+  ],
+  "reshuffles": [
+    [
+      "DEFEND_REGENT:0:4",
+      "DEFEND_REGENT:0:3",
+      "DEFEND_REGENT:0:2",
+      "FALLING_STAR:0:1",
+      "STRIKE_REGENT:0:1",
+      "DEFEND_REGENT:0:1",
+      "STRIKE_REGENT:0:3",
+      "STRIKE_REGENT:0:2",
+      "COMET:0:1",
+      "VENERATE:0:1"
+    ],
+    [
+      "SOLAR_STRIKE:1:1",
+      "ASTRAL_PULSE:1:1",
+      "DEFEND_REGENT:0:1",
+      "DEFEND_REGENT:0:3",
+      "FALLING_STAR:0:1",
+      "GATHER_LIGHT:0:2",
+      "DEFEND_REGENT:0:2",
+      "STRIKE_REGENT:0:1",
+      "DEFEND_REGENT:0:4",
+      "GATHER_LIGHT:0:1"
+    ],
+    [
+      "STRIKE_REGENT:0:3",
+      "SOLAR_STRIKE:1:1",
+      "COMET:0:1",
+      "FALLING_STAR:0:1",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:1",
+      "GATHER_LIGHT:0:2",
+      "VENERATE:0:1",
+      "ASTRAL_PULSE:1:1",
+      "DEFEND_REGENT:0:3"
+    ],
+    [
+      "DEFEND_REGENT:0:1",
+      "DEFEND_REGENT:0:4",
+      "COMET:0:1",
+      "STRIKE_REGENT:0:2",
+      "STRIKE_REGENT:0:3",
+      "FALLING_STAR:0:1",
+      "SOLAR_STRIKE:1:1",
+      "DEFEND_REGENT:0:2",
+      "STRIKE_REGENT:0:1",
+      "GATHER_LIGHT:0:1"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "VENERATE:0:1"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "ASTRAL_PULSE:1:1"
+      },
+      {
+        "card": "SOLAR_STRIKE:1:1",
+        "target": "A"
+      },
+      {
+        "card": "GATHER_LIGHT:0:2"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SOLAR_STRIKE:1:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "ASTRAL_PULSE:1:1"
+      },
+      {
+        "card": "GATHER_LIGHT:0:2"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SOLAR_STRIKE:1:1",
+        "target": "A"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:1"
+      },
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:2"
+      },
+      {
+        "card": "VENERATE:0:1"
+      },
+      {
+        "card": "ASTRAL_PULSE:1:1"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_REGENT:0:4"
+      },
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      }
+    ]
+  ]
+}

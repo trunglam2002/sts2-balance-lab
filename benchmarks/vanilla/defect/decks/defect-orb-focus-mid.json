@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-orb-focus-mid",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "orb-focus",
+  "stage": "mid",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 3,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BALL_LIGHTNING",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BALL_LIGHTNING",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFRAGMENT",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "CAPACITOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SWEEPING_BEAM",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "BALL_LIGHTNING",
+    "CAPACITOR",
+    "DEFRAGMENT",
+    "SWEEPING_BEAM"
+  ],
+  "gameplay_strategy": "Set up Focus and slots, then cycle Lightning and time Dualcast.",
+  "trade_offs": "Extra slots sustain passive output and delay overflow Evokes. Lightning targets are stipulated replay draws.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "BALL_LIGHTNING": 2,
+      "DEFRAGMENT": 1,
+      "CAPACITOR": 1,
+      "SWEEPING_BEAM": 1
+    },
+    "removed": {
+      "STRIKE_DEFECT": 1
+    },
+    "added_by_rarity": {
+      "Common": 3,
+      "Rare": 1,
+      "Uncommon": 1
+    },
+    "upgrade_budget": 2,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

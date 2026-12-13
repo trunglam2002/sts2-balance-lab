@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "silent-draw-burst-early",
+  "character": "silent",
+  "tier": "A",
+  "archetype": "draw-burst",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "NEUTRALIZE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SURVIVOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BACKFLIP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "PREDATOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DAGGER_SPRAY",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "BACKFLIP",
+    "DAGGER_SPRAY",
+    "PREDATOR"
+  ],
+  "gameplay_strategy": "Use Predator for next-turn tempo and extra draws after Speedster.",
+  "trade_offs": "Speedster excludes normal opening draws. Draw and setup can compete for Energy.",
+  "starting_relic": "RING_OF_THE_SNAKE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "BACKFLIP": 1,
+      "PREDATOR": 1,
+      "DAGGER_SPRAY": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Common": 3
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

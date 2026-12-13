@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "silent-discard-sly-mid",
+  "character": "silent",
+  "tier": "A",
+  "archetype": "discard-sly",
+  "stage": "mid",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_SILENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "NEUTRALIZE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SURVIVOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "PREPARED",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "ACROBATICS",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "REFLEX",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "TACTICIAN",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "MEMENTO_MORI",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "ACROBATICS",
+    "MEMENTO_MORI",
+    "PREPARED",
+    "REFLEX",
+    "TACTICIAN"
+  ],
+  "gameplay_strategy": "Choose Sly cards for discard, collect free draw or Energy, then play Memento Mori.",
+  "trade_offs": "Draw order can strand three-Energy Sly payoffs without outlets.",
+  "starting_relic": "RING_OF_THE_SNAKE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "PREPARED": 1,
+      "ACROBATICS": 1,
+      "REFLEX": 1,
+      "TACTICIAN": 1,
+      "MEMENTO_MORI": 1
+    },
+    "removed": {
+      "STRIKE_SILENT": 1
+    },
+    "added_by_rarity": {
+      "Common": 1,
+      "Uncommon": 4
+    },
+    "upgrade_budget": 1,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

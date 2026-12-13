@@ -1,0 +1,1496 @@
+[
+  {
+    "id": "AEONGLASS_BOSS",
+    "name": "Aeonglass",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "AEONGLASS",
+        "name": "Aeonglass"
+      }
+    ]
+  },
+  {
+    "id": "AXEBOTS_NORMAL",
+    "name": "Axebot",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "AXEBOT",
+        "name": "Axebot"
+      }
+    ]
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_EVENT_ENCOUNTER",
+    "name": "Battleworn Dummy Event Encounter",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": null
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_EVENT_V1_ENCOUNTER",
+    "name": "Battleworn Dummy",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "BATTLE_FRIEND_V1",
+        "name": "Battle Friend V1.0"
+      }
+    ]
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER",
+    "name": "Battleworn Dummy",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "BATTLE_FRIEND_V2",
+        "name": "Battle Friend V2.0"
+      }
+    ]
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER",
+    "name": "Battleworn Dummy",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "BATTLE_FRIEND_V3",
+        "name": "Battle Friend V3.0"
+      }
+    ]
+  },
+  {
+    "id": "BOWLBUGS_NORMAL",
+    "name": "Bowlbug Swarm",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Workers"
+    ],
+    "monsters": [
+      {
+        "id": "BOWLBUG_EGG",
+        "name": "Bowlbug (Egg)"
+      },
+      {
+        "id": "BOWLBUG_NECTAR",
+        "name": "Bowlbug (Nectar)"
+      },
+      {
+        "id": "BOWLBUG_ROCK",
+        "name": "Bowlbug (Rock)"
+      },
+      {
+        "id": "BOWLBUG_SILK",
+        "name": "Bowlbug (Silk)"
+      }
+    ]
+  },
+  {
+    "id": "BOWLBUGS_WEAK",
+    "name": "Bowlbugs",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Workers"
+    ],
+    "monsters": [
+      {
+        "id": "BOWLBUG_EGG",
+        "name": "Bowlbug (Egg)"
+      },
+      {
+        "id": "BOWLBUG_NECTAR",
+        "name": "Bowlbug (Nectar)"
+      },
+      {
+        "id": "BOWLBUG_ROCK",
+        "name": "Bowlbug (Rock)"
+      }
+    ]
+  },
+  {
+    "id": "BYGONE_EFFIGY_ELITE",
+    "name": "Bygone Effigy",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "BYGONE_EFFIGY",
+        "name": "Bygone Effigy"
+      }
+    ]
+  },
+  {
+    "id": "BYRDONIS_ELITE",
+    "name": "Byrdonis",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "BYRDONIS",
+        "name": "Byrdonis"
+      }
+    ]
+  },
+  {
+    "id": "CEREMONIAL_BEAST_BOSS",
+    "name": "Ceremonial Beast",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "CEREMONIAL_BEAST",
+        "name": "Ceremonial Beast"
+      }
+    ]
+  },
+  {
+    "id": "CHOMPERS_NORMAL",
+    "name": "An Automaton Pair",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Chomper"
+    ],
+    "monsters": [
+      {
+        "id": "CHOMPER",
+        "name": "Chomper"
+      }
+    ]
+  },
+  {
+    "id": "CONSTRUCT_MENAGERIE_NORMAL",
+    "name": "Construct Menagerie",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "CUBEX_CONSTRUCT",
+        "name": "Cubex Construct"
+      },
+      {
+        "id": "PUNCH_CONSTRUCT",
+        "name": "Punch Construct"
+      }
+    ]
+  },
+  {
+    "id": "CORPSE_SLUGS_NORMAL",
+    "name": "Many Corpse Slugs",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": [
+      "Slugs"
+    ],
+    "monsters": [
+      {
+        "id": "CORPSE_SLUG",
+        "name": "Corpse Slug"
+      }
+    ]
+  },
+  {
+    "id": "CORPSE_SLUGS_WEAK",
+    "name": "Corpse Slugs",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Underdocks",
+    "tags": [
+      "Slugs"
+    ],
+    "monsters": [
+      {
+        "id": "CORPSE_SLUG",
+        "name": "Corpse Slug"
+      }
+    ]
+  },
+  {
+    "id": "CUBEX_CONSTRUCT_NORMAL",
+    "name": "Cubex Construct",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "CUBEX_CONSTRUCT",
+        "name": "Cubex Construct"
+      }
+    ]
+  },
+  {
+    "id": "CULTISTS_NORMAL",
+    "name": "Cultists",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "CALCIFIED_CULTIST",
+        "name": "Calcified Cultist"
+      },
+      {
+        "id": "DAMP_CULTIST",
+        "name": "Damp Cultist"
+      }
+    ]
+  },
+  {
+    "id": "DECIMILLIPEDE_ELITE",
+    "name": "The Decimillipede",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "DECIMILLIPEDE_SEGMENT_BACK",
+        "name": "Decimillipede Segment Back"
+      },
+      {
+        "id": "DECIMILLIPEDE_SEGMENT_FRONT",
+        "name": "Decimillipede Segment Front"
+      },
+      {
+        "id": "DECIMILLIPEDE_SEGMENT_MIDDLE",
+        "name": "Decimillipede Segment Middle"
+      }
+    ]
+  },
+  {
+    "id": "DENSE_VEGETATION_EVENT_ENCOUNTER",
+    "name": "Wrigglers",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "WRIGGLER",
+        "name": "Wriggler"
+      }
+    ]
+  },
+  {
+    "id": "DEVOTED_SCULPTOR_WEAK",
+    "name": "Devoted Sculptor",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "DEVOTED_SCULPTOR",
+        "name": "Devoted Sculptor"
+      }
+    ]
+  },
+  {
+    "id": "ENTOMANCER_ELITE",
+    "name": "Entomancer",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "ENTOMANCER",
+        "name": "Entomancer"
+      }
+    ]
+  },
+  {
+    "id": "EXOSKELETONS_NORMAL",
+    "name": "Many Exoskeletons",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Exoskeletons"
+    ],
+    "monsters": [
+      {
+        "id": "EXOSKELETON",
+        "name": "Exoskeleton"
+      }
+    ]
+  },
+  {
+    "id": "EXOSKELETONS_WEAK",
+    "name": "Exoskeletons",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Exoskeletons"
+    ],
+    "monsters": [
+      {
+        "id": "EXOSKELETON",
+        "name": "Exoskeleton"
+      }
+    ]
+  },
+  {
+    "id": "FABRICATOR_NORMAL",
+    "name": "Fabricator",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "FABRICATOR",
+        "name": "Fabricator"
+      }
+    ]
+  },
+  {
+    "id": "FAKE_MERCHANT_EVENT_ENCOUNTER",
+    "name": "The Merchant???",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "FAKE_MERCHANT_MONSTER",
+        "name": "The Merchant???"
+      }
+    ]
+  },
+  {
+    "id": "FLYCONID_NORMAL",
+    "name": "Shroom and Slime",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Mushroom",
+      "Slimes"
+    ],
+    "monsters": [
+      {
+        "id": "FLYCONID",
+        "name": "Flyconid"
+      },
+      {
+        "id": "LEAF_SLIME_M",
+        "name": "Leaf Slime (M)"
+      },
+      {
+        "id": "TWIG_SLIME_M",
+        "name": "Twig Slime (M)"
+      }
+    ]
+  },
+  {
+    "id": "FOGMOG_NORMAL",
+    "name": "Fogmog",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "EYE_WITH_TEETH",
+        "name": "Eye with Teeth"
+      },
+      {
+        "id": "FOGMOG",
+        "name": "Fogmog"
+      }
+    ]
+  },
+  {
+    "id": "FOSSIL_STALKER_NORMAL",
+    "name": "Fossil Stalker",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "FOSSIL_STALKER",
+        "name": "Fossil Stalker"
+      }
+    ]
+  },
+  {
+    "id": "FROG_KNIGHT_NORMAL",
+    "name": "Frog Knight",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "FROG_KNIGHT",
+        "name": "Frog Knight"
+      }
+    ]
+  },
+  {
+    "id": "FUZZY_WURM_CRAWLER_WEAK",
+    "name": "Fuzzy Wurm Crawler",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Crawler"
+    ],
+    "monsters": [
+      {
+        "id": "FUZZY_WURM_CRAWLER",
+        "name": "Fuzzy Wurm Crawler"
+      }
+    ]
+  },
+  {
+    "id": "GLOBE_HEAD_NORMAL",
+    "name": "A Lone Globe Head",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "GLOBE_HEAD",
+        "name": "Globe Head"
+      }
+    ]
+  },
+  {
+    "id": "GREMLIN_MERC_NORMAL",
+    "name": "Two Gremlins in a Trenchcoat",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "FAT_GREMLIN",
+        "name": "Fat Gremlin"
+      },
+      {
+        "id": "GREMLIN_MERC",
+        "name": "Gremlin Merc"
+      },
+      {
+        "id": "SNEAKY_GREMLIN",
+        "name": "Sneaky Gremlin"
+      }
+    ]
+  },
+  {
+    "id": "HAUNTED_SHIP_NORMAL",
+    "name": "Haunted Ship",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "HAUNTED_SHIP",
+        "name": "Haunted Ship"
+      }
+    ]
+  },
+  {
+    "id": "HUNTER_KILLER_NORMAL",
+    "name": "Hunter Killer",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "HUNTER_KILLER",
+        "name": "Hunter Killer"
+      }
+    ]
+  },
+  {
+    "id": "INFESTED_PRISMS_ELITE",
+    "name": "Infested Prism",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "INFESTED_PRISM",
+        "name": "Infested Prism"
+      }
+    ]
+  },
+  {
+    "id": "INKLETS_NORMAL",
+    "name": "Inklets",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "INKLET",
+        "name": "Inklet"
+      }
+    ]
+  },
+  {
+    "id": "KAISER_CRAB_BOSS",
+    "name": "Kaiser Crab",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "CRUSHER",
+        "name": "Crusher"
+      },
+      {
+        "id": "ROCKET",
+        "name": "Rocket"
+      }
+    ]
+  },
+  {
+    "id": "KNIGHTS_ELITE",
+    "name": "Knight Gang",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": [
+      "Knights"
+    ],
+    "monsters": [
+      {
+        "id": "FLAIL_KNIGHT",
+        "name": "Flail Knight"
+      },
+      {
+        "id": "MAGI_KNIGHT",
+        "name": "Magi Knight"
+      },
+      {
+        "id": "SPECTRAL_KNIGHT",
+        "name": "Spectral Knight"
+      }
+    ]
+  },
+  {
+    "id": "KNOWLEDGE_DEMON_BOSS",
+    "name": "Knowledge Demon",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "KNOWLEDGE_DEMON",
+        "name": "Knowledge Demon"
+      }
+    ]
+  },
+  {
+    "id": "LAGAVULIN_MATRIARCH_BOSS",
+    "name": "Lagavulin Matriarch",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "LAGAVULIN_MATRIARCH",
+        "name": "Lagavulin Matriarch"
+      }
+    ]
+  },
+  {
+    "id": "LIVING_FOG_NORMAL",
+    "name": "Living Fog",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "GAS_BOMB",
+        "name": "Gas Bomb"
+      },
+      {
+        "id": "LIVING_FOG",
+        "name": "Living Fog"
+      }
+    ]
+  },
+  {
+    "id": "LOUSE_PROGENITOR_NORMAL",
+    "name": "Louse Progenitor",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "LOUSE_PROGENITOR",
+        "name": "Louse Progenitor"
+      }
+    ]
+  },
+  {
+    "id": "MAWLER_NORMAL",
+    "name": "Mawler",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "MAWLER",
+        "name": "Mawler"
+      }
+    ]
+  },
+  {
+    "id": "MECHA_KNIGHT_ELITE",
+    "name": "Mecha Knight",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "MECHA_KNIGHT",
+        "name": "Mecha Knight"
+      }
+    ]
+  },
+  {
+    "id": "MYSTERIOUS_KNIGHT_EVENT_ENCOUNTER",
+    "name": "Mysterious Knight",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "MYSTERIOUS_KNIGHT",
+        "name": "Mysterious Knight"
+      }
+    ]
+  },
+  {
+    "id": "MYTES_NORMAL",
+    "name": "Mass of Mytes",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "MYTE",
+        "name": "Myte"
+      }
+    ]
+  },
+  {
+    "id": "NIBBITS_NORMAL",
+    "name": "A Pair of Nibbits",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "NIBBIT",
+        "name": "Nibbit"
+      }
+    ]
+  },
+  {
+    "id": "NIBBITS_WEAK",
+    "name": "A Lone Nibbit",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Nibbit"
+    ],
+    "monsters": [
+      {
+        "id": "NIBBIT",
+        "name": "Nibbit"
+      }
+    ]
+  },
+  {
+    "id": "OVERGROWTH_CRAWLERS",
+    "name": "Overgrowth Crawlers",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Shrinker",
+      "Crawler"
+    ],
+    "monsters": [
+      {
+        "id": "FUZZY_WURM_CRAWLER",
+        "name": "Fuzzy Wurm Crawler"
+      },
+      {
+        "id": "SHRINKER_BEETLE",
+        "name": "Shrinker Beetle"
+      }
+    ]
+  },
+  {
+    "id": "OVICOPTER_NORMAL",
+    "name": "Ovicopter",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "OVICOPTER",
+        "name": "Ovicopter"
+      },
+      {
+        "id": "TOUGH_EGG",
+        "name": "Tough Egg"
+      }
+    ]
+  },
+  {
+    "id": "OWL_MAGISTRATE_NORMAL",
+    "name": "Owl Magistrate",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "OWL_MAGISTRATE",
+        "name": "Owl Magistrate"
+      }
+    ]
+  },
+  {
+    "id": "PHANTASMAL_GARDENERS_ELITE",
+    "name": "Phantasmal Gardeners",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "PHANTASMAL_GARDENER",
+        "name": "Phantasmal Gardener"
+      }
+    ]
+  },
+  {
+    "id": "PHROG_PARASITE_ELITE",
+    "name": "Phrog Parasite",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "PHROG_PARASITE",
+        "name": "Phrog Parasite"
+      },
+      {
+        "id": "WRIGGLER",
+        "name": "Wriggler"
+      }
+    ]
+  },
+  {
+    "id": "PUNCH_CONSTRUCT_NORMAL",
+    "name": "Punch Construct",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "PUNCH_CONSTRUCT",
+        "name": "Punch Construct"
+      }
+    ]
+  },
+  {
+    "id": "PUNCH_OFF_EVENT_ENCOUNTER",
+    "name": "Punch Constructs",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "PUNCH_CONSTRUCT",
+        "name": "Punch Construct"
+      }
+    ]
+  },
+  {
+    "id": "QUEEN_BOSS",
+    "name": "Queen",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "QUEEN",
+        "name": "Queen"
+      },
+      {
+        "id": "TORCH_HEAD_AMALGAM",
+        "name": "Torch Head Amalgam"
+      }
+    ]
+  },
+  {
+    "id": "RUBY_RAIDERS_NORMAL",
+    "name": "Ruby Raiders",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "ASSASSIN_RUBY_RAIDER",
+        "name": "Assassin Raider"
+      },
+      {
+        "id": "AXE_RUBY_RAIDER",
+        "name": "Axe Raider"
+      },
+      {
+        "id": "BRUTE_RUBY_RAIDER",
+        "name": "Brute Raider"
+      },
+      {
+        "id": "CROSSBOW_RUBY_RAIDER",
+        "name": "Crossbow Raider"
+      },
+      {
+        "id": "TRACKER_RUBY_RAIDER",
+        "name": "Tracker Raider"
+      }
+    ]
+  },
+  {
+    "id": "SCROLLS_OF_BITING_NORMAL",
+    "name": "Many Scrolls of Biting",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": [
+      "Scrolls"
+    ],
+    "monsters": [
+      {
+        "id": "SCROLL_OF_BITING",
+        "name": "Scroll of Biting"
+      }
+    ]
+  },
+  {
+    "id": "SCROLLS_OF_BITING_WEAK",
+    "name": "Scrolls of Biting",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 3 - Glory",
+    "tags": [
+      "Scrolls"
+    ],
+    "monsters": [
+      {
+        "id": "SCROLL_OF_BITING",
+        "name": "Scroll of Biting"
+      }
+    ]
+  },
+  {
+    "id": "SEAPUNK_NORMAL",
+    "name": "Underdocks Wildlife",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": [
+      "Seapunk"
+    ],
+    "monsters": [
+      {
+        "id": "CALCIFIED_CULTIST",
+        "name": "Calcified Cultist"
+      },
+      {
+        "id": "SEAPUNK",
+        "name": "Seapunk"
+      }
+    ]
+  },
+  {
+    "id": "SEAPUNK_WEAK",
+    "name": "Seapunk",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Underdocks",
+    "tags": [
+      "Seapunk"
+    ],
+    "monsters": [
+      {
+        "id": "SEAPUNK",
+        "name": "Seapunk"
+      }
+    ]
+  },
+  {
+    "id": "SEWER_CLAM_NORMAL",
+    "name": "Sewer Clam",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SEWER_CLAM",
+        "name": "Sewer Clam"
+      }
+    ]
+  },
+  {
+    "id": "SHRINKER_BEETLE_WEAK",
+    "name": "Shrinker Beetle",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Shrinker"
+    ],
+    "monsters": [
+      {
+        "id": "SHRINKER_BEETLE",
+        "name": "Shrinker Beetle"
+      }
+    ]
+  },
+  {
+    "id": "SKULKING_COLONY_ELITE",
+    "name": "Skulking Colony",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SKULKING_COLONY",
+        "name": "Skulking Colony"
+      }
+    ]
+  },
+  {
+    "id": "SLIMED_BERSERKER_NORMAL",
+    "name": "Slimed Berserker",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SLIMED_BERSERKER",
+        "name": "Slimed Berserker"
+      }
+    ]
+  },
+  {
+    "id": "SLIMES_NORMAL",
+    "name": "Swarm of Slimes",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Slimes"
+    ],
+    "monsters": [
+      {
+        "id": "LEAF_SLIME_M",
+        "name": "Leaf Slime (M)"
+      },
+      {
+        "id": "LEAF_SLIME_S",
+        "name": "Leaf Slime (S)"
+      },
+      {
+        "id": "TWIG_SLIME_M",
+        "name": "Twig Slime (M)"
+      },
+      {
+        "id": "TWIG_SLIME_S",
+        "name": "Twig Slime (S)"
+      }
+    ]
+  },
+  {
+    "id": "SLIMES_WEAK",
+    "name": "Group of Slimes",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Slimes"
+    ],
+    "monsters": [
+      {
+        "id": "LEAF_SLIME_M",
+        "name": "Leaf Slime (M)"
+      },
+      {
+        "id": "LEAF_SLIME_S",
+        "name": "Leaf Slime (S)"
+      },
+      {
+        "id": "TWIG_SLIME_M",
+        "name": "Twig Slime (M)"
+      },
+      {
+        "id": "TWIG_SLIME_S",
+        "name": "Twig Slime (S)"
+      }
+    ]
+  },
+  {
+    "id": "SLITHERING_STRANGLER_NORMAL",
+    "name": "Strangler and Friend",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Jaxfruit",
+      "Slimes"
+    ],
+    "monsters": [
+      {
+        "id": "LEAF_SLIME_M",
+        "name": "Leaf Slime (M)"
+      },
+      {
+        "id": "LEAF_SLIME_S",
+        "name": "Leaf Slime (S)"
+      },
+      {
+        "id": "SLITHERING_STRANGLER",
+        "name": "Slithering Strangler"
+      },
+      {
+        "id": "SNAPPING_JAXFRUIT",
+        "name": "Snapping Jaxfruit"
+      },
+      {
+        "id": "TWIG_SLIME_M",
+        "name": "Twig Slime (M)"
+      },
+      {
+        "id": "TWIG_SLIME_S",
+        "name": "Twig Slime (S)"
+      }
+    ]
+  },
+  {
+    "id": "SLUDGE_SPINNER_WEAK",
+    "name": "Sludge Spinner",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SLUDGE_SPINNER",
+        "name": "Sludge Spinner"
+      }
+    ]
+  },
+  {
+    "id": "SLUMBERING_BEETLE_NORMAL",
+    "name": "Slumber Party",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Workers"
+    ],
+    "monsters": [
+      {
+        "id": "BOWLBUG_ROCK",
+        "name": "Bowlbug (Rock)"
+      },
+      {
+        "id": "BOWLBUG_SILK",
+        "name": "Bowlbug (Silk)"
+      },
+      {
+        "id": "SLUMBERING_BEETLE",
+        "name": "Slumbering Beetle"
+      }
+    ]
+  },
+  {
+    "id": "SNAPPING_JAXFRUIT_NORMAL",
+    "name": "Overgrowth Flora",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": [
+      "Mushroom",
+      "Jaxfruit"
+    ],
+    "monsters": [
+      {
+        "id": "FLYCONID",
+        "name": "Flyconid"
+      },
+      {
+        "id": "SNAPPING_JAXFRUIT",
+        "name": "Snapping Jaxfruit"
+      }
+    ]
+  },
+  {
+    "id": "SOUL_FYSH_BOSS",
+    "name": "Soul Fysh",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SOUL_FYSH",
+        "name": "Soul Fysh"
+      }
+    ]
+  },
+  {
+    "id": "SOUL_NEXUS_ELITE",
+    "name": "Soul Nexus",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SOUL_NEXUS",
+        "name": "Soul Nexus"
+      }
+    ]
+  },
+  {
+    "id": "SPINY_TOAD_NORMAL",
+    "name": "Spiny Toad",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "SPINY_TOAD",
+        "name": "Spiny Toad"
+      }
+    ]
+  },
+  {
+    "id": "TERROR_EEL_ELITE",
+    "name": "Terror Eel",
+    "room_type": "Elite",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "TERROR_EEL",
+        "name": "Terror Eel"
+      }
+    ]
+  },
+  {
+    "id": "TEST_SUBJECT_BOSS",
+    "name": "Test Subject",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "TEST_SUBJECT",
+        "name": "Test Subject #C{Count}"
+      }
+    ]
+  },
+  {
+    "id": "THE_ARCHITECT_EVENT_ENCOUNTER",
+    "name": "The Architect",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": null,
+    "monsters": [
+      {
+        "id": "ARCHITECT",
+        "name": "The Architect"
+      }
+    ]
+  },
+  {
+    "id": "THE_INSATIABLE_BOSS",
+    "name": "The Insatiable",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "THE_INSATIABLE",
+        "name": "The Insatiable"
+      }
+    ]
+  },
+  {
+    "id": "THE_KIN_BOSS",
+    "name": "The Kin",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "KIN_FOLLOWER",
+        "name": "Kin Follower"
+      },
+      {
+        "id": "KIN_PRIEST",
+        "name": "Kin Priest"
+      }
+    ]
+  },
+  {
+    "id": "THE_LOST_AND_FORGOTTEN_NORMAL",
+    "name": "Lost and Forgotten",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "THE_FORGOTTEN",
+        "name": "The Forgotten"
+      },
+      {
+        "id": "THE_LOST",
+        "name": "The Lost"
+      }
+    ]
+  },
+  {
+    "id": "THE_OBSCURA_NORMAL",
+    "name": "The Obscura",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 2 - Hive",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "PARAFRIGHT",
+        "name": "Parafright"
+      },
+      {
+        "id": "THE_OBSCURA",
+        "name": "The Obscura"
+      }
+    ]
+  },
+  {
+    "id": "THIEVING_HOPPER_WEAK",
+    "name": "Thieving Hopper",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Thieves"
+    ],
+    "monsters": [
+      {
+        "id": "THIEVING_HOPPER",
+        "name": "Thieving Hopper"
+      }
+    ]
+  },
+  {
+    "id": "TOADPOLES_WEAK",
+    "name": "Toadpoles",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "TOADPOLE",
+        "name": "Toadpole"
+      }
+    ]
+  },
+  {
+    "id": "TUNNELER_NORMAL",
+    "name": "Tunneling Twosome",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": null,
+    "tags": [
+      "Burrower",
+      "Chomper"
+    ],
+    "monsters": [
+      {
+        "id": "CHOMPER",
+        "name": "Chomper"
+      },
+      {
+        "id": "TUNNELER",
+        "name": "Tunneler"
+      }
+    ]
+  },
+  {
+    "id": "TUNNELER_WEAK",
+    "name": "Tunneler",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 2 - Hive",
+    "tags": [
+      "Burrower"
+    ],
+    "monsters": [
+      {
+        "id": "TUNNELER",
+        "name": "Tunneler"
+      }
+    ]
+  },
+  {
+    "id": "TURRET_OPERATOR_WEAK",
+    "name": "Turret Operator",
+    "room_type": "Monster",
+    "is_weak": true,
+    "act": "Act 3 - Glory",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "LIVING_SHIELD",
+        "name": "Living Shield"
+      },
+      {
+        "id": "TURRET_OPERATOR",
+        "name": "Turret Operator"
+      }
+    ]
+  },
+  {
+    "id": "TWO_TAILED_RATS_NORMAL",
+    "name": "Two-Tailed Rats",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "TWO_TAILED_RAT",
+        "name": "Two-Tailed Rat"
+      }
+    ]
+  },
+  {
+    "id": "VANTOM_BOSS",
+    "name": "Vantom",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "VANTOM",
+        "name": "Vantom"
+      }
+    ]
+  },
+  {
+    "id": "VINE_SHAMBLER_NORMAL",
+    "name": "Vine Shambler",
+    "room_type": "Monster",
+    "is_weak": false,
+    "act": "Act 1 - Overgrowth",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "VINE_SHAMBLER",
+        "name": "Vine Shambler"
+      }
+    ]
+  },
+  {
+    "id": "WATERFALL_GIANT_BOSS",
+    "name": "Waterfall Giant",
+    "room_type": "Boss",
+    "is_weak": false,
+    "act": "Act 1 - Underdocks",
+    "tags": null,
+    "monsters": [
+      {
+        "id": "WATERFALL_GIANT",
+        "name": "Waterfall Giant"
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "BOUND",
+    "name": "Bound",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": false
+  },
+  {
+    "id": "ENTANGLED",
+    "name": "Entangled",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": false
+  },
+  {
+    "id": "GALVANIZED",
+    "name": "Galvanized",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": true
+  },
+  {
+    "id": "HEXED",
+    "name": "Hexed",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": false
+  },
+  {
+    "id": "RINGING",
+    "name": "Ringing",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": false
+  },
+  {
+    "id": "SMOG",
+    "name": "Smog",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": false
+  },
+  {
+    "id": "TAINTED",
+    "name": "Tainted",
+    "description": "UNKNOWN",
+    "extra_card_text": "UNKNOWN",
+    "is_stackable": true
+  }
+]

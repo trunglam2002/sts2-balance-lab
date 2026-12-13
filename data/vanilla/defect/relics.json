@@ -1,0 +1,120 @@
+[
+  {
+    "id": "CRACKED_CORE",
+    "name": "Cracked Core",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "defect",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DATA_DISK",
+    "name": "Data Disk",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "EMOTION_CHIP",
+    "name": "Emotion Chip",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GOLD_PLATED_CABLES",
+    "name": "Gold-Plated Cables",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "INFUSED_CORE",
+    "name": "Infused Core",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "defect",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "METRONOME",
+    "name": "Metronome",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "POWER_CELL",
+    "name": "Power Cell",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RUNIC_CAPACITOR",
+    "name": "Runic Capacitor",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SYMBIOTIC_VIRUS",
+    "name": "Symbiotic Virus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "defect",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  }
+]

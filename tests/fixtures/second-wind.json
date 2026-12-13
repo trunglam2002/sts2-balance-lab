@@ -1,0 +1,11 @@
+﻿{
+  "name": "Feel No Pain active, Second Wind",
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "assumptions": ["Unupgraded cards; Feel No Pain is active before this segment and costs 1 Energy to set up.", "Three other non-Attack cards in hand are eligible to be exhausted, with no additional Block modifiers or triggers."],
+  "initial": {"energy":1,"eligible_cards":3},
+  "steps": [
+    {"label":"Second Wind", "status":"VERIFIED", "spend":{"energy":1,"eligible_cards":3}, "metrics":{"block":{"terms":{"eligible_cards":5}}}, "evidence":["data/vanilla/ironclad/cards.json#SECOND_WIND"]},
+    {"label":"Feel No Pain from three Exhaust events", "status":"VERIFIED", "metrics":{"block":{"base":3,"hits":3}}, "evidence":["data/vanilla/ironclad/cards.json#FEEL_NO_PAIN","research/09-combo-benchmark.md"]}
+  ]
+}

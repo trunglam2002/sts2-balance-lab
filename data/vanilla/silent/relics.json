@@ -1,0 +1,120 @@
+[
+  {
+    "id": "HELICAL_DART",
+    "name": "Helical Dart",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NINJA_SCROLL",
+    "name": "Ninja Scroll",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAPER_KRANE",
+    "name": "Paper Krane",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RING_OF_THE_DRAKE",
+    "name": "Ring of the Drake",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "silent",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RING_OF_THE_SNAKE",
+    "name": "Ring of the Snake",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "silent",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SNECKO_SKULL",
+    "name": "Snecko Skull",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TINGSHA",
+    "name": "Tingsha",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOUGH_BANDAGES",
+    "name": "Tough Bandages",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TWISTED_FUNNEL",
+    "name": "Twisted Funnel",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "silent",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  }
+]

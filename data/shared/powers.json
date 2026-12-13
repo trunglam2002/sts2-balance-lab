@@ -1,0 +1,2387 @@
+[
+  {
+    "id": "ACCELERANT",
+    "name": "Accelerant",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ACCURACY",
+    "name": "Accuracy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ADAPTABLE",
+    "name": "Adaptable",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "AFTERIMAGE",
+    "name": "Afterimage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "AGGRESSION",
+    "name": "Aggression",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "AMBERGRIS",
+    "name": "Ambergris",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ANTICIPATE",
+    "name": "Temporary Dexterity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ARSENAL",
+    "name": "Arsenal",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ARTIFACT",
+    "name": "Artifact",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ASLEEP",
+    "name": "Asleep",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "AUTOMATION",
+    "name": "Automation",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BACK_ATTACK_LEFT",
+    "name": "Back Attack",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "BACK_ATTACK_RIGHT",
+    "name": "Back Attack",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "BARRICADE",
+    "name": "Barricade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "BATTLEWORN_DUMMY_TIME_LIMIT",
+    "name": "Time Limit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BEACON_OF_HOPE",
+    "name": "Beacon of Hope",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "BIASED_COGNITION",
+    "name": "Biased Cognition",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BLACK_HOLE",
+    "name": "Black Hole",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BLOCK_NEXT_TURN",
+    "name": "Block Next Turn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BLUR",
+    "name": "Blur",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BORROWED_TIME",
+    "name": "Borrowed Time",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BUFFER",
+    "name": "Buffer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "BURROWED",
+    "name": "Burrowed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "BURST",
+    "name": "Burst",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CACOPHONY",
+    "name": "Cacophony",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CALAMITY",
+    "name": "Calamity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CALCIFY",
+    "name": "Calcify",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CALL_OF_THE_VOID",
+    "name": "Call of the Void",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CHAINS_OF_BINDING",
+    "name": "Chains of Binding",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CHILD_OF_THE_STARS",
+    "name": "Child of the Stars",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CLARITY",
+    "name": "Clarity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "COLOSSUS",
+    "name": "Colossus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CONCOCT",
+    "name": "Concoct",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CONFUSED",
+    "name": "Confused",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "CONQUEROR",
+    "name": "Conqueror",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CONSTRICT",
+    "name": "Constrict",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CONSUMING_SHADOW",
+    "name": "Consuming Shadow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "COOLANT",
+    "name": "Coolant",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "COORDINATE",
+    "name": "Temporary Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CORROSIVE_WAVE",
+    "name": "Corrosive Wave",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CORRUPTION",
+    "name": "Corruption",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "COUNTDOWN",
+    "name": "Countdown",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "COVERED",
+    "name": "Covered",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "CRAB_RAGE",
+    "name": "Crab Rage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "CREATIVE_AI",
+    "name": "Creative AI",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CRIMSON_MANTLE",
+    "name": "Crimson Mantle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CRUELTY",
+    "name": "Cruelty",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CRUSH_UNDER",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CURIOUS",
+    "name": "Curious",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "CURL_UP",
+    "name": "Curl Up",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DAMPEN",
+    "name": "Dampen",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "None",
+    "allow_negative": null
+  },
+  {
+    "id": "DANSE_MACABRE",
+    "name": "Danse Macabre",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DARK_EMBRACE",
+    "name": "Dark Embrace",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DARK_SHACKLES",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEBILITATE",
+    "name": "Debilitate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEMESNE",
+    "name": "Demesne",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEMISE",
+    "name": "Demise",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEMON_FORM",
+    "name": "Demon Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEVOUR_LIFE",
+    "name": "Devour Life",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DEXTERITY",
+    "name": "Dexterity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": true
+  },
+  {
+    "id": "DIE_FOR_YOU",
+    "name": "Die for You",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "DISINTEGRATION",
+    "name": "Disintegration",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DOOM",
+    "name": "Doom",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DOUBLE_DAMAGE",
+    "name": "Double Damage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DRAW_CARDS_NEXT_TURN",
+    "name": "Draw Cards Next Turn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DUPLICATION",
+    "name": "Duplication",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "DYING_STAR",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ECHO_FORM",
+    "name": "Echo Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ENERGY_NEXT_TURN",
+    "name": "Energy Next Turn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ENFEEBLING_TOUCH",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ENRAGE",
+    "name": "Enrage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ENTROPY",
+    "name": "Entropy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ENVENOM",
+    "name": "Envenom",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ESCAPE_ARTIST",
+    "name": "Escape Artist",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FADE",
+    "name": "Temporary Dexterity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FAN_OF_KNIVES",
+    "name": "Fan of Knives",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "FASTEN",
+    "name": "Fasten",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FEEDING_FRENZY",
+    "name": "Temporary Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FEEL_NO_PAIN",
+    "name": "Feel No Pain",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FERAL",
+    "name": "Feral",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FLAME_BARRIER",
+    "name": "Flame Barrier",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FLANKING",
+    "name": "Flanking",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FLEX_POTION",
+    "name": "Temporary Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FLUTTER",
+    "name": "Flutter",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FOCUS",
+    "name": "Focus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": true
+  },
+  {
+    "id": "FOCUSED_STRIKE",
+    "name": "Temporary Focus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FORBIDDEN_GRIMOIRE",
+    "name": "Forbidden Grimoire",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FOREGONE_CONCLUSION",
+    "name": "Foregone Conclusion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FRAIL",
+    "name": "Frail",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FREE_ATTACK",
+    "name": "Free Attack",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FREE_POWER",
+    "name": "Free Power",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FREE_SKILL",
+    "name": "Free Skill",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FRIENDSHIP",
+    "name": "Friendship",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "FURNACE",
+    "name": "Furnace",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "GALVANIC",
+    "name": "Galvanic",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "GENESIS",
+    "name": "Genesis",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "GIGANTIFICATION",
+    "name": "Gigantification",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "GRAVITY",
+    "name": "Gravity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "GUARDED",
+    "name": "Guarded",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "HAILSTORM",
+    "name": "Hailstorm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HAMMER_TIME",
+    "name": "Hammer Time",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "HANG",
+    "name": "Hang",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HARD_TO_KILL",
+    "name": "Hard to Kill",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HARDENED_SHELL",
+    "name": "Hardened Shell",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HATCH",
+    "name": "Hatch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HAUNT",
+    "name": "Haunt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HEIST",
+    "name": "Heist",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HELICAL_DART",
+    "name": "Temporary Dexterity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HELLO_WORLD",
+    "name": "Hello World",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HELLRAISER",
+    "name": "Hellraiser",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "HEX",
+    "name": "Hex",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "HIBERNATE",
+    "name": "Hibernate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HIGH_VOLTAGE",
+    "name": "High Voltage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HOTFIX",
+    "name": "Temporary Focus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "HYPERBEAM_FOCUS_DOWN",
+    "name": "Temporary Focus Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ILLUSION",
+    "name": "Illusion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "IMBALANCED",
+    "name": "Imbalanced",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "IMITATION_LEARNING",
+    "name": "Imitation Learning",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "IMPROVEMENT",
+    "name": "Improvement",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "INFERNO",
+    "name": "Inferno",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "INFESTED",
+    "name": "Infested",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "INFINITE_BLADES",
+    "name": "Infinite Blades",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "INTANGIBLE",
+    "name": "Intangible",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "INTERCEPT",
+    "name": "Intercept",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "ITERATION",
+    "name": "Iteration",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "JUGGERNAUT",
+    "name": "Juggernaut",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "JUGGLING",
+    "name": "Juggling",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "KNOCKDOWN",
+    "name": "Knockdown",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "LEADERSHIP",
+    "name": "Leadership",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "LETHALITY",
+    "name": "Lethality",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "LIGHTNING_ROD",
+    "name": "Lightning Rod",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "LOOP",
+    "name": "Loop",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MACHINE_LEARNING",
+    "name": "Machine Learning",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MAGIC_BOMB",
+    "name": "Magic Bomb",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MANGLE",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MASTER_PLANNER",
+    "name": "Master Planner",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "MAYHEM",
+    "name": "Mayhem",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MIND_ROT",
+    "name": "Mind Rot",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MINION",
+    "name": "Minion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "MONARCHS_GAZE",
+    "name": "Monarch's Gaze",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MONARCHS_GAZE_STRENGTH_DOWN",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "MONOLOGUE",
+    "name": "Monologue",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "None",
+    "allow_negative": null
+  },
+  {
+    "id": "NECRO_MASTERY",
+    "name": "Necro Mastery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "NEMESIS",
+    "name": "Nemesis",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "NEUROSURGE",
+    "name": "Neurosurge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "NIGHTMARE",
+    "name": "Nightmare",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "NO_BLOCK",
+    "name": "No Block",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "NO_DRAW",
+    "name": "No Draw",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "NO_ENERGY_GAIN",
+    "name": "No Energy Gain",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "NOSTALGIA",
+    "name": "Nostalgia",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "NOXIOUS_FUMES",
+    "name": "Noxious Fumes",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "OBLIVION",
+    "name": "Oblivion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ONE_FOR_ALL",
+    "name": "One for All",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ONE_TWO_PUNCH",
+    "name": "One-Two Punch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ORBIT",
+    "name": "Orbit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PAGESTORM",
+    "name": "Pagestorm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PAINFUL_STABS",
+    "name": "Painful Stabs",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PALE_BLUE_DOT",
+    "name": "Pale Blue Dot",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PANACHE",
+    "name": "Panache",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PAPER_CUTS",
+    "name": "Paper Cuts",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PARRY",
+    "name": "Parry",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PERSONAL_HIVE",
+    "name": "Personal Hive",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PHANTOM_BLADES",
+    "name": "Phantom Blades",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PIERCING_WAIL",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PILLAR_OF_CREATION",
+    "name": "Pillar of Creation",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PLATING",
+    "name": "Plating",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PLOW",
+    "name": "Plow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "POISON",
+    "name": "Poison",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "POSSESS_SPEED",
+    "name": "Possess Speed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "POSSESS_STRENGTH",
+    "name": "Possess Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "PREP_TIME",
+    "name": "Prep Time",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "PYRE",
+    "name": "Pyre",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RADIANCE",
+    "name": "Radiance",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RAGE",
+    "name": "Rage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RAMPART",
+    "name": "Rampart",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RAVENOUS",
+    "name": "Ravenous",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "REAPER_FORM",
+    "name": "Reaper Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "REATTACH",
+    "name": "Reattach",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "REBOUND",
+    "name": "Rebound",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "REFLECT",
+    "name": "Reflect",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "REGEN",
+    "name": "Regen",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "REPTILE_TRINKET",
+    "name": "Temporary Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RETAIN_HAND",
+    "name": "Retain Hand",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RINGING",
+    "name": "Ringing",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "RITUAL",
+    "name": "Ritual",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ROLLING_BOULDER",
+    "name": "Rolling Boulder",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "ROYALTIES",
+    "name": "Royalties",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "RUPTURE",
+    "name": "Rupture",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SANDPIT",
+    "name": "Sandpit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SEEKING_EDGE",
+    "name": "Seeking Edge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SELF_FORMING_CLAY",
+    "name": "Self-Forming Clay",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SENTRY_MODE",
+    "name": "Sentry Mode",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SERPENT_FORM",
+    "name": "Serpent Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SETUP_STRIKE",
+    "name": "Temporary Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SHACKLING_POTION",
+    "name": "Temporary Strength Down",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SHADOW_STEP",
+    "name": "Shadow Step",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SHADOWMELD",
+    "name": "Shadowmeld",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SHRIEK",
+    "name": "Shriek",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": true
+  },
+  {
+    "id": "SHRINK",
+    "name": "Shrink",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "None",
+    "allow_negative": true
+  },
+  {
+    "id": "SHROUD",
+    "name": "Shroud",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SIC_EM",
+    "name": "Sic 'Em",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SIGNAL_BOOST",
+    "name": "Signal Boost",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SKITTISH",
+    "name": "Skittish",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SLEIGHT_OF_FLESH",
+    "name": "Sleight of Flesh",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SLIPPERY",
+    "name": "Slippery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SLOTH",
+    "name": "Sloth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SLOW",
+    "name": "Slow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SLUMBER",
+    "name": "Slumber",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SMOGGY",
+    "name": "Smoggy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SMOKESTACK",
+    "name": "Smokestack",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SNEAKY",
+    "name": "Sneaky",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SOAR",
+    "name": "Soar",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SOULBOUND",
+    "name": "Soulbound",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SPECTRUM_SHIFT",
+    "name": "Spectrum Shift",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SPEED_POTION",
+    "name": "Temporary Dexterity",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SPEEDSTER",
+    "name": "Speedster",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SPINNER",
+    "name": "Spinner",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SPIRIT_OF_ASH",
+    "name": "Spirit of Ash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STAMPEDE",
+    "name": "Stampede",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STAR_NEXT_TURN",
+    "name": "Star Next Turn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STEAM_ERUPTION",
+    "name": "Steam Eruption",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STOCK",
+    "name": "Stock",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STORM",
+    "name": "Storm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STRANGLE",
+    "name": "Strangle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STRATAGEM",
+    "name": "Stratagem",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "STRENGTH",
+    "name": "Strength",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": true
+  },
+  {
+    "id": "SUBROUTINE",
+    "name": "Subroutine",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SUCK",
+    "name": "Suck",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SUMMON_NEXT_TURN",
+    "name": "Summon Next Turn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SURPRISE",
+    "name": "Surprise",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SURROUNDED",
+    "name": "Surrounded",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SWIPE",
+    "name": "Swipe",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "SWORD_SAGE",
+    "name": "Sword Sage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "SYNCHRONIZE",
+    "name": "Temporary Focus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TAG_TEAM",
+    "name": "Tag Team",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TAINTED",
+    "name": "Tainted",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TANGLED",
+    "name": "Tangled",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TANK",
+    "name": "Tank",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "TENDER",
+    "name": "Tender",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TERRITORIAL",
+    "name": "Territorial",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THE_BOMB",
+    "name": "The Bomb",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THE_GAMBIT",
+    "name": "The Gambit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "THE_HUNT",
+    "name": "The Hunt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THE_SEALED_THRONE",
+    "name": "The Sealed Throne",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THIEVERY",
+    "name": "Thievery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THORNS",
+    "name": "Thorns",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "THUNDER",
+    "name": "Thunder",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TOOLS_OF_THE_TRADE",
+    "name": "Tools of the Trade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TORIC_TOUGHNESS",
+    "name": "Toric Toughness",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TRACKING",
+    "name": "Tracking",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TRASH_TO_TREASURE",
+    "name": "Trash to Treasure",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "TYRANNY",
+    "name": "Tyranny",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "UNDERWORLD",
+    "name": "Underworld",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "UNMOVABLE",
+    "name": "Unmovable",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VEILPIERCER",
+    "name": "Veilpiercer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VICIOUS",
+    "name": "Vicious",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VIGOR",
+    "name": "Vigor",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VITAL_SPARK",
+    "name": "Vital Spark",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VOID_FORM",
+    "name": "Void Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "VULNERABLE",
+    "name": "Vulnerable",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "WASTE_AWAY",
+    "name": "Waste Away",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "WEAK",
+    "name": "Weak",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "WELL_LAID_PLANS",
+    "name": "Well-Laid Plans",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Single",
+    "allow_negative": null
+  },
+  {
+    "id": "WITHERING_PRESENCE",
+    "name": "Withering Presence",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Buff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  },
+  {
+    "id": "WRAITH_FORM",
+    "name": "Wraith Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "type": "Debuff",
+    "stack_type": "Counter",
+    "allow_negative": null
+  }
+]

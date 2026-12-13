@@ -1,0 +1,3754 @@
+[
+  {
+    "name": "Afterlife",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "AFTERLIFE",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Banshee's Cry",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 9,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": 33,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 33,
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BANSHEES_CRY",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 7
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Blight Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 8,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BLIGHT_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bodyguard",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BODYGUARD",
+    "type": "Skill",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "Description: Summon 5 (7 upgraded). See glossary SUMMON for existing Osty."
+  },
+  {
+    "name": "Bone Shards",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": 9,
+    "block": 9,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 9,
+      "Block": 9,
+      "Damage": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BONE_SHARDS",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3",
+        "ostydamage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Borrowed Time",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 4,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "ExtraCost": 1,
+      "Energy": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BORROWED_TIME",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bury",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 4,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 52,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 52
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BURY",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+11"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Calcify",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Calcify",
+        "amount": 4,
+        "power_key": "Calcify"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalcifyPower": 4,
+      "Calcify": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CALCIFY",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calcifypower": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Call of the Void",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CALL_OF_THE_VOID",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_innate": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Capture Spirit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Damage": 3,
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CAPTURE_SPIRIT",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Cleanse",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CLEANSE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Countdown",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Countdown",
+        "amount": 6,
+        "power_key": "Countdown"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CountdownPower": 6,
+      "Countdown": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "COUNTDOWN",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "countdownpower": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "At the start of your turn, apply 6 Doom (9 upgraded) to a random enemy.",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Danse Macabre",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Danse Macabre",
+        "amount": 4,
+        "power_key": "DanseMacabre"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 2,
+      "DanseMacabrePower": 4,
+      "DanseMacabre": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DANSE_MACABRE",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "dansemacabrepower": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Death March",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 8,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 8,
+      "ExtraDamage": 4,
+      "CalculatedDamage": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEATH_MARCH",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+1",
+        "extradamage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Death's Door",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 6,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 6,
+      "Repeat": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEATHS_DOOR",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Deathbringer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Doom",
+        "amount": 21,
+        "power_key": "Doom"
+      },
+      {
+        "power": "Weak",
+        "amount": 1,
+        "power_key": "Weak"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DoomPower": 21,
+      "Doom": 21,
+      "WeakPower": 1,
+      "Weak": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEATHBRINGER",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "doom": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Debilitate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Debilitate",
+        "amount": 2,
+        "power_key": "Debilitate"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "DebilitatePower": 2,
+      "Debilitate": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEBILITATE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "debilitatepower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Defend",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Defend"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEFEND_NECROBINDER",
+    "type": "Skill",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Defile",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 13,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEFILE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Defy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 6,
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Weak",
+        "amount": 1,
+        "power_key": "Weak"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 6,
+      "WeakPower": 1,
+      "Weak": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEFY",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Delay",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 11,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 11,
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DELAY",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2",
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Demesne",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEMESNE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 2
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Devour Life",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Devour Life",
+        "amount": 1,
+        "power_key": "DevourLife"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "DevourLifePower": 1,
+      "DevourLife": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEVOUR_LIFE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "devourlifepower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dirge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": true,
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Summon": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DIRGE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Drain Power",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "Cards": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DRAIN_POWER",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dredge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DREDGE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Eidolon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "EIDOLON",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "End of Days",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Doom",
+        "amount": 29,
+        "power_key": "Doom"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DoomPower": 29,
+      "Doom": 29
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "END_OF_DAYS",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "doom": "+8"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Enfeebling Touch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthLoss": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ENFEEBLING_TOUCH",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strengthloss": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Eradicate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": true,
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 11,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 11
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ERADICATE",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Fear",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 1,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 7,
+      "VulnerablePower": 1,
+      "Vulnerable": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FEAR",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1",
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Fetch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 3,
+      "Cards": 1,
+      "Damage": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FETCH",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Flatten",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 12,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 12,
+      "Damage": 12
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FLATTEN",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Forbidden Grimoire",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Eternal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FORBIDDEN_GRIMOIRE",
+    "type": "Power",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Friendship",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 2,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1,
+      "StrengthPower": 2,
+      "Strength": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FRIENDSHIP",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strengthpower": "-1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Grave Warden",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 8,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Block": 8,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "GRAVE_WARDEN",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Graveblast",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "GRAVEBLAST",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "remove_exhaust": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Hang",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HANG",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Haunt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 7,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "HpLoss": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HAUNT",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "hploss": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "High Five",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": 11,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 2,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 11,
+      "VulnerablePower": 2,
+      "Vulnerable": 2,
+      "Damage": 11
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HIGH_FIVE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+2",
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Invoke",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 2,
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INVOKE",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+1",
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Lethality",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Lethality",
+        "amount": 50,
+        "power_key": "Lethality"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "LethalityPower": 50,
+      "Lethality": 50
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "LETHALITY",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "lethalitypower": "+25"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Melancholy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 13,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 13,
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MELANCHOLY",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Misery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MISERY",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Necro Mastery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "NECRO_MASTERY",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Negative Pulse",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Doom",
+        "amount": 7,
+        "power_key": "Doom"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 5,
+      "DoomPower": 7,
+      "Doom": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "NEGATIVE_PULSE",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+1",
+        "doom": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Neurosurge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Neurosurge",
+        "amount": 3,
+        "power_key": "Neurosurge"
+      }
+    ],
+    "cards_draw": 2,
+    "energy_gain": 3,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 3,
+      "Cards": 2,
+      "NeurosurgePower": 3,
+      "Neurosurge": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "NEUROSURGE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "No Escape",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DoomThreshold": 10,
+      "CalculationBase": 10,
+      "CalculationExtra": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "NO_ESCAPE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Oblivion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Doom",
+        "amount": 3,
+        "power_key": "Doom"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DoomPower": 3,
+      "Doom": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "OBLIVION",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "doom": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pagestorm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PAGESTORM",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Parse",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PARSE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Poke",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 6,
+      "Damage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "POKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Protector",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 10,
+      "ExtraDamage": 1,
+      "CalculatedDamage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PROTECTOR",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0,
+        "calculationbase": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pull Aggro",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 7,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 4,
+      "Block": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PULL_AGGRO",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2",
+        "summon": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pull from Below",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5,
+      "CalculationBase": 0,
+      "CalculationExtra": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PULL_FROM_BELOW",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Putrefy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PUTREFY",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "power": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rattle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 7,
+      "CalculationBase": 0,
+      "CalculationExtra": 1,
+      "Damage": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RATTLE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Reanimate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 20
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REANIMATE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Reap",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 27,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 27
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REAP",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Reaper Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REAPER_FORM",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Reave",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Damage": 10,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "REAVE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Right Hand Hand",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 4,
+      "Energy": 2,
+      "Damage": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RIGHT_HAND_HAND",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sacrifice",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 0,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 0,
+      "CalculationExtra": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SACRIFICE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Scourge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Doom",
+        "amount": 13,
+        "power_key": "Doom"
+      }
+    ],
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1,
+      "DoomPower": 13,
+      "Doom": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SCOURGE",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "doom": "+3",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sculpting Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SCULPTING_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Seance",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Ethereal"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SEANCE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sentry Mode",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Sentry Mode",
+        "amount": 1,
+        "power_key": "SentryMode"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SWEEPING_GAZE"
+    ],
+    "vars": {
+      "SentryModePower": 1,
+      "SentryMode": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SENTRY_MODE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Severance",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 13,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "Damage": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SEVERANCE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Shared Fate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "EnemyStrengthLoss": 2,
+      "PlayerStrengthLoss": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SHARED_FATE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "enemystrengthloss": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Shroud",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 3,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SHROUD",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sic 'Em",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Sic 'Em",
+        "amount": 3,
+        "power_key": "SicEm"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 5,
+      "SicEmPower": 3,
+      "SicEm": 3,
+      "Damage": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SIC_EM",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+1",
+        "sicempower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sleight of Flesh",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Sleight of Flesh",
+        "amount": 9,
+        "power_key": "SleightOfFlesh"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "SleightOfFleshPower": 9,
+      "SleightOfFlesh": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SLEIGHT_OF_FLESH",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "sleightoffleshpower": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Snap",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "OstyDamage": 7,
+      "Damage": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SNAP",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "ostydamage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Soul Storm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "SOUL"
+    ],
+    "vars": {
+      "CalculationBase": 9,
+      "ExtraDamage": 4,
+      "CalculatedDamage": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SOUL_STORM",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "extradamage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "necrobinder",
+    "damage": 8,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SOW",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Spirit of Ash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "BlockOnExhaust": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SPIRIT_OF_ASH",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "blockonexhaust": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Spur",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Retain"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Summon": 3,
+      "Heal": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SPUR",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "summon": "+2",
+        "heal": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Squeeze",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 25,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 25,
+      "ExtraDamage": 5,
+      "CalculatedDamage": 25
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SQUEEZE",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+5",
+        "extradamage": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STRIKE_NECROBINDER",
+    "type": "Attack",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "The Scythe",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 13,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Increase": 5,
+      "Damage": 13,
+      "baseDamage": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "THE_SCYTHE",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "increase": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Time's Up",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 0,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 0,
+      "ExtraDamage": 1,
+      "CalculatedDamage": 0
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TIMES_UP",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Transfigure",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "TRANSFIGURE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "remove_exhaust": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Undeath",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": 7,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "UNDEATH",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Unleash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "OstyAttack"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 6,
+      "ExtraDamage": 1,
+      "CalculatedDamage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "UNLEASH",
+    "type": "Attack",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "Base description: Osty damage = 6 + current Osty HP, before unspecified modifiers.",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Veilpiercer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "necrobinder",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "VEILPIERCER",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Wisp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "necrobinder",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WISP",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_retain": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  }
+]

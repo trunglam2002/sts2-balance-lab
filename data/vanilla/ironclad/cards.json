@@ -1,0 +1,3588 @@
+[
+  {
+    "name": "Aggression",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "AGGRESSION",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_innate": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Anger",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ANGER",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Armaments",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ARMAMENTS",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "description_changed": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Ashen Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 6,
+      "ExtraDamage": 3,
+      "CalculatedDamage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ASHEN_STRIKE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "extradamage": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "Description: 6 + 3 per card in Exhaust Pile; upgrade uses 4 per card, before unspecified modifiers.",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Barricade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BARRICADE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 2
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 8,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 2,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 8,
+      "VulnerablePower": 2,
+      "Vulnerable": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BASH",
+    "type": "Attack",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Battle Trance",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BATTLE_TRANCE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Blood Wall",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 16,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 2,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 2,
+      "Block": 16
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BLOOD_WALL",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bloodletting",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 2,
+    "hp_loss": 3,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 3,
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BLOODLETTING",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "Description: lose 3 HP and gain 2 Energy (3 upgraded)."
+  },
+  {
+    "name": "Bludgeon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 32,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 32
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BLUDGEON",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+10"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Body Slam",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 0,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 0,
+      "ExtraDamage": 1,
+      "CalculatedDamage": 0
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BODY_SLAM",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Brand",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 1,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 1,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 1,
+      "StrengthPower": 1,
+      "Strength": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BRAND",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strength": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Break",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 20,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 5,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 20,
+      "VulnerablePower": 5,
+      "Vulnerable": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BREAK",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+10",
+        "vulnerable": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Breakthrough",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 1,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 9,
+      "HpLoss": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BREAKTHROUGH",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Bully",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 4,
+      "ExtraDamage": 2,
+      "CalculatedDamage": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BULLY",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "extradamage": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Burning Pact",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "BURNING_PACT",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Cascade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": -1,
+    "is_x_cost": true,
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CASCADE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "description_changed": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Cinder",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 18,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 18
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CINDER",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Colossus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 4,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Colossus": 1,
+      "Block": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "COLOSSUS",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Conflagration",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 2,
+    "block": "UNKNOWN",
+    "hit_count": 4,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 2,
+      "Repeat": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CONFLAGRATION",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "repeat": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Corruption",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CORRUPTION",
+    "type": "Power",
+    "rarity": "Ancient",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 2
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Crimson Mantle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Crimson Mantle",
+        "amount": 7,
+        "power_key": "CrimsonMantle"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CrimsonMantlePower": 7,
+      "CrimsonMantle": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CRIMSON_MANTLE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "crimsonmantlepower": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Cruelty",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Cruelty",
+        "amount": 25,
+        "power_key": "Cruelty"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CrueltyPower": 25,
+      "Cruelty": 25
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "CRUELTY",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "crueltypower": "+25"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dark Embrace",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DARK_EMBRACE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Defend",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Defend"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEFEND_IRONCLAD",
+    "type": "Skill",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Demon Form",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 3,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthPower": 3,
+      "Strength": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DEMON_FORM",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strengthpower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dismantle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 8,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DISMANTLE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Dominate",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 1,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthPerVulnerable": 1,
+      "VulnerablePower": 1,
+      "Vulnerable": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DOMINATE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "vulnerablepower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Drum of Battle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 2,
+    "energy_gain": 2,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 2,
+      "Energy": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "DRUM_OF_BATTLE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Evil Eye",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 8,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 8
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "EVIL_EYE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Expect a Fight",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 15,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 15,
+      "CalculationExtra": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "EXPECT_A_FIGHT",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "calculationbase": "+1",
+        "calculationextra": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Feed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10,
+      "MaxHp": 3
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "FEED",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "maxhp": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Feel No Pain",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FEEL_NO_PAIN",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "power": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Fiend Fire",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FIEND_FIRE",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Fight Me!",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 3,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "EnemyStrength": 1,
+      "Damage": 5,
+      "Repeat": 2,
+      "StrengthPower": 3,
+      "Strength": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FIGHT_ME",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1",
+        "strength": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Flame Barrier",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 12,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "DamageBack": 4,
+      "Block": 12
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FLAME_BARRIER",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+4",
+        "damageback": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Forgotten Ritual",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 3,
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "FORGOTTEN_RITUAL",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Havoc",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HAVOC",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Headbutt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 9
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HEADBUTT",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Hellraiser",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HELLRAISER",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Hemokinesis",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 15,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": 2,
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 2,
+      "Damage": 15
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HEMOKINESIS",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Howl from Beyond",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 18,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 18
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "HOWL_FROM_BEYOND",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Impervious",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 30,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 30
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "IMPERVIOUS",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+10"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Infernal Blade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INFERNAL_BLADE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 0
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Inferno",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Inferno",
+        "amount": 6,
+        "power_key": "Inferno"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "InfernoPower": 6,
+      "Inferno": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INFERNO",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "infernopower": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Inflame",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 2,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthPower": 2,
+      "Strength": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "INFLAME",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strengthpower": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Iron Wave",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 5,
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5,
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "IRON_WAVE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "block": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Juggernaut",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Juggernaut",
+        "amount": 6,
+        "power_key": "Juggernaut"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "JuggernautPower": 6,
+      "Juggernaut": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "JUGGERNAUT",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "juggernautpower": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Juggling",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "JUGGLING",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "add_innate": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Mangle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 20,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthLoss": 10,
+      "Damage": 20
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MANGLE",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6",
+        "strengthloss": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Molten Fist",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "MOLTEN_FIST",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+4"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Not Yet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Heal": 10
+    },
+    "can_be_generated_in_combat": false,
+    "type_variants": "UNKNOWN",
+    "id": "NOT_YET",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "heal": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Offering",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": 2,
+    "hp_loss": 6,
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "HpLoss": 6,
+      "Energy": 2,
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "OFFERING",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "One-Two Punch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Attacks": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "ONE_TWO_PUNCH",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "attacks": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pact's End",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 18,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 3,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 18,
+      "Cards": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PACTS_END",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Perfected Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "CalculationBase": 6,
+      "ExtraDamage": 2,
+      "CalculatedDamage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PERFECTED_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "extradamage": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pillage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PILLAGE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pommel Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 9,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 9,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "POMMEL_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+1",
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Primal Force",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": [
+      "GIANT_ROCK"
+    ],
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PRIMAL_FORCE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "description_changed": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Pyre",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": 1,
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Energy": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "PYRE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "energy": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RAGE",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "power": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rampage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 10,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Increase": 5,
+      "Damage": 10
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RAMPAGE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "increase": "+5"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Rupture",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 1,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "StrengthPower": 1,
+      "Strength": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "RUPTURE",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "strength": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Second Wind",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 5,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SECOND_WIND",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Setup Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 7,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Strength",
+        "amount": 3,
+        "power_key": "Strength"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 7,
+      "StrengthPower": 3,
+      "Strength": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SETUP_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2",
+        "strength": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Shrug It Off",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 8,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 8,
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SHRUG_IT_OFF",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Spite",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5,
+      "Repeat": 2
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SPITE",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "repeat": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Stampede",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STAMPEDE",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Stoke",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STOKE",
+    "type": "Skill",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "description_changed": true
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Stomp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 3,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 12,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 12
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STOMP",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Stone Armor",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Plating",
+        "amount": 4,
+        "power_key": "Plating"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "PlatingPower": 4,
+      "Plating": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STONE_ARMOR",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "platingpower": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 6,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 6
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "STRIKE_IRONCLAD",
+    "type": "Attack",
+    "rarity": "Basic",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Sword Boomerang",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "RandomEnemy",
+    "color": "ironclad",
+    "damage": 3,
+    "block": "UNKNOWN",
+    "hit_count": 3,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 3,
+      "Repeat": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "SWORD_BOOMERANG",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "repeat": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Taunt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 6,
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 1,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 6,
+      "VulnerablePower": 1,
+      "Vulnerable": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TAUNT",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+1",
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Tear Asunder",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": 1,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5,
+      "Repeat": 1,
+      "CalculationBase": 0,
+      "CalculationExtra": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TEAR_ASUNDER",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Thrash",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 4
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "THRASH",
+    "type": "Attack",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Thunderclap",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 4,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 1,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 4,
+      "VulnerablePower": 1,
+      "Vulnerable": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "THUNDERCLAP",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Tremble",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": [
+      {
+        "power": "Vulnerable",
+        "amount": 3,
+        "power_key": "Vulnerable"
+      }
+    ],
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": [
+      "Exhaust"
+    ],
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "VulnerablePower": 3,
+      "Vulnerable": 3
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TREMBLE",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "vulnerable": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "True Grit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": 7,
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Block": 7
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TRUE_GRIT",
+    "type": "Skill",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "block": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Twin Strike",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": 2,
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": [
+      "Strike"
+    ],
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "TWIN_STRIKE",
+    "type": "Attack",
+    "rarity": "Common",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+2"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Unmovable",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": "UNKNOWN",
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "UNMOVABLE",
+    "type": "Power",
+    "rarity": "Rare",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cost": 1
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Unrelenting",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 14,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 14
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "UNRELENTING",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+6"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Uppercut",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 2,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AnyEnemy",
+    "color": "ironclad",
+    "damage": 13,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Power": 1,
+      "Damage": 13
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "UPPERCUT",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "power": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Vicious",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 1,
+    "is_x_cost": "UNKNOWN",
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "Self",
+    "color": "ironclad",
+    "damage": "UNKNOWN",
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": 1,
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Cards": 1
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "VICIOUS",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "cards": "+1"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  },
+  {
+    "name": "Whirlwind",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "cost": 0,
+    "is_x_cost": true,
+    "star_cost": "UNKNOWN",
+    "is_x_star_cost": "UNKNOWN",
+    "target": "AllEnemies",
+    "color": "ironclad",
+    "damage": 5,
+    "block": "UNKNOWN",
+    "hit_count": "UNKNOWN",
+    "powers_applied": "UNKNOWN",
+    "cards_draw": "UNKNOWN",
+    "energy_gain": "UNKNOWN",
+    "hp_loss": "UNKNOWN",
+    "keywords": "UNKNOWN",
+    "tags": "UNKNOWN",
+    "spawns_cards": "UNKNOWN",
+    "vars": {
+      "Damage": 5
+    },
+    "can_be_generated_in_combat": "UNKNOWN",
+    "type_variants": "UNKNOWN",
+    "id": "WHIRLWIND",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "multiplayer_only": false,
+    "upgrade": {
+      "description": "UNKNOWN",
+      "changes": {
+        "damage": "+3"
+      }
+    },
+    "conditions": "UNKNOWN",
+    "triggers": "UNKNOWN",
+    "scaling_formula": "UNKNOWN",
+    "execution_logic": "UNKNOWN"
+  }
+]

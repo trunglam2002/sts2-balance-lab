@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "regent-forge-late",
+  "character": "regent",
+  "tier": "A",
+  "archetype": "forge",
+  "stage": "late",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_REGENT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_REGENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "FALLING_STAR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "VENERATE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "WROUGHT_IN_WAR",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "REFINE_BLADE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BULWARK",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "FURNACE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "GATHER_LIGHT",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "PROPHESIZE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "BULWARK",
+    "FURNACE",
+    "GATHER_LIGHT",
+    "PROPHESIZE",
+    "REFINE_BLADE",
+    "WROUGHT_IN_WAR"
+  ],
+  "gameplay_strategy": "Forge before swinging Sovereign Blade and use Retain to wait for Energy.",
+  "trade_offs": "Forge competes with immediate output. The retained Blade is a two-Energy attack and uses a hand slot.",
+  "starting_relic": "DIVINE_RIGHT",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "WROUGHT_IN_WAR": 2,
+      "REFINE_BLADE": 1,
+      "BULWARK": 1,
+      "FURNACE": 1,
+      "GATHER_LIGHT": 1,
+      "PROPHESIZE": 1
+    },
+    "removed": {
+      "STRIKE_REGENT": 2
+    },
+    "added_by_rarity": {
+      "Common": 4,
+      "Uncommon": 3
+    },
+    "upgrade_budget": 1,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

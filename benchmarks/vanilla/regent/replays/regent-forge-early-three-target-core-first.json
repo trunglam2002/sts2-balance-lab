@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-forge-early",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "core-first",
+  "strategy": "package-policy",
+  "seed": 6040,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "WROUGHT_IN_WAR:0:1",
+    "REFINE_BLADE:0:1",
+    "BULWARK:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:2",
+    "STRIKE_REGENT:0:4",
+    "FALLING_STAR:0:1",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:4",
+    "STRIKE_REGENT:0:3",
+    "VENERATE:0:1",
+    "DEFEND_REGENT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "SOVEREIGN_BLADE:0:created-1",
+      "BULWARK:0:1",
+      "DEFEND_REGENT:0:2",
+      "REFINE_BLADE:0:1",
+      "STRIKE_REGENT:0:1",
+      "DEFEND_REGENT:0:4",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:3",
+      "STRIKE_REGENT:0:4",
+      "FALLING_STAR:0:1",
+      "WROUGHT_IN_WAR:0:1"
+    ],
+    [
+      "REFINE_BLADE:0:1",
+      "STRIKE_REGENT:0:2",
+      "SOVEREIGN_BLADE:0:created-1",
+      "DEFEND_REGENT:0:1",
+      "DEFEND_REGENT:0:2",
+      "STRIKE_REGENT:0:1",
+      "STRIKE_REGENT:0:3",
+      "VENERATE:0:1",
+      "DEFEND_REGENT:0:4",
+      "BULWARK:0:1"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "BULWARK:0:1"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "B"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "C"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      }
+    ],
+    [
+      {
+        "card": "BULWARK:0:1"
+      },
+      {
+        "card": "VENERATE:0:1"
+      }
+    ],
+    [
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "C"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      }
+    ],
+    [
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "REFINE_BLADE:0:1"
+      }
+    ]
+  ]
+}

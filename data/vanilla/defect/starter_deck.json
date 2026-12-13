@@ -1,0 +1,22 @@
+{
+  "character_id": "DEFECT",
+  "starting_hp": 75,
+  "starting_gold": 99,
+  "max_energy": 3,
+  "orb_slots": 3,
+  "cards": [
+    "STRIKE_DEFECT",
+    "STRIKE_DEFECT",
+    "STRIKE_DEFECT",
+    "STRIKE_DEFECT",
+    "DEFEND_DEFECT",
+    "DEFEND_DEFECT",
+    "DEFEND_DEFECT",
+    "DEFEND_DEFECT",
+    "ZAP",
+    "DUALCAST"
+  ],
+  "relics": [
+    "CRACKED_CORE"
+  ]
+}

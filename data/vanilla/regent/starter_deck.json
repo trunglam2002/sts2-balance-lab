@@ -1,0 +1,22 @@
+{
+  "character_id": "REGENT",
+  "starting_hp": 75,
+  "starting_gold": 99,
+  "max_energy": 3,
+  "orb_slots": "UNKNOWN",
+  "cards": [
+    "STRIKE_REGENT",
+    "STRIKE_REGENT",
+    "STRIKE_REGENT",
+    "STRIKE_REGENT",
+    "DEFEND_REGENT",
+    "DEFEND_REGENT",
+    "DEFEND_REGENT",
+    "DEFEND_REGENT",
+    "FALLING_STAR",
+    "VENERATE"
+  ],
+  "relics": [
+    "DIVINE_RIGHT"
+  ]
+}

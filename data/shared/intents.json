@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ATTACK",
+    "name": "Aggressive",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "BUFF",
+    "name": "Empower",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "CARD_DEBUFF",
+    "name": "Malicious",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "DEATH_BLOW",
+    "name": "Death Blow",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "DEBUFF",
+    "name": "Strategic",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "DEBUFF_STRONG",
+    "name": "Strategic",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "DEFEND",
+    "name": "Defensive",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "ESCAPE",
+    "name": "Cowardly",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "HEAL",
+    "name": "Heal",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "SLEEP",
+    "name": "Sleeping",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "STATUS",
+    "name": "Strategic",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "STUN",
+    "name": "Stunned",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "SUMMON",
+    "name": "Summon",
+    "description": "UNKNOWN"
+  },
+  {
+    "id": "UNKNOWN",
+    "name": "Unknown",
+    "description": "UNKNOWN"
+  }
+]

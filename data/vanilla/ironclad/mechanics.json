@@ -1,0 +1,34 @@
+{
+  "rules": [
+    {
+      "name": "HP và Energy",
+      "rule": "Bloodletting mất 3 HP để nhận 2 Energy, hoặc 3 Energy khi nâng cấp.",
+      "evidence": [
+        "cards:BLOODLETTING"
+      ]
+    },
+    {
+      "name": "Exhaust",
+      "rule": "Card Exhaust rời vòng rút cho đến hết combat. Hiệu ứng từng card có thể tận dụng hành động này.",
+      "evidence": [
+        "keywords:EXHAUST",
+        "cards:DARK_EMBRACE"
+      ]
+    },
+    {
+      "name": "Hồi HP",
+      "rule": "Burning Blood hồi HP ở cuối combat theo mô tả relic.",
+      "evidence": [
+        "relics:BURNING_BLOOD"
+      ]
+    }
+  ],
+  "token_ids": [],
+  "power_ids": [
+    "STRENGTH",
+    "VULNERABLE",
+    "DARK_EMBRACE"
+  ],
+  "resource_limits": "UNKNOWN",
+  "game_version": "v0.111.1"
+}

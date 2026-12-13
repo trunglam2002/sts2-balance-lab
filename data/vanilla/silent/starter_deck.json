@@ -1,0 +1,24 @@
+{
+  "character_id": "SILENT",
+  "starting_hp": 70,
+  "starting_gold": 99,
+  "max_energy": 3,
+  "orb_slots": "UNKNOWN",
+  "cards": [
+    "STRIKE_SILENT",
+    "STRIKE_SILENT",
+    "STRIKE_SILENT",
+    "STRIKE_SILENT",
+    "STRIKE_SILENT",
+    "DEFEND_SILENT",
+    "DEFEND_SILENT",
+    "DEFEND_SILENT",
+    "DEFEND_SILENT",
+    "DEFEND_SILENT",
+    "NEUTRALIZE",
+    "SURVIVOR"
+  ],
+  "relics": [
+    "RING_OF_THE_SNAKE"
+  ]
+}

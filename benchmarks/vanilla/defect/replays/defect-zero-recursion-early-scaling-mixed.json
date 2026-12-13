@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "defect-zero-recursion-early",
+  "character": "defect",
+  "tier": "A",
+  "scenario": "scaling",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_DEFECT:0:1",
+    "STRIKE_DEFECT:0:3",
+    "STRIKE_DEFECT:0:2",
+    "DEFEND_DEFECT:0:4",
+    "CLAW:0:1",
+    "BEAM_CELL:0:1",
+    "STRIKE_DEFECT:0:4",
+    "DEFEND_DEFECT:0:2",
+    "DEFEND_DEFECT:0:3",
+    "ZAP:0:1",
+    "DUALCAST:0:1",
+    "STRIKE_DEFECT:0:1",
+    "HOLOGRAM:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_DEFECT:0:2",
+      "DEFEND_DEFECT:0:2",
+      "BEAM_CELL:0:1",
+      "DEFEND_DEFECT:0:3",
+      "STRIKE_DEFECT:0:4",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:1",
+      "DEFEND_DEFECT:0:4",
+      "CLAW:0:1"
+    ],
+    [
+      "DEFEND_DEFECT:0:3",
+      "STRIKE_DEFECT:0:2",
+      "DUALCAST:0:1",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:1",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:2",
+      "BEAM_CELL:0:1",
+      "STRIKE_DEFECT:0:4"
+    ],
+    [
+      "CLAW:0:1",
+      "DUALCAST:0:1",
+      "STRIKE_DEFECT:0:2",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:3",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:1",
+      "DEFEND_DEFECT:0:4",
+      "DEFEND_DEFECT:0:2",
+      "DEFEND_DEFECT:0:1"
+    ],
+    [
+      "DEFEND_DEFECT:0:3",
+      "DEFEND_DEFECT:0:4",
+      "STRIKE_DEFECT:0:2",
+      "DUALCAST:0:1",
+      "ZAP:0:1",
+      "BEAM_CELL:0:1",
+      "CLAW:0:1",
+      "STRIKE_DEFECT:0:4",
+      "STRIKE_DEFECT:0:1",
+      "STRIKE_DEFECT:0:3"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "recursion",
+      "value": "DUALCAST:0:1"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "CLAW:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:3",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:4",
+        "target": "A"
+      },
+      {
+        "card": "ZAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "DUALCAST:0:1"
+      },
+      {
+        "card": "HOLOGRAM:0:1"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      }
+    ],
+    [
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:3"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:4",
+        "target": "A"
+      },
+      {
+        "card": "ZAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "CLAW:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:1"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:4"
+      }
+    ],
+    [
+      {
+        "card": "DUALCAST:0:1"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      },
+      {
+        "card": "ZAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "CLAW:0:1",
+        "target": "A"
+      },
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:4",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_DEFECT:0:3"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:3",
+        "target": "A"
+      },
+      {
+        "card": "ZAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:1"
+      }
+    ],
+    [
+      {
+        "card": "CLAW:0:1",
+        "target": "A"
+      },
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      },
+      {
+        "card": "ZAP:0:1"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:4",
+        "target": "A"
+      }
+    ]
+  ]
+}

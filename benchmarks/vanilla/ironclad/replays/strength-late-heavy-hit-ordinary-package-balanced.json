@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "strength-late",
+  "scenario": "heavy-hit",
+  "draw": "ordinary",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Mixed opening, illustrative scenario.",
+  "draw_pile": [
+    "BASH:1:1",
+    "TWIN_STRIKE:1:2",
+    "THUNDERCLAP:1:1",
+    "DEFEND_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:1",
+    "INFLAME:1:1",
+    "UPPERCUT:1:1",
+    "POMMEL_STRIKE:0:1",
+    "SHRUG_IT_OFF:1:1",
+    "STRIKE_IRONCLAD:0:2",
+    "DEMON_FORM:1:1",
+    "DEFEND_IRONCLAD:0:1",
+    "IRON_WAVE:0:1",
+    "TWIN_STRIKE:1:1",
+    "DEFEND_IRONCLAD:0:4",
+    "DEFEND_IRONCLAD:0:3"
+  ],
+  "reshuffles": [
+    [
+      "TWIN_STRIKE:1:2",
+      "DEFEND_IRONCLAD:0:4",
+      "STRIKE_IRONCLAD:0:2",
+      "POMMEL_STRIKE:0:1",
+      "UPPERCUT:1:1",
+      "BASH:1:1",
+      "DEFEND_IRONCLAD:0:1",
+      "SHRUG_IT_OFF:1:1",
+      "STRIKE_IRONCLAD:0:1",
+      "THUNDERCLAP:1:1",
+      "DEFEND_IRONCLAD:0:2",
+      "IRON_WAVE:0:1",
+      "TWIN_STRIKE:1:1"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "BASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "TWIN_STRIKE:1:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "INFLAME:1:1"
+      },
+      {
+        "card": "UPPERCUT:1:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEMON_FORM:1:1"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:3"
+      },
+      {
+        "card": "TWIN_STRIKE:1:2",
+        "target": "A"
+      },
+      {
+        "card": "POMMEL_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SHRUG_IT_OFF:1:1"
+      },
+      {
+        "card": "THUNDERCLAP:1:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      }
+    ]
+  ]
+}

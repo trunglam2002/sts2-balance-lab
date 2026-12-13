@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "frontload",
+  "kind": "synthetic",
+  "evidence": "ESTIMATED",
+  "encounter_id": null,
+  "horizon": 3,
+  "player": {
+    "hp": 80,
+    "max_hp": 80,
+    "block": 0,
+    "powers": {}
+  },
+  "enemies": {
+    "A": {
+      "hp": 52,
+      "block": 0,
+      "strength": 0,
+      "vulnerable": 0,
+      "weak": 0,
+      "intents": [
+        {
+          "hits": [],
+          "block": 0
+        },
+        {
+          "hits": [
+            7
+          ],
+          "block": 0
+        },
+        {
+          "hits": [
+            9
+          ],
+          "block": 0
+        }
+      ]
+    }
+  },
+  "enemy_order": [
+    "A"
+  ],
+  "rng_assumptions": "Explicit initial and discard permutations per replay. No sampled enemy intents.",
+  "damage_rules": "Powered attacks apply Strength, then Weak x0.75 and Vulnerable x1.5. With integer Block, truncate Block spent and unblocked HP loss per hit, then cap at remaining HP. Self-loss bypasses Block and attack modifiers.",
+  "buff_debuff_rules": "No initial powers. Surviving enemy Weak and Vulnerable tick after the enemy side. Enemy Block is replaced by its declared intent Block before attacks.",
+  "termination_rules": "End on victory, defeat or horizon. Victory stops additional player actions and enemy hits and triggers capped Burning Blood healing. Horizon provides no healing."
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "DARK_ORB",
+    "name": "Dark",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN"
+  },
+  {
+    "id": "FROST_ORB",
+    "name": "Frost",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN"
+  },
+  {
+    "id": "GLASS_ORB",
+    "name": "Glass",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN"
+  },
+  {
+    "id": "LIGHTNING_ORB",
+    "name": "Lightning",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN"
+  },
+  {
+    "id": "PLASMA_ORB",
+    "name": "Plasma",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN"
+  }
+]

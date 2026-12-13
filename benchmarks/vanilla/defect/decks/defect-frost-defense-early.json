@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-frost-defense-early",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "frost-defense",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "COLD_SNAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "COOLHEADED",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "GLACIER",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "COLD_SNAP",
+    "COOLHEADED",
+    "GLACIER"
+  ],
+  "gameplay_strategy": "Build Frost before enemy attacks and Evoke it when facing heavy hits.",
+  "trade_offs": "Frost occupies slots that could produce damage. Block may expire before use.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "COLD_SNAP": 1,
+      "COOLHEADED": 1,
+      "GLACIER": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Common": 2,
+      "Uncommon": 1
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

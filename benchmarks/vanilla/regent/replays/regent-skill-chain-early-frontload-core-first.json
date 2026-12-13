@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-skill-chain-early",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "frontload",
+  "draw": "core-first",
+  "strategy": "package-policy",
+  "seed": 6040,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "GATHER_LIGHT:0:1",
+    "LUNAR_BLAST:0:1",
+    "PROPHESIZE:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:2",
+    "STRIKE_REGENT:0:4",
+    "FALLING_STAR:0:1",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:4",
+    "STRIKE_REGENT:0:3",
+    "VENERATE:0:1",
+    "DEFEND_REGENT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "PROPHESIZE:0:1",
+      "DEFEND_REGENT:0:2",
+      "DEFEND_REGENT:0:3",
+      "LUNAR_BLAST:0:1",
+      "STRIKE_REGENT:0:1",
+      "FALLING_STAR:0:1",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:4",
+      "STRIKE_REGENT:0:3",
+      "GATHER_LIGHT:0:1",
+      "STRIKE_REGENT:0:4"
+    ],
+    [
+      "PROPHESIZE:0:1",
+      "FALLING_STAR:0:1",
+      "STRIKE_REGENT:0:2",
+      "LUNAR_BLAST:0:1",
+      "DEFEND_REGENT:0:2",
+      "DEFEND_REGENT:0:3",
+      "STRIKE_REGENT:0:3",
+      "STRIKE_REGENT:0:1",
+      "VENERATE:0:1",
+      "DEFEND_REGENT:0:4",
+      "DEFEND_REGENT:0:1"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "PROPHESIZE:0:1"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "LUNAR_BLAST:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_REGENT:0:1"
+      },
+      {
+        "card": "PROPHESIZE:0:1"
+      },
+      {
+        "card": "LUNAR_BLAST:0:1",
+        "target": "A"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "PROPHESIZE:0:1"
+      },
+      {
+        "card": "LUNAR_BLAST:0:1",
+        "target": "A"
+      }
+    ]
+  ]
+}

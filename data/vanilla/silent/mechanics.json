@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "name": "Discard và Sly",
+      "rule": "Survivor yêu cầu discard một card. Sly chơi card miễn phí nếu card bị discard khỏi tay trước khi lượt kết thúc.",
+      "evidence": [
+        "cards:SURVIVOR",
+        "keywords:SLY"
+      ]
+    },
+    {
+      "name": "Poison",
+      "rule": "Đối tượng bị Poison mất HP lúc bắt đầu lượt của nó. Poison giảm 1 mỗi lượt.",
+      "evidence": [
+        "powers:POISON"
+      ]
+    },
+    {
+      "name": "Shiv",
+      "rule": "Shiv gây 4 damage, hoặc 6 khi nâng cấp. Accuracy bổ sung damage cho Shiv.",
+      "evidence": [
+        "cards:SHIV",
+        "cards:ACCURACY"
+      ]
+    },
+    {
+      "name": "Relic khởi đầu",
+      "rule": "Ring of the Snake cho rút thêm 2 card khi bắt đầu combat.",
+      "evidence": [
+        "relics:RING_OF_THE_SNAKE"
+      ]
+    }
+  ],
+  "token_ids": [
+    "SHIV"
+  ],
+  "power_ids": [
+    "POISON",
+    "ACCURACY"
+  ],
+  "resource_limits": "UNKNOWN",
+  "game_version": "v0.111.1"
+}

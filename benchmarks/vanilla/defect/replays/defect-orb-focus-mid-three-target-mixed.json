@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "defect-orb-focus-mid",
+  "character": "defect",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_DEFECT:0:2",
+    "STRIKE_DEFECT:0:3",
+    "STRIKE_DEFECT:0:2",
+    "ZAP:0:1",
+    "DEFRAGMENT:1:1",
+    "SWEEPING_BEAM:0:1",
+    "DEFEND_DEFECT:0:1",
+    "DEFEND_DEFECT:0:3",
+    "DEFEND_DEFECT:0:4",
+    "DUALCAST:0:1",
+    "BALL_LIGHTNING:0:1",
+    "BALL_LIGHTNING:1:1",
+    "STRIKE_DEFECT:0:1",
+    "CAPACITOR:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_DEFECT:0:2",
+      "DEFEND_DEFECT:0:3",
+      "BALL_LIGHTNING:0:1",
+      "DEFEND_DEFECT:0:4",
+      "SWEEPING_BEAM:0:1",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:2",
+      "DUALCAST:0:1",
+      "DEFEND_DEFECT:0:1"
+    ],
+    [
+      "ZAP:0:1",
+      "DEFEND_DEFECT:0:3",
+      "STRIKE_DEFECT:0:2",
+      "STRIKE_DEFECT:0:1",
+      "SWEEPING_BEAM:0:1",
+      "DEFEND_DEFECT:0:4",
+      "BALL_LIGHTNING:1:1",
+      "DEFEND_DEFECT:0:2",
+      "BALL_LIGHTNING:0:1",
+      "STRIKE_DEFECT:0:3"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "lightning_target",
+      "value": "C"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "C"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "C"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "C"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "DEFRAGMENT:1:1"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:3",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "SWEEPING_BEAM:0:1"
+      },
+      {
+        "card": "BALL_LIGHTNING:0:1",
+        "target": "B"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      }
+    ],
+    [
+      {
+        "card": "CAPACITOR:0:1"
+      },
+      {
+        "card": "BALL_LIGHTNING:1:1",
+        "target": "B"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:3"
+      }
+    ],
+    [
+      {
+        "card": "SWEEPING_BEAM:0:1"
+      },
+      {
+        "card": "BALL_LIGHTNING:0:1",
+        "target": "C"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:4"
+      }
+    ],
+    [
+      {
+        "card": "DUALCAST:0:1"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:1"
+      },
+      {
+        "card": "ZAP:0:1"
+      }
+    ]
+  ]
+}

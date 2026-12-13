@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "exhaust-late",
+  "archetype": "exhaust",
+  "stage": "late",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "ordinary_reference",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "FEEL_NO_PAIN",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "SECOND_WIND",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "ASHEN_STRIKE",
+      "count": 2,
+      "upgrade": 1
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "THUNDERCLAP",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BURNING_PACT",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SHRUG_IT_OFF",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "UPPERCUT",
+      "count": 1,
+      "upgrade": 1
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "FEEL_NO_PAIN",
+    "SECOND_WIND",
+    "ASHEN_STRIKE",
+    "BURNING_PACT"
+  ],
+  "support_cards": [
+    "BASH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "SHRUG_IT_OFF",
+    "STRIKE_IRONCLAD",
+    "THUNDERCLAP",
+    "UPPERCUT"
+  ],
+  "gameplay_strategy": "Establish Feel No Pain, then Exhaust expendable cards before Ashen Strike.",
+  "setup_requirements": "Keep disposable non-Attacks for Second Wind. Burning Pact selects a card before drawing.",
+  "trade_offs": "Exhaust makes the cycle thinner and can permanently remove needed Block or unplayed Powers.",
+  "acquisition_assumptions": {
+    "added": {
+      "FEEL_NO_PAIN": 1,
+      "SECOND_WIND": 1,
+      "ASHEN_STRIKE": 2,
+      "IRON_WAVE": 1,
+      "THUNDERCLAP": 1,
+      "BURNING_PACT": 1,
+      "SHRUG_IT_OFF": 1,
+      "UPPERCUT": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 3
+    },
+    "upgrade_budget": 8,
+    "added_by_rarity": {
+      "Common": 3,
+      "Uncommon": 6,
+      "Rare": 0
+    },
+    "note": "Assume these rewards, removals and upgrades are obtained by this stage.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

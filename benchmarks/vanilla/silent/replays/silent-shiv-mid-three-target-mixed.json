@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "silent-shiv-mid",
+  "character": "silent",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_SILENT:0:1",
+    "BLADE_DANCE:1:1",
+    "STRIKE_SILENT:0:2",
+    "STRIKE_SILENT:0:3",
+    "BLADE_DANCE:0:1",
+    "ACCURACY:0:1",
+    "STRIKE_SILENT:0:4",
+    "BACKFLIP:0:1",
+    "DEFEND_SILENT:0:4",
+    "DEFEND_SILENT:0:2",
+    "CLOAK_AND_DAGGER:0:1",
+    "DEFEND_SILENT:0:3",
+    "DEFEND_SILENT:0:5",
+    "SURVIVOR:0:1",
+    "NEUTRALIZE:0:1",
+    "STRIKE_SILENT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_SILENT:0:2",
+      "DEFEND_SILENT:0:1",
+      "BACKFLIP:0:1",
+      "STRIKE_SILENT:0:3",
+      "DEFEND_SILENT:0:5",
+      "DEFEND_SILENT:0:4",
+      "SURVIVOR:0:1",
+      "DEFEND_SILENT:0:2",
+      "CLOAK_AND_DAGGER:0:1",
+      "DEFEND_SILENT:0:3",
+      "BLADE_DANCE:0:1",
+      "STRIKE_SILENT:0:4"
+    ],
+    [
+      "CLOAK_AND_DAGGER:0:1",
+      "DEFEND_SILENT:0:2",
+      "DEFEND_SILENT:0:5",
+      "STRIKE_SILENT:0:3",
+      "DEFEND_SILENT:0:4",
+      "STRIKE_SILENT:0:2",
+      "DEFEND_SILENT:0:3",
+      "STRIKE_SILENT:0:1",
+      "DEFEND_SILENT:0:1",
+      "BACKFLIP:0:1",
+      "NEUTRALIZE:0:1",
+      "SURVIVOR:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "discard",
+      "value": "DEFEND_SILENT:0:4"
+    },
+    {
+      "kind": "discard",
+      "value": "DEFEND_SILENT:0:4"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "ACCURACY:0:1"
+      },
+      {
+        "card": "DEFEND_SILENT:0:1"
+      },
+      {
+        "card": "BLADE_DANCE:1:1"
+      },
+      {
+        "card": "SHIV:0:created-1",
+        "target": "B"
+      },
+      {
+        "card": "SHIV:0:created-2",
+        "target": "B"
+      },
+      {
+        "card": "SHIV:0:created-3",
+        "target": "B"
+      },
+      {
+        "card": "SHIV:0:created-4",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "CLOAK_AND_DAGGER:0:1"
+      },
+      {
+        "card": "BACKFLIP:0:1"
+      },
+      {
+        "card": "SHIV:0:created-5",
+        "target": "C"
+      },
+      {
+        "card": "SURVIVOR:0:1"
+      }
+    ],
+    [
+      {
+        "card": "BACKFLIP:0:1"
+      },
+      {
+        "card": "DEFEND_SILENT:0:1"
+      },
+      {
+        "card": "NEUTRALIZE:0:1",
+        "target": "C"
+      },
+      {
+        "card": "STRIKE_SILENT:0:1",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "CLOAK_AND_DAGGER:0:1"
+      },
+      {
+        "card": "SURVIVOR:0:1"
+      },
+      {
+        "card": "SHIV:0:created-6",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "CLOAK_AND_DAGGER:0:1"
+      },
+      {
+        "card": "BLADE_DANCE:0:1"
+      },
+      {
+        "card": "SHIV:0:created-7",
+        "target": "C"
+      },
+      {
+        "card": "SHIV:0:created-8",
+        "target": "C"
+      },
+      {
+        "card": "SHIV:0:created-9",
+        "target": "A"
+      },
+      {
+        "card": "SHIV:0:created-10",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_SILENT:0:4",
+        "target": "A"
+      }
+    ]
+  ]
+}

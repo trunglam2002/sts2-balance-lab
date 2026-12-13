@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "block-mid",
+  "scenario": "three-target",
+  "draw": "ordinary",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Mixed opening, illustrative scenario.",
+  "draw_pile": [
+    "BASH:1:1",
+    "IRON_WAVE:0:1",
+    "THUNDERCLAP:0:1",
+    "DEFEND_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:3",
+    "TAUNT:1:1",
+    "DEFEND_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:2",
+    "SHRUG_IT_OFF:0:1",
+    "DEFEND_IRONCLAD:0:4",
+    "BLOOD_WALL:1:1",
+    "DEFEND_IRONCLAD:0:3",
+    "BLOOD_WALL:0:1",
+    "BODY_SLAM:1:1",
+    "STRIKE_IRONCLAD:0:1"
+  ],
+  "reshuffles": [
+    [
+      "THUNDERCLAP:0:1",
+      "DEFEND_IRONCLAD:0:1",
+      "BASH:1:1",
+      "STRIKE_IRONCLAD:0:3",
+      "SHRUG_IT_OFF:0:1",
+      "BLOOD_WALL:1:1",
+      "DEFEND_IRONCLAD:0:2",
+      "IRON_WAVE:0:1",
+      "TAUNT:1:1",
+      "DEFEND_IRONCLAD:0:4",
+      "STRIKE_IRONCLAD:0:2"
+    ],
+    [
+      "BODY_SLAM:1:1",
+      "STRIKE_IRONCLAD:0:1",
+      "BLOOD_WALL:0:1",
+      "THUNDERCLAP:0:1",
+      "DEFEND_IRONCLAD:0:1",
+      "SHRUG_IT_OFF:0:1",
+      "BLOOD_WALL:1:1",
+      "DEFEND_IRONCLAD:0:3",
+      "DEFEND_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:3",
+      "BASH:1:1"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "BASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "THUNDERCLAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "TAUNT:1:1",
+        "target": "A"
+      },
+      {
+        "card": "SHRUG_IT_OFF:0:1"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BLOOD_WALL:0:1"
+      },
+      {
+        "card": "BODY_SLAM:1:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BLOOD_WALL:1:1"
+      },
+      {
+        "card": "SHRUG_IT_OFF:0:1"
+      }
+    ],
+    [
+      {
+        "card": "TAUNT:1:1",
+        "target": "A"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "BODY_SLAM:1:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:4"
+      }
+    ]
+  ]
+}

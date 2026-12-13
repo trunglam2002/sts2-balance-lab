@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-stars-mid",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "multi-hit",
+  "draw": "core-first",
+  "strategy": "package-policy",
+  "seed": 6040,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "GATHER_LIGHT:0:2",
+    "SOLAR_STRIKE:1:1",
+    "GATHER_LIGHT:0:1",
+    "ASTRAL_PULSE:1:1",
+    "COMET:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:1",
+    "VENERATE:0:1",
+    "DEFEND_REGENT:0:4",
+    "FALLING_STAR:0:1",
+    "STRIKE_REGENT:0:3",
+    "DEFEND_REGENT:0:2"
+  ],
+  "reshuffles": [
+    [
+      "SOLAR_STRIKE:1:1",
+      "ASTRAL_PULSE:1:1",
+      "COMET:0:1",
+      "GATHER_LIGHT:0:2",
+      "STRIKE_REGENT:0:1",
+      "DEFEND_REGENT:0:3",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:1",
+      "VENERATE:0:1",
+      "GATHER_LIGHT:0:1"
+    ],
+    [
+      "DEFEND_REGENT:0:4",
+      "SOLAR_STRIKE:1:1",
+      "FALLING_STAR:0:1",
+      "COMET:0:1",
+      "DEFEND_REGENT:0:2",
+      "GATHER_LIGHT:0:2",
+      "STRIKE_REGENT:0:1",
+      "STRIKE_REGENT:0:3",
+      "DEFEND_REGENT:0:3",
+      "ASTRAL_PULSE:1:1"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "GATHER_LIGHT:0:2"
+      },
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "COMET:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SOLAR_STRIKE:1:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "DEFEND_REGENT:0:1"
+      },
+      {
+        "card": "VENERATE:0:1"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SOLAR_STRIKE:1:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:4"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:2"
+      },
+      {
+        "card": "COMET:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "DEFEND_REGENT:0:1"
+      },
+      {
+        "card": "DEFEND_REGENT:0:4"
+      }
+    ]
+  ]
+}

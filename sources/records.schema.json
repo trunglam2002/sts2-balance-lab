@@ -1,0 +1,464 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "card": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "description_raw",
+        "target",
+        "color",
+        "type",
+        "rarity",
+        "cost",
+        "star_cost",
+        "damage",
+        "block",
+        "hit_count",
+        "cards_draw",
+        "energy_gain",
+        "hp_loss",
+        "is_x_cost",
+        "is_x_star_cost",
+        "can_be_generated_in_combat",
+        "keywords",
+        "tags",
+        "spawns_cards",
+        "powers_applied",
+        "type_variants",
+        "vars",
+        "conditions",
+        "triggers",
+        "scaling_formula",
+        "execution_logic",
+        "multiplayer_only",
+        "upgrade"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "description_raw": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "rarity": {
+          "type": "string"
+        },
+        "cost": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "star_cost": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "damage": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "block": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "hit_count": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "cards_draw": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "energy_gain": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "hp_loss": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "is_x_cost": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "is_x_star_cost": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "can_be_generated_in_combat": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "keywords": {
+          "anyOf": [
+            {
+              "type": "array"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "tags": {
+          "anyOf": [
+            {
+              "type": "array"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "spawns_cards": {
+          "anyOf": [
+            {
+              "type": "array"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "powers_applied": {
+          "anyOf": [
+            {
+              "type": "array"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "type_variants": {
+          "anyOf": [
+            {
+              "type": "array"
+            },
+            {
+              "type": "object"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "vars": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "conditions": {
+          "type": "string"
+        },
+        "triggers": {
+          "type": "string"
+        },
+        "scaling_formula": {
+          "type": "string"
+        },
+        "execution_logic": {
+          "type": "string"
+        },
+        "multiplayer_only": {
+          "type": "boolean"
+        },
+        "upgrade": {
+          "type": "object",
+          "required": [
+            "description",
+            "changes"
+          ],
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "changes": {
+              "anyOf": [
+                {
+                  "type": "object"
+                },
+                {
+                  "const": "UNKNOWN"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "relic": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "description",
+        "description_raw",
+        "rarity_key",
+        "pool",
+        "merchant_price",
+        "notes"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "description_raw": {
+          "type": "string"
+        },
+        "rarity_key": {
+          "type": "string"
+        },
+        "pool": {
+          "type": "string"
+        },
+        "merchant_price": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array"
+            },
+            {
+              "type": "object"
+            }
+          ]
+        }
+      }
+    },
+    "starter_deck": {
+      "type": "object",
+      "required": [
+        "starting_hp",
+        "starting_gold",
+        "max_energy",
+        "orb_slots",
+        "character_id",
+        "cards",
+        "relics"
+      ],
+      "properties": {
+        "starting_hp": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "starting_gold": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "max_energy": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "orb_slots": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "character_id": {
+          "type": "string"
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "relics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "mechanics": {
+      "type": "object",
+      "required": [
+        "game_version",
+        "rules",
+        "power_ids",
+        "token_ids",
+        "resource_limits"
+      ],
+      "properties": {
+        "game_version": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "rule",
+              "evidence"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "rule": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "power_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "token_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "resource_limits": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

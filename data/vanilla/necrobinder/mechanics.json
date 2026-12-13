@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "name": "Summon Osty",
+      "rule": "Summon gọi Osty hoặc tăng Max HP của Osty nếu đã được gọi. Bodyguard có Summon 5, tăng lên 7 khi nâng cấp. Die For You để Osty nhận attack damage còn lại sau block.",
+      "evidence": [
+        "glossary:SUMMON",
+        "cards:BODYGUARD",
+        "powers:DIE_FOR_YOU"
+      ]
+    },
+    {
+      "name": "Unleash",
+      "rule": "Mô tả cơ bản ghi Osty gây 6 damage cộng HP hiện tại của Osty. Upgrade có delta calculationbase +3 trong nguồn; mô tả nâng cấp và thứ tự áp dụng modifier là UNKNOWN.",
+      "evidence": [
+        "cards:UNLEASH"
+      ]
+    },
+    {
+      "name": "Doom và Soul",
+      "rule": "Theo mô tả power, Doom giết đối tượng có HP không lớn hơn Doom ở cuối lượt địch. Soul rút 2 card, hoặc 3 khi nâng cấp.",
+      "evidence": [
+        "powers:DOOM",
+        "cards:SOUL"
+      ]
+    },
+    {
+      "name": "Relic khởi đầu",
+      "rule": "Bound Phylactery kích Summon 1 ở đầu lượt của người chơi.",
+      "evidence": [
+        "relics:BOUND_PHYLACTERY"
+      ]
+    }
+  ],
+  "token_ids": [
+    "SOUL"
+  ],
+  "power_ids": [
+    "DOOM",
+    "DIE_FOR_YOU"
+  ],
+  "resource_limits": "UNKNOWN",
+  "game_version": "v0.111.1"
+}

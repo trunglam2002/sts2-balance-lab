@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "hp-loss-late",
+  "archetype": "hp-loss",
+  "stage": "late",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "ordinary_reference",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BLOODLETTING",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "RUPTURE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "HEMOKINESIS",
+      "count": 2,
+      "upgrade": 1
+    },
+    {
+      "id": "SPITE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BREAKTHROUGH",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BLOOD_WALL",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "UPPERCUT",
+      "count": 1,
+      "upgrade": 1
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "RUPTURE",
+    "BLOODLETTING",
+    "HEMOKINESIS",
+    "SPITE"
+  ],
+  "support_cards": [
+    "BASH",
+    "BLOOD_WALL",
+    "BREAKTHROUGH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "STRIKE_IRONCLAD",
+    "UPPERCUT"
+  ],
+  "gameplay_strategy": "Play Rupture before controlled self-damage, then spend extra Energy and follow with Spite.",
+  "setup_requirements": "Rupture needs a separate HP-loss card. Spite needs HP loss during the current player turn.",
+  "trade_offs": "Extra Energy and Strength consume HP even behind Block. Burning Blood only pays on victory.",
+  "acquisition_assumptions": {
+    "added": {
+      "BLOODLETTING": 1,
+      "RUPTURE": 1,
+      "HEMOKINESIS": 2,
+      "SPITE": 1,
+      "BREAKTHROUGH": 1,
+      "IRON_WAVE": 1,
+      "BLOOD_WALL": 1,
+      "UPPERCUT": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 3
+    },
+    "upgrade_budget": 9,
+    "added_by_rarity": {
+      "Common": 3,
+      "Uncommon": 6,
+      "Rare": 0
+    },
+    "note": "Assume these rewards, removals and upgrades are obtained by this stage.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

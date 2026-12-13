@@ -1,0 +1,41 @@
+{
+  "rules": [
+    {
+      "name": "Orb slots",
+      "rule": "Defect bắt đầu với 3 slot. Channel đặt Orb vào slot trống đầu tiên. Khi đầy, Channel kích hoạt Orb đầu tiên để giải phóng chỗ.",
+      "evidence": [
+        "characters:DEFECT",
+        "glossary:CHANNELING"
+      ]
+    },
+    {
+      "name": "Evoke",
+      "rule": "Glossary của bản này chỉ định Evoke chung dùng Orb ở ngoài cùng bên phải. Dualcast kích hoạt Orb đó hai lần.",
+      "evidence": [
+        "glossary:EVOKE",
+        "cards:DUALCAST"
+      ]
+    },
+    {
+      "name": "Focus",
+      "rule": "Focus thay đổi hiệu lực Orb. Plasma được mô tả là ngoại lệ.",
+      "evidence": [
+        "powers:FOCUS",
+        "orbs:PLASMA_ORB"
+      ]
+    },
+    {
+      "name": "Relic khởi đầu",
+      "rule": "Cracked Core Channel 1 Lightning khi bắt đầu combat.",
+      "evidence": [
+        "relics:CRACKED_CORE"
+      ]
+    }
+  ],
+  "token_ids": [],
+  "power_ids": [
+    "FOCUS"
+  ],
+  "resource_limits": "UNKNOWN",
+  "game_version": "v0.111.1"
+}

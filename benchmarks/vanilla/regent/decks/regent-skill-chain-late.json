@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "regent-skill-chain-late",
+  "character": "regent",
+  "tier": "A",
+  "archetype": "skill-chain",
+  "stage": "late",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_REGENT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_REGENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "FALLING_STAR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "VENERATE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "GATHER_LIGHT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "LUNAR_BLAST",
+      "count": 2,
+      "upgrade": 1
+    },
+    {
+      "id": "PROPHESIZE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "MAKE_IT_SO",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "REFINE_BLADE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "GATHER_LIGHT",
+    "LUNAR_BLAST",
+    "MAKE_IT_SO",
+    "PROPHESIZE",
+    "REFINE_BLADE"
+  ],
+  "gameplay_strategy": "Play Skills before Lunar Blast and recover Make It So on each third Skill.",
+  "trade_offs": "Draw spends Energy and may cap the hand. Lunar Blast has a weak floor without Skills.",
+  "starting_relic": "DIVINE_RIGHT",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "GATHER_LIGHT": 2,
+      "LUNAR_BLAST": 2,
+      "PROPHESIZE": 1,
+      "MAKE_IT_SO": 1,
+      "REFINE_BLADE": 1
+    },
+    "removed": {
+      "STRIKE_REGENT": 2
+    },
+    "added_by_rarity": {
+      "Common": 3,
+      "Uncommon": 3,
+      "Rare": 1
+    },
+    "upgrade_budget": 2,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

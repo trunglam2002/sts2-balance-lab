@@ -1,0 +1,278 @@
+﻿<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vanilla Benchmark | STS2 Balance Lab</title>
+<style>
+:root{color-scheme:dark;--bg:#141516;--surface:#1e2022;--ink:#f5eee2;--muted:#c2bcb2;--line:#414143;--accent:#efa56c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,sans-serif}
+main{max-width:1440px;margin:auto;padding:34px clamp(14px,4vw,56px) 48px}
+header{border-bottom:1px solid var(--line);padding-bottom:18px}h1{font:clamp(2.3rem,5vw,4rem)/1.1 Georgia,serif;margin:6px 0}
+h2{font:1.65rem Georgia,serif;margin:26px 0 10px}p{color:var(--muted);margin:6px 0}a{color:var(--accent)}
+.controls,.compare,.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0}
+.compare label,.legend span{white-space:nowrap}
+select{display:block;min-width:135px;margin-top:3px;padding:7px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:5px}
+fieldset{border:1px solid var(--line);padding:8px 14px;border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{margin:0;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:7px}
+figcaption{font-weight:700}svg{width:100%;height:auto;display:block}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead{background:var(--surface)}details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer}
+footer{margin-top:24px}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header>
+<p id="version"></p>
+<h1>Vanilla Benchmark</h1>
+<p id="inventory"></p>
+</header>
+<div class="controls">
+<label>Character<select id="character"></select></label>
+<label>Archetype<select id="archetype"></select></label>
+<label>Giai đoạn<select id="stage"></select></label>
+<label>Scenario<select id="scenario"></select></label>
+<label>Draw variation<select id="draw"></select></label>
+<label>Benchmark tier<select id="tier"></select></label>
+<label>HP người chơi<select id="hp"></select></label>
+<label>Policy seed<select id="policy"></select></label>
+<label>Thống kê<select id="stat"></select></label>
+</div>
+<fieldset>
+<legend>Archetype so sánh</legend>
+<div class="compare" id="compare"></div>
+</fieldset>
+<p id="profile"></p>
+<p id="status" role="status"></p>
+<div class="legend" id="legend"></div>
+<div class="grid" id="plots"></div>
+<h2>Kết quả replay</h2>
+<div class="scroll" id="totals"></div>
+<h2>Trade-offs và diễn biến từng lượt</h2>
+<div id="turns"></div>
+<footer>
+<a href="vanilla-benchmark.json">JSON</a> · <a href="BENCHMARK_COVERAGE.md">Coverage</a> ·
+<a href="VALIDATION_REPORT.md">Validation</a> · <a href="KNOWN_LIMITATIONS.md">Giới hạn</a>
+ · <a href="POLICY_EVALUATION.md">Policy</a> · <a href="CUSTOM_INTEGRATION_GUIDE.md">Custom integration</a>
+</footer>
+</main>
+<script type="application/json" id="benchmark-data">BENCHMARK_PAYLOAD</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("benchmark-data").textContent);
+const decks = new Map(data.decks.map(deck => [deck.id, deck]));
+const title = text => text.replace(/(^|-)([a-z])/g, (_, space, letter) => (space ? " " : "") + letter.toUpperCase());
+const route = deck => [deck.character, deck.archetype].join("/");
+const routeName = deck => title(deck.character) + " · " + title(deck.archetype);
+const routes = new Map(data.decks.map(deck => [route(deck), routeName(deck)]));
+const selected = new Set(["ironclad/strength", "silent/poison", "defect/orb-focus", "regent/forge", "necrobinder/doom"]);
+const palette = ["#ffad76","#75d4cb","#f6ce6a","#c2a7ff","#f98cb3","#9eda79","#9dbdff","#e0d4c0"];
+const profileNames = {frontload:"Frontload", scaling:"Scaling", "heavy-hit":"Heavy-hit", "multi-hit":"Multi-hit", "three-target":"Three-target AoE"};
+
+function node(name, contents, attributes = {}, namespace) {
+  const element = namespace ? document.createElementNS(namespace, name) : document.createElement(name);
+  if (contents !== null) element.textContent = contents;
+  for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+  return element;
+}
+function svg(name, attributes, label = null) {
+  return node(name, label, attributes, "http://www.w3.org/2000/svg");
+}
+function options(id, choices, value) {
+  $(id).replaceChildren(...choices.map(([key, label]) => node("option", label, {value:key})));
+  $(id).value = choices.some(([key]) => key === value) ? value : choices[0][0];
+}
+function table(headings, rows) {
+  const table = node("table", null);
+  const head = node("thead", null);
+  const header = node("tr", null);
+  header.append(...headings.map(label => node("th", label, {scope:"col"})));
+  head.append(header);
+  const body = node("tbody", null);
+  for (const cells of rows) {
+    const row = node("tr", null);
+    row.append(...cells.map((value, index) => node(index ? "td" : "th", value ?? "—",
+                                                   index ? {} : {scope:"row"})));
+    body.append(row);
+  }
+  table.append(head, body);
+  return table;
+}
+function display(row) {
+  return routeName(decks.get(row.deck)) + (["package-policy","package-balanced"].includes(row.strategy) ? "" : " · " + row.strategy);
+}
+function plot(label, rows, horizon, key) {
+  const figure = node("figure", null);
+  figure.append(node("figcaption", label));
+  const image = svg("svg", {viewBox:"0 0 520 184", role:"img", "aria-label":label});
+  const points = rows.map(row => row.turns.map(turn => turn[key]));
+  const step = Math.max(1, Math.ceil(Math.max(0, ...points.flat()) / 4));
+  const x = index => 46 + index * 444 / Math.max(1, horizon - 1);
+  const y = value => 148 - value * 128 / (4 * step);
+  for (let tick = 0; tick <= 4; tick++) {
+    const top = y(tick * step);
+    image.append(svg("line",{x1:45,x2:498,y1:top,y2:top,stroke:"#444548"}));
+    image.append(svg("text",{x:39,y:top+4,fill:"#c2bcb2","text-anchor":"end","font-size":12},tick*step));
+  }
+  for (let i=0; i<horizon; i++) {
+    image.append(svg("text",{x:x(i),y:172,fill:"#c2bcb2","text-anchor":"middle","font-size":12},"T"+(i+1)));
+  }
+  points.forEach((values, index) => {
+    const stroke = palette[index % palette.length];
+    image.append(svg("polyline",{points:values.map((value,i) => [x(i),y(value)].join(",")).join(" "),
+                                fill:"none",stroke,"stroke-width":2.5}));
+    values.forEach((value, i) => {
+      const dot = svg("circle",{cx:x(i),cy:y(value),r:3,fill:stroke});
+      dot.append(svg("title",{},display(rows[index])+" · T"+(i+1)+" · "+value));
+      image.append(dot);
+    });
+  });
+  figure.append(image);
+  return figure;
+}
+function ledger(values) {
+  return Object.entries(values).filter(([,count]) => count).map(([name,count]) => name + " " + count).join(" · ");
+}
+function detail(row) {
+  const deck = decks.get(row.deck);
+  const detail = node("details", null);
+  detail.append(node("summary", display(row)), node("p", deck.gameplay_strategy), node("p", deck.trade_offs),
+                node("p", "Draw gốc · " + row.draw),
+                node("p", "Tạo · " + ledger(row.resources.generated)),
+                node("p", "Dùng hoặc hết hạn · " + ledger(row.resources.consumed)));
+  const links = node("p", null);
+  links.append(node("a", "Replay input", {href:row.input}), document.createTextNode(" · "),
+               node("a", "Replay result", {href:row.result}));
+  const turns = node("div", null, {class:"scroll"});
+  turns.append(table(["Lượt","Damage","Tích lũy","Block","Effective Block","HP mất","HP mất ròng","Energy","Setup","Doom HP"],
+    row.turns.map(turn => [turn.turn,turn.damage,turn.cumulative_damage,turn.block_gained,turn.effective_block,
+      turn.hp_lost,turn.net_hp_lost ?? turn.hp_lost-turn.hp_recovered,turn.energy_spent,turn.setup_energy,turn.executed_hp])));
+  detail.append(links, turns);
+  return detail;
+}
+function visibleRoutes() {
+  const character = $("character").value, archetype = $("archetype").value;
+  return [...routes].filter(([key]) => (character === "all" || key.startsWith(character + "/")) &&
+                                      (archetype === "all" || key === archetype));
+}
+function renderChoices() {
+  const choices = visibleRoutes().map(([key,label]) => {
+    const check = node("input", null, {type:"checkbox"});
+    check.checked = selected.has(key);
+    check.addEventListener("change", () => {
+      if (check.checked) selected.add(key);
+      else selected.delete(key);
+      render();
+    });
+    const box = node("label", null);
+    box.append(check, document.createTextNode(label));
+    return box;
+  });
+  $("compare").replaceChildren(...choices);
+}
+function renderSeeded(profile, allowed) {
+  const stat = $("stat").value;
+  const filters = [[$("tier").value, "tier"], [$("stage").value, "stage"],
+                   [$("policy").value, "policy"]];
+  const rows = data.seeded_groups.filter(row => {
+    const deck = decks.get(row.deck);
+    return row.scenario === profile.id && row.hp_profile === $("hp").value &&
+      filters.every(([value,key]) => value === "all" || row[key] === value) &&
+      allowed.has(route(deck)) && selected.has(route(deck));
+  });
+  const value = summary => (summary[stat] ?? "—") + " (n=" + summary.n + ")";
+  const milestones = ["T1","T3","T5","T10"];
+  $("status").textContent = rows.length
+    ? rows.length + " nhóm seed. Damage tại mốc chỉ tính trận có lượt quan sát. Kill turn chỉ tính trận thắng. P10/P90 cần n ≥ 10."
+    : "Bộ lọc hiện tại chưa có mẫu seeded. Tier A Early/Late có replay Phase 6 trong bộ lọc Draw.";
+  $("legend").replaceChildren();
+  $("plots").replaceChildren();
+  const metrics = [["Actual HP damage","actual_hp_damage"],["Doom HP","doom_executed_hp"],
+    ["Effective Block","effective_block"],["HP mất","hp_lost"],["HP mất ròng","net_hp_lost"],
+    ["Setup Energy","setup_energy"],["Energy dư","energy_waste"]];
+  $("totals").replaceChildren(table(
+    ["Deck","Tier · giai đoạn","Policy","HP","N",...milestones,...metrics.map(([label])=>label),"Kill turn","Kết thúc"],
+    rows.map(row => [routeName(decks.get(row.deck)),row.tier+" · "+row.stage,row.policy,row.player.hp,row.n,
+      ...milestones.map(key => value(row.damage_milestones[key])),
+      ...metrics.map(([,key])=>value(row.totals[key])),value(row.kill_turn),ledger(row.termination)])));
+  $("turns").replaceChildren(...rows.map(row => {
+    const deck = decks.get(row.deck);
+    const detail = node("details", null);
+    const peak = "Peak quan sát · " + row.observed_peak_turn_damage + " mỗi lượt / " + row.observed_peak_hit_damage + " mỗi hit";
+    const missing = milestones.map(key => key + " · " + (ledger(row.damage_milestones[key].missing) || "đủ mẫu")).join(" / ");
+    detail.append(node("summary", routeName(deck)+" · "+row.tier+" · "+row.stage+" · "+row.policy),
+      node("p", deck.gameplay_strategy), node("p", deck.trade_offs),
+      node("p", deck.acquisition_assumptions.conditions ?? ""),
+      node("p", peak), node("p", "Mốc thiếu · "+missing),
+      node("p", "Seed "+row.seeds.join(", ")+" · "+row.bundle_key),
+      node("a", "Trace và metric theo seed", {href:row.bundle}));
+    detail.append(table(["Metric","Median","P10","P90","N"],Object.entries(row.totals)
+      .map(([key,stat])=>[key,stat.median,stat.p10,stat.p90,stat.n])));
+    return detail;
+  }));
+}
+function render() {
+  const profile = data.scenarios.find(item => item.id === $("scenario").value);
+  const tier = $("tier").value, variation = data.draw_alignment[$("draw").value];
+  const allowed = new Set(visibleRoutes().map(([key]) => key));
+  $("hp").disabled = $("policy").disabled = $("stat").disabled = Boolean(variation);
+  if (!variation) {
+    $("profile").textContent = "Scenario giả định · " + profile.horizon + " lượt · HP địch " +
+      profile.enemy_order.map(key => profile.enemies[key].hp).join(" / ");
+    renderSeeded(profile, allowed);
+    return;
+  }
+  const rows = data.replays.filter(row => {
+    const deck = decks.get(row.deck);
+    return (tier === "all" || row.tier === tier) && row.scenario === profile.id &&
+      ($("stage").value === "all" || deck.stage === $("stage").value) &&
+      row.draw === variation[row.character === "ironclad" ? "ironclad" : "phase6"] &&
+      selected.has(route(deck)) && allowed.has(route(deck));
+  });
+  $("profile").textContent = "Scenario giả định · " + profile.horizon + " lượt · HP địch " +
+    profile.enemy_order.map(key => profile.enemies[key].hp).join(" / ") +
+    " · Ironclad " + variation.ironclad + " / Phase 6 " + variation.phase6;
+  $("status").textContent = data.tiers[tier].status === "UNSUPPORTED" ? "UNSUPPORTED · Chưa có replay cho tier này."
+    : rows.length ? rows.length + " replay được chọn" : "Chọn ít nhất một archetype trong bộ lọc hiện tại.";
+  $("legend").replaceChildren(...rows.map((row,i) => {
+    const label = node("span", "● " + display(row));
+    label.style.color = palette[i % palette.length];
+    return label;
+  }));
+  $("plots").replaceChildren(...(rows.length ? [["Damage mỗi lượt","damage"],["Damage tích lũy","cumulative_damage"],
+    ["Block tạo mỗi lượt","block_gained"],["Effective Block mỗi lượt","effective_block"]]
+    .map(([label,key]) => plot(label,rows,profile.horizon,key)) : []));
+  $("totals").replaceChildren(...(rows.length ? [table(
+    ["Deck","Damage","Peak lượt","Peak hit","Effective Block","HP mất","HP mất ròng","Energy setup",
+     "Lá setup","Energy dùng","Energy dư","Doom HP","Kill turn","Kết thúc"], rows.map(row =>
+      [display(row),row.total_damage,row.peak_turn_damage,row.peak_hit_damage,row.totals.effective_block,
+       row.totals.hp_lost,row.totals.net_hp_lost,row.totals.setup_energy,row.totals.setup_cards,
+       row.totals.energy_spent,row.totals.energy_wasted,row.totals.executed_hp,row.kill_turn,row.termination]))] : []));
+  $("turns").replaceChildren(...rows.map(detail));
+}
+function updateArchetypes() {
+  const character = $("character").value;
+  options("archetype", [["all","Tất cả"], ...[...routes].filter(([key]) =>
+    character === "all" || key.startsWith(character + "/"))], $("archetype").value);
+}
+$("version").textContent = "Vanilla Solo · " + data.game_version + " · Steam " + data.steam_build;
+$("inventory").textContent = data.decks.length + " deck · " + data.replays.length + " fixture Phase 6" +
+  (data.seeded_groups ? " · " + data.seeded_groups.reduce((total,row)=>total+row.n,0) + " mẫu seeded" : "");
+options("character", [["all","Tất cả"], ...[...new Set(data.decks.map(deck => deck.character))].map(key => [key,title(key)])], "all");
+options("stage", [["all","Tất cả"],...["early","mid","late"].map(key => [key,title(key)])], "mid");
+options("scenario", Object.entries(profileNames), "scaling");
+options("draw", [...(data.seeded_groups ? [["seeded","Seeded shuffle"]] : []),
+  ["mixed","Mixed / Ordinary"],["plan","Core-first / Favorable"],["late","Core-late / Unfavorable"]], "seeded");
+options("tier", [["all","Tất cả"],...Object.entries(data.tiers).map(([key,tier]) => [key,key + " · " + tier.name])], "all");
+options("hp", [["normalized","Chuẩn hóa"],["native","HP gốc"]], "normalized");
+options("policy", [["all","Cả hai"],["legacy","Greedy đối chứng"],["search","Tìm kiếm giới hạn"]], "all");
+options("stat", [["median","Median"],["p10","P10"],["p90","P90"]], "median");
+updateArchetypes();
+$("character").addEventListener("change", () => {updateArchetypes();renderChoices();render();});
+$("archetype").addEventListener("change", () => {renderChoices();render();});
+for (const key of ["stage","scenario","draw","tier","hp","policy","stat"]) $(key).addEventListener("change", render);
+renderChoices();
+render();
+</script>
+</html>

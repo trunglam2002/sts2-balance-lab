@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-zero-recursion-mid",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "zero-recursion",
+  "stage": "mid",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 3,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "CLAW",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "BEAM_CELL",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "HOLOGRAM",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "ALL_FOR_ONE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "ALL_FOR_ONE",
+    "BEAM_CELL",
+    "CLAW",
+    "HOLOGRAM"
+  ],
+  "gameplay_strategy": "Scale Claw and retrieve zero-cost cards after using them.",
+  "trade_offs": "Retrieval requires a populated discard. Claw needs repeat cycles to pay off.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "CLAW": 2,
+      "BEAM_CELL": 1,
+      "HOLOGRAM": 1,
+      "ALL_FOR_ONE": 1
+    },
+    "removed": {
+      "STRIKE_DEFECT": 1
+    },
+    "added_by_rarity": {
+      "Common": 4,
+      "Rare": 1
+    },
+    "upgrade_budget": 1,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

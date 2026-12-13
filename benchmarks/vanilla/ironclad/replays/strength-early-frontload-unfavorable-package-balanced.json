@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "strength-early",
+  "scenario": "frontload",
+  "draw": "unfavorable",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Starter-heavy opening delays package access.",
+  "draw_pile": [
+    "DEFEND_IRONCLAD:0:1",
+    "DEFEND_IRONCLAD:0:4",
+    "DEFEND_IRONCLAD:0:3",
+    "DEFEND_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:1",
+    "TWIN_STRIKE:0:1",
+    "THUNDERCLAP:0:1",
+    "STRIKE_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:4",
+    "BASH:1:1",
+    "INFLAME:0:1",
+    "STRIKE_IRONCLAD:0:3",
+    "IRON_WAVE:0:1"
+  ],
+  "reshuffles": [
+    [
+      "TWIN_STRIKE:0:1",
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "BASH:1:1",
+      "DEFEND_IRONCLAD:0:3",
+      "DEFEND_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:4",
+      "THUNDERCLAP:0:1",
+      "DEFEND_IRONCLAD:0:4"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "STRIKE_IRONCLAD:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "TWIN_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "INFLAME:0:1"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "TWIN_STRIKE:0:1",
+        "target": "A"
+      }
+    ]
+  ]
+}

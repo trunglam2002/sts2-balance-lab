@@ -1,0 +1,10 @@
+﻿{
+  "name": "Sacrifice with a living 20 Max HP Osty",
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "assumptions": ["Unupgraded card and no Block or death modifiers; existing Osty setup is outside the ledger."],
+  "initial": {"energy":1,"osty_alive":1,"osty_max_hp":20},
+  "steps": [
+    {"label":"Sacrifice", "status":"VERIFIED", "spend":{"energy":1,"osty_alive":1}, "metrics":{"block":{"terms":{"osty_max_hp":3}}}, "evidence":["data/vanilla/necrobinder/cards.json#SACRIFICE","research/09-combo-benchmark.md"]}
+  ]
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "id": "DIVINE_DESTINY",
+    "name": "Divine Destiny",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "regent",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DIVINE_RIGHT",
+    "name": "Divine Right",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Starter",
+    "pool": "regent",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FENCING_MANUAL",
+    "name": "Fencing Manual",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GALACTIC_DUST",
+    "name": "Galactic Dust",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LUNAR_PASTRY",
+    "name": "Lunar Pastry",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MINI_REGENT",
+    "name": "Mini Regent",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ORANGE_DOUGH",
+    "name": "Orange Dough",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "REGALITE",
+    "name": "Regalite",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VITRUVIAN_MINION",
+    "name": "Vitruvian Minion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "regent",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  }
+]

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "hp-loss-early",
+  "scenario": "multi-hit",
+  "draw": "favorable",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Opening engineered for archetype access.",
+  "draw_pile": [
+    "RUPTURE:0:1",
+    "BLOODLETTING:0:1",
+    "HEMOKINESIS:0:1",
+    "SPITE:0:1",
+    "BASH:0:1",
+    "DEFEND_IRONCLAD:0:4",
+    "DEFEND_IRONCLAD:0:3",
+    "STRIKE_IRONCLAD:0:2",
+    "DEFEND_IRONCLAD:0:2",
+    "DEFEND_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:3",
+    "STRIKE_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:4"
+  ],
+  "reshuffles": [
+    [
+      "DEFEND_IRONCLAD:0:4",
+      "BASH:0:1",
+      "SPITE:0:1",
+      "HEMOKINESIS:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "DEFEND_IRONCLAD:0:2",
+      "DEFEND_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:3",
+      "BLOODLETTING:0:1"
+    ],
+    [
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "BASH:0:1",
+      "STRIKE_IRONCLAD:0:4",
+      "DEFEND_IRONCLAD:0:2",
+      "DEFEND_IRONCLAD:0:4",
+      "HEMOKINESIS:0:1",
+      "STRIKE_IRONCLAD:0:3",
+      "STRIKE_IRONCLAD:0:1",
+      "SPITE:0:1"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "RUPTURE:0:1"
+      },
+      {
+        "card": "BLOODLETTING:0:1"
+      },
+      {
+        "card": "BASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "HEMOKINESIS:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SPITE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:4"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:4"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:2"
+      },
+      {
+        "card": "HEMOKINESIS:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SPITE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BLOODLETTING:0:1"
+      },
+      {
+        "card": "BASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:3"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ]
+  ]
+}

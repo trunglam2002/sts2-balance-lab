@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "block-late",
+  "archetype": "block",
+  "stage": "late",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "high-roll",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BODY_SLAM",
+      "count": 2,
+      "upgrade": 1
+    },
+    {
+      "id": "BLOOD_WALL",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "TAUNT",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "THUNDERCLAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SHRUG_IT_OFF",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "BARRICADE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "UPPERCUT",
+      "count": 1,
+      "upgrade": 1
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "BODY_SLAM",
+    "BLOOD_WALL",
+    "TAUNT",
+    "BARRICADE"
+  ],
+  "support_cards": [
+    "BASH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "SHRUG_IT_OFF",
+    "STRIKE_IRONCLAD",
+    "THUNDERCLAP",
+    "UPPERCUT"
+  ],
+  "gameplay_strategy": "Build Block before Body Slam, using Taunt for Vulnerable and Barricade for carry when available.",
+  "setup_requirements": "Draw Body Slam with Block, or play Barricade before a surplus turn.",
+  "trade_offs": "Incoming hits spend the same Block that Barricade could carry. Body Slam can be weak on a dry hand.",
+  "acquisition_assumptions": {
+    "added": {
+      "BODY_SLAM": 2,
+      "BLOOD_WALL": 1,
+      "TAUNT": 1,
+      "IRON_WAVE": 1,
+      "THUNDERCLAP": 1,
+      "SHRUG_IT_OFF": 1,
+      "BARRICADE": 1,
+      "UPPERCUT": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 3
+    },
+    "upgrade_budget": 8,
+    "added_by_rarity": {
+      "Common": 7,
+      "Uncommon": 1,
+      "Rare": 1
+    },
+    "note": "Conditional high-roll: draft Barricade and two Body Slams, then upgrade all three.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

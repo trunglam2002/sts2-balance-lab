@@ -1,0 +1,22 @@
+{
+  "character_id": "IRONCLAD",
+  "starting_hp": 80,
+  "starting_gold": 99,
+  "max_energy": 3,
+  "orb_slots": "UNKNOWN",
+  "cards": [
+    "STRIKE_IRONCLAD",
+    "STRIKE_IRONCLAD",
+    "STRIKE_IRONCLAD",
+    "STRIKE_IRONCLAD",
+    "STRIKE_IRONCLAD",
+    "DEFEND_IRONCLAD",
+    "DEFEND_IRONCLAD",
+    "DEFEND_IRONCLAD",
+    "DEFEND_IRONCLAD",
+    "BASH"
+  ],
+  "relics": [
+    "BURNING_BLOOD"
+  ]
+}

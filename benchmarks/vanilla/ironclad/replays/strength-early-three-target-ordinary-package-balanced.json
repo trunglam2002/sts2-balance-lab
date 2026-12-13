@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "strength-early",
+  "scenario": "three-target",
+  "draw": "ordinary",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Mixed opening, illustrative scenario.",
+  "draw_pile": [
+    "BASH:1:1",
+    "IRON_WAVE:0:1",
+    "DEFEND_IRONCLAD:0:4",
+    "STRIKE_IRONCLAD:0:1",
+    "THUNDERCLAP:0:1",
+    "INFLAME:0:1",
+    "DEFEND_IRONCLAD:0:1",
+    "TWIN_STRIKE:0:1",
+    "STRIKE_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:3",
+    "STRIKE_IRONCLAD:0:4",
+    "DEFEND_IRONCLAD:0:3",
+    "DEFEND_IRONCLAD:0:2"
+  ],
+  "reshuffles": [
+    [
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:3",
+      "THUNDERCLAP:0:1",
+      "BASH:1:1",
+      "TWIN_STRIKE:0:1",
+      "IRON_WAVE:0:1",
+      "DEFEND_IRONCLAD:0:4"
+    ],
+    [
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "TWIN_STRIKE:0:1",
+      "STRIKE_IRONCLAD:0:3",
+      "THUNDERCLAP:0:1",
+      "STRIKE_IRONCLAD:0:4",
+      "DEFEND_IRONCLAD:0:2",
+      "BASH:1:1",
+      "STRIKE_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:3"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "BASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "THUNDERCLAP:0:1"
+      }
+    ],
+    [
+      {
+        "card": "INFLAME:0:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "TWIN_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:3"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:4",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "THUNDERCLAP:0:1"
+      },
+      {
+        "card": "TWIN_STRIKE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "TWIN_STRIKE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:4"
+      }
+    ]
+  ]
+}

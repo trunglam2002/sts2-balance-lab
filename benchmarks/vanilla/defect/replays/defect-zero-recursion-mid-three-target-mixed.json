@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "defect-zero-recursion-mid",
+  "character": "defect",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_DEFECT:0:2",
+    "STRIKE_DEFECT:0:3",
+    "STRIKE_DEFECT:0:2",
+    "ZAP:0:1",
+    "BEAM_CELL:0:1",
+    "ALL_FOR_ONE:0:1",
+    "DEFEND_DEFECT:0:1",
+    "DEFEND_DEFECT:0:3",
+    "DEFEND_DEFECT:0:4",
+    "DUALCAST:0:1",
+    "CLAW:0:2",
+    "CLAW:0:1",
+    "STRIKE_DEFECT:0:1",
+    "HOLOGRAM:1:1"
+  ],
+  "reshuffles": [
+    [
+      "DUALCAST:0:1",
+      "DEFEND_DEFECT:0:2",
+      "ALL_FOR_ONE:0:1",
+      "DEFEND_DEFECT:0:3",
+      "STRIKE_DEFECT:0:3",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:2",
+      "DEFEND_DEFECT:0:1",
+      "DEFEND_DEFECT:0:4",
+      "BEAM_CELL:0:1"
+    ],
+    [
+      "ZAP:0:1",
+      "DEFEND_DEFECT:0:2",
+      "HOLOGRAM:1:1",
+      "DUALCAST:0:1",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:3",
+      "CLAW:0:1",
+      "CLAW:0:2",
+      "ALL_FOR_ONE:0:1",
+      "STRIKE_DEFECT:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "lightning_target",
+      "value": "C"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "recursion",
+      "value": "CLAW:0:2"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "B"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:3",
+        "target": "B"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "ALL_FOR_ONE:0:1",
+        "target": "B"
+      },
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "C"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      }
+    ],
+    [
+      {
+        "card": "CLAW:0:2",
+        "target": "C"
+      },
+      {
+        "card": "HOLOGRAM:1:1"
+      },
+      {
+        "card": "CLAW:0:1",
+        "target": "C"
+      },
+      {
+        "card": "CLAW:0:2",
+        "target": "C"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:1",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "ALL_FOR_ONE:0:1",
+        "target": "C"
+      },
+      {
+        "card": "CLAW:0:1",
+        "target": "C"
+      },
+      {
+        "card": "CLAW:0:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:2"
+      }
+    ],
+    [
+      {
+        "card": "BEAM_CELL:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:1"
+      },
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_DEFECT:0:4"
+      }
+    ]
+  ]
+}

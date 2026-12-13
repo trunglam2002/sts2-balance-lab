@@ -1,0 +1,709 @@
+[
+  {
+    "deck": "strength-early",
+    "draw": "favorable",
+    "seed": 1100,
+    "opening": "i t b+ w d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "i t w",
+      "d o s",
+      "o w s",
+      "b+ d",
+      "b+ t",
+      "d o s",
+      "w d t",
+      "o d s",
+      "d d s",
+      "b+ t"
+    ]
+  },
+  {
+    "deck": "strength-early",
+    "draw": "ordinary",
+    "seed": 1101,
+    "opening": "b+ w d s o",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b+ o",
+      "i d t",
+      "d s s",
+      "o t s",
+      "w t d",
+      "b+ d",
+      "w d d",
+      "b+ t",
+      "b+ d",
+      "w d t"
+    ]
+  },
+  {
+    "deck": "strength-early",
+    "draw": "unfavorable",
+    "seed": 1102,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "b+ t",
+      "i w t",
+      "b+ d",
+      "o d s",
+      "d t s",
+      "w d t",
+      "",
+      "b+ d",
+      "w d s"
+    ]
+  },
+  {
+    "deck": "strength-mid",
+    "draw": "favorable",
+    "seed": 1103,
+    "opening": "i+ t+ t w b+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "i+ t+ t",
+      "r s s",
+      "o t+ d",
+      "b+ d",
+      "r w d",
+      "u d",
+      "t+ t w",
+      "u r",
+      "o w s",
+      "r d t"
+    ]
+  },
+  {
+    "deck": "strength-mid",
+    "draw": "ordinary",
+    "seed": 1104,
+    "opening": "u t d s o",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "u t",
+      "i+ d t+",
+      "w d s",
+      "r t d",
+      "u t+",
+      "r w d",
+      "u d",
+      "u d",
+      "r t d",
+      "b+ t+"
+    ]
+  },
+  {
+    "deck": "strength-mid",
+    "draw": "unfavorable",
+    "seed": 1105,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "u w",
+      "i+ r o",
+      "u d",
+      "r d t+",
+      "w d d",
+      "r t d",
+      "t+ w d",
+      "u d",
+      "r o s"
+    ]
+  },
+  {
+    "deck": "strength-late",
+    "draw": "favorable",
+    "seed": 1106,
+    "opening": "m+ i+ t+ r+ d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "m+",
+      "o+ p w",
+      "b+ t+",
+      "i+ u+",
+      "b+ t+",
+      "r+ w t+",
+      "u+ t+"
+    ]
+  },
+  {
+    "deck": "strength-late",
+    "draw": "ordinary",
+    "seed": 1107,
+    "opening": "b+ t+ o+ d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b+ t+",
+      "i+ u+",
+      "m+",
+      "d t+ p",
+      "r+ o+ d",
+      "w t+ d",
+      "o+ t+ d",
+      "u+ r+",
+      "o+ p w"
+    ]
+  },
+  {
+    "deck": "strength-late",
+    "draw": "unfavorable",
+    "seed": 1108,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "m+",
+      "u+ w",
+      "i+ b+",
+      "r+ w t+",
+      "u+ d",
+      "r+ t+ d",
+      "o+ w d",
+      "r+ d p"
+    ]
+  },
+  {
+    "deck": "exhaust-early",
+    "draw": "favorable",
+    "seed": 1109,
+    "opening": "f x a d d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "f x a",
+      "w b",
+      "w d d",
+      "a s s",
+      "b a",
+      "x w s",
+      "a b",
+      "w d s",
+      "a b",
+      "w d s"
+    ]
+  },
+  {
+    "deck": "exhaust-early",
+    "draw": "ordinary",
+    "seed": 1110,
+    "opening": "b w d s d",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b w",
+      "f d a",
+      "x w s",
+      "d d a",
+      "x w a",
+      "d d s",
+      "b d",
+      "a w s",
+      "w a d",
+      "s s s"
+    ]
+  },
+  {
+    "deck": "exhaust-early",
+    "draw": "unfavorable",
+    "seed": 1111,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "f b",
+      "w a d",
+      "x s",
+      "a s d",
+      "x w a",
+      "w d s",
+      "a w s",
+      "b d",
+      "x a w"
+    ]
+  },
+  {
+    "deck": "exhaust-mid",
+    "draw": "favorable",
+    "seed": 1112,
+    "opening": "f+ x+ a+ d d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "f+ x+ a+",
+      "b+ w",
+      "r d s",
+      "x+ o a+",
+      "b+ a+",
+      "x+ o s",
+      "w d o",
+      "x+ a+ s",
+      "o a+ w",
+      "x+ o s"
+    ]
+  },
+  {
+    "deck": "exhaust-mid",
+    "draw": "ordinary",
+    "seed": 1113,
+    "opening": "b+ w k d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b+ w",
+      "f+ x+ o",
+      "r a+ s",
+      "o w d",
+      "r x+ s",
+      "o w s",
+      "x+ a+ s",
+      "o w s",
+      "x+ o w",
+      "a+ s s"
+    ]
+  },
+  {
+    "deck": "exhaust-mid",
+    "draw": "unfavorable",
+    "seed": 1114,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "r a+ s",
+      "f+ o a+",
+      "r d s",
+      "k/d x+ s",
+      "b+ r",
+      "r a+ x+",
+      "o w d",
+      "r o d",
+      "b+ w"
+    ]
+  },
+  {
+    "deck": "exhaust-late",
+    "draw": "favorable",
+    "seed": 1115,
+    "opening": "f+ x+ a+ d d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "f+ x+ a+",
+      "o+ u+",
+      "b+ a+",
+      "x+ o+ w",
+      "r+ u+",
+      "r+ o+ a+",
+      "x+ a+ w",
+      "r+ u+",
+      "o+ a+ s",
+      "x+ a+ w"
+    ]
+  },
+  {
+    "deck": "exhaust-late",
+    "draw": "ordinary",
+    "seed": 1116,
+    "opening": "u+ a+ k w d",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "u+ a+",
+      "f+ r+ a+",
+      "x+ s s",
+      "x+ w s",
+      "k/s a+ a+",
+      "r+ a+ w",
+      "x+ o+ a+",
+      "o+ u+",
+      "x+ a+ w",
+      "x+ w a+"
+    ]
+  },
+  {
+    "deck": "exhaust-late",
+    "draw": "unfavorable",
+    "seed": 1117,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "f+ k/u+ a+",
+      "x+ a+ w",
+      "b+ a+",
+      "o+ b+",
+      "a+ a+ d",
+      "x+ s",
+      "o+ a+ s",
+      "x+ a+ w",
+      "o+ a+ s"
+    ]
+  },
+  {
+    "deck": "hp-loss-early",
+    "draw": "favorable",
+    "seed": 1118,
+    "opening": "v l h z b",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "v l b h z",
+      "d s",
+      "b d",
+      "d h z s",
+      "l b d d s",
+      "d d h",
+      "d s s z",
+      "h d d",
+      "l b d d d",
+      "d h s"
+    ]
+  },
+  {
+    "deck": "hp-loss-early",
+    "draw": "ordinary",
+    "seed": 1119,
+    "opening": "h d d s z",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "h z s",
+      "v d s",
+      "l b s s s",
+      "d d s z",
+      "d h s",
+      "l d d d s",
+      "h b z",
+      "l d d d s",
+      "d h z s",
+      "l d d d s"
+    ]
+  },
+  {
+    "deck": "hp-loss-early",
+    "draw": "unfavorable",
+    "seed": 1120,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "v b z",
+      "l h d s",
+      "d d s z",
+      "h z d d",
+      "l b d d s",
+      "l z s s s",
+      "h d d",
+      "l b d d s",
+      "h d z s"
+    ]
+  },
+  {
+    "deck": "hp-loss-mid",
+    "draw": "favorable",
+    "seed": 1121,
+    "opening": "v+ l+ h+ z+ b+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "v+ l+ b+ h+ z+",
+      "d e s",
+      "y w",
+      "w d e",
+      "l+ d h+ z+ s",
+      "l+ b+ d s s",
+      "y w",
+      "h+ d d z+"
+    ]
+  },
+  {
+    "deck": "hp-loss-mid",
+    "draw": "ordinary",
+    "seed": 1122,
+    "opening": "b+ e z+ d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b+ e z+",
+      "l+ y d s d",
+      "v+ h+ w",
+      "d d h+",
+      "l+ y w d s",
+      "d e s z+",
+      "l+ d d h+ s",
+      "y w",
+      "l+ d d h+ z+",
+      "d e s"
+    ]
+  },
+  {
+    "deck": "hp-loss-mid",
+    "draw": "unfavorable",
+    "seed": 1123,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "v+ h+ w",
+      "l+ y e z+ s",
+      "l+ y d s s",
+      "h+ z+ d d",
+      "w e s",
+      "y d",
+      "l+ h+ z+ d s",
+      "",
+      "w e d"
+    ]
+  },
+  {
+    "deck": "hp-loss-late",
+    "draw": "favorable",
+    "seed": 1124,
+    "opening": "v+ l+ h+ z+ e+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "v+ l+ e+ h+ z+",
+      "y+ w",
+      "u+ h+",
+      "l+ b+ h+ d s",
+      "y+ w z+",
+      "d d h+",
+      "u+ h+"
+    ]
+  },
+  {
+    "deck": "hp-loss-late",
+    "draw": "ordinary",
+    "seed": 1125,
+    "opening": "u+ h+ d s z+",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "u+ h+ z+",
+      "v+ y+",
+      "l+ h+ e+ d s",
+      "u+ d",
+      "l+ e+ h+ w s",
+      "y+ d z+",
+      "l+ d h+ e+ w",
+      "y+ d",
+      "d h+ z+ s"
+    ]
+  },
+  {
+    "deck": "hp-loss-late",
+    "draw": "unfavorable",
+    "seed": 1126,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "y+ w",
+      "l+ e+ h+ z+ s",
+      "v+ w d",
+      "l+ u+ h+ d z+",
+      "y+ e+",
+      "u+ d",
+      "y+ e+",
+      "l+ h+ d z+ s",
+      "u+ d"
+    ]
+  },
+  {
+    "deck": "block-early",
+    "draw": "favorable",
+    "seed": 1127,
+    "opening": "n y j w d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "n y",
+      "b s",
+      "d d j",
+      "n w d",
+      "y d",
+      "w d j",
+      "n y",
+      "d j s",
+      "w d d",
+      "n d j"
+    ]
+  },
+  {
+    "deck": "block-early",
+    "draw": "ordinary",
+    "seed": 1128,
+    "opening": "b w j d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "w j s",
+      "n y",
+      "d s s",
+      "n y",
+      "y w",
+      "n d j",
+      "b d",
+      "n w j",
+      "y d",
+      "n d j"
+    ]
+  },
+  {
+    "deck": "block-early",
+    "draw": "unfavorable",
+    "seed": 1129,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "y j",
+      "n b",
+      "w d d",
+      "n y",
+      "b w",
+      "n d s",
+      "d d s",
+      "y j",
+      "d d s"
+    ]
+  },
+  {
+    "deck": "block-mid",
+    "draw": "favorable",
+    "seed": 1130,
+    "opening": "n+ y+ j+ w d",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "n+ y+ j+",
+      "r y",
+      "y+ o",
+      "y r",
+      "n+ j+ d d",
+      "r d s",
+      "y+ w",
+      "n+ r j+ s",
+      "o d j+ d",
+      "y+ d"
+    ]
+  },
+  {
+    "deck": "block-mid",
+    "draw": "ordinary",
+    "seed": 1131,
+    "opening": "b+ w o d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "b+ o",
+      "n+ r s",
+      "y j+",
+      "y+ r",
+      "n+ w j+ d",
+      "y r",
+      "b+ r",
+      "y+ d",
+      "n+ y",
+      "o r j+ s"
+    ]
+  },
+  {
+    "deck": "block-mid",
+    "draw": "unfavorable",
+    "seed": 1132,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "n+ w r",
+      "o s j+",
+      "r w d",
+      "n+ y",
+      "r w d",
+      "y+ o j+",
+      "y w",
+      "r n+ d",
+      "y w"
+    ]
+  },
+  {
+    "deck": "block-late",
+    "draw": "favorable",
+    "seed": 1133,
+    "opening": "c+ n+ j+ d y+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "c+ n+ j+",
+      "o b+",
+      "d d j+",
+      "n+ r+ j+ w",
+      "y+ d",
+      "o j+ d d",
+      "y+ r+",
+      "y+ n+",
+      "r+ u+",
+      "o j+ j+ b+"
+    ]
+  },
+  {
+    "deck": "block-late",
+    "draw": "ordinary",
+    "seed": 1134,
+    "opening": "u+ j+ w d s",
+    "draw_note": "Mixed opening, illustrative scenario.",
+    "plays": [
+      "u+ w j+",
+      "n+ r+ j+ d",
+      "y+ o",
+      "c+ d",
+      "y+ o j+",
+      "r+ w d",
+      "w d j+ j+",
+      "n+ d d",
+      "y+ r+",
+      "o j+ j+ b+"
+    ]
+  },
+  {
+    "deck": "block-late",
+    "draw": "unfavorable",
+    "seed": 1135,
+    "opening": "d d d d s",
+    "draw_note": "Starter-heavy opening delays package access.",
+    "plays": [
+      "s",
+      "u+ n+",
+      "y+ j+ r+ j+",
+      "y+ j+ d",
+      "u+ n+ j+",
+      "c+ r+",
+      "w d d",
+      "n+ d d j+",
+      "y+ j+ o",
+      "r+ w d j+"
+    ]
+  },
+  {
+    "deck": "block-late",
+    "draw": "favorable",
+    "seed": 1133,
+    "opening": "c+ n+ j+ d y+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "c+ d j+",
+      "u+ o",
+      "w d d",
+      "n+ r+ w j+",
+      "y+ d"
+    ],
+    "scenarios": [
+      "heavy-hit"
+    ],
+    "strategy": "defense-first"
+  },
+  {
+    "deck": "hp-loss-mid",
+    "draw": "favorable",
+    "seed": 1121,
+    "opening": "v+ l+ h+ z+ b+",
+    "draw_note": "Opening engineered for archetype access.",
+    "plays": [
+      "b+ h+ z+",
+      "d e s",
+      "y w"
+    ],
+    "scenarios": [
+      "frontload"
+    ],
+    "strategy": "preserve-hp"
+  }
+]

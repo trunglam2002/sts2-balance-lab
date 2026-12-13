@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "necrobinder-soul-late",
+  "character": "necrobinder",
+  "tier": "A",
+  "scenario": "heavy-hit",
+  "draw": "core-late",
+  "strategy": "package-policy",
+  "seed": 6042,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_NECROBINDER:0:3",
+    "BODYGUARD:0:1",
+    "DEFEND_NECROBINDER:0:4",
+    "STRIKE_NECROBINDER:0:2",
+    "DEFEND_NECROBINDER:0:2",
+    "UNLEASH:0:1",
+    "STRIKE_NECROBINDER:0:1",
+    "DEFEND_NECROBINDER:0:1",
+    "REAVE:1:2",
+    "SOUL_STORM:0:1",
+    "DEFILE:0:1",
+    "GRAVE_WARDEN:0:1",
+    "REAVE:1:1",
+    "DEVOUR_LIFE:0:1",
+    "CAPTURE_SPIRIT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "GRAVE_WARDEN:0:1",
+      "DEFEND_NECROBINDER:0:2",
+      "DEFEND_NECROBINDER:0:4",
+      "UNLEASH:0:1",
+      "DEFEND_NECROBINDER:0:1",
+      "DEFILE:0:1",
+      "SOUL_STORM:0:1",
+      "DEFEND_NECROBINDER:0:3",
+      "STRIKE_NECROBINDER:0:2",
+      "REAVE:1:2",
+      "BODYGUARD:0:1",
+      "STRIKE_NECROBINDER:0:1"
+    ],
+    [
+      "DEFEND_NECROBINDER:0:1",
+      "UNLEASH:0:1",
+      "CAPTURE_SPIRIT:0:1",
+      "DEFILE:0:1",
+      "DEFEND_NECROBINDER:0:3",
+      "REAVE:1:1",
+      "DEFEND_NECROBINDER:0:2",
+      "SOUL_STORM:0:1",
+      "DEFEND_NECROBINDER:0:4",
+      "GRAVE_WARDEN:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "draw_insert",
+      "value": 1
+    },
+    {
+      "kind": "draw_insert",
+      "value": 1
+    },
+    {
+      "kind": "draw_insert",
+      "value": 8
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "BODYGUARD:0:1"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:3"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:4"
+      }
+    ],
+    [
+      {
+        "card": "REAVE:1:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:1"
+      },
+      {
+        "card": "UNLEASH:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GRAVE_WARDEN:0:1"
+      },
+      {
+        "card": "DEFILE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEVOUR_LIFE:0:1"
+      },
+      {
+        "card": "SOUL:1:created-1"
+      },
+      {
+        "card": "SOUL:0:created-2"
+      }
+    ],
+    [
+      {
+        "card": "DEFILE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SOUL_STORM:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:1"
+      }
+    ],
+    [
+      {
+        "card": "BODYGUARD:0:1"
+      },
+      {
+        "card": "REAVE:1:2",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_NECROBINDER:0:1"
+      }
+    ]
+  ]
+}

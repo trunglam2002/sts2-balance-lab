@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "exhaust-early",
+  "scenario": "scaling",
+  "draw": "ordinary",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Mixed opening, illustrative scenario.",
+  "draw_pile": [
+    "BASH:0:1",
+    "IRON_WAVE:0:1",
+    "DEFEND_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:3",
+    "DEFEND_IRONCLAD:0:3",
+    "ASHEN_STRIKE:0:1",
+    "DEFEND_IRONCLAD:0:2",
+    "STRIKE_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:2",
+    "FEEL_NO_PAIN:0:1",
+    "SECOND_WIND:0:1",
+    "STRIKE_IRONCLAD:0:4",
+    "DEFEND_IRONCLAD:0:4"
+  ],
+  "reshuffles": [
+    [
+      "IRON_WAVE:0:1",
+      "BASH:0:1",
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:2",
+      "ASHEN_STRIKE:0:1",
+      "DEFEND_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:3",
+      "STRIKE_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:3"
+    ],
+    [
+      "IRON_WAVE:0:1",
+      "SECOND_WIND:0:1",
+      "ASHEN_STRIKE:0:1",
+      "STRIKE_IRONCLAD:0:4",
+      "STRIKE_IRONCLAD:0:3",
+      "DEFEND_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:2",
+      "BASH:0:1",
+      "STRIKE_IRONCLAD:0:2"
+    ],
+    [
+      "BASH:0:1",
+      "STRIKE_IRONCLAD:0:4",
+      "DEFEND_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:3",
+      "ASHEN_STRIKE:0:1",
+      "IRON_WAVE:0:1",
+      "SECOND_WIND:0:1"
+    ],
+    [
+      "BASH:0:1",
+      "DEFEND_IRONCLAD:0:2",
+      "IRON_WAVE:0:1",
+      "ASHEN_STRIKE:0:1",
+      "DEFEND_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:1",
+      "STRIKE_IRONCLAD:0:3",
+      "STRIKE_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:4",
+      "SECOND_WIND:0:1"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "BASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "FEEL_NO_PAIN:0:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:2"
+      },
+      {
+        "card": "ASHEN_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SECOND_WIND:0:1"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:4",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:2"
+      },
+      {
+        "card": "ASHEN_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SECOND_WIND:0:1"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "ASHEN_STRIKE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:2"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:4",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      }
+    ],
+    [
+      {
+        "card": "ASHEN_STRIKE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "ASHEN_STRIKE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:2"
+      }
+    ],
+    [
+      {
+        "card": "STRIKE_IRONCLAD:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:3",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:2",
+        "target": "A"
+      }
+    ]
+  ]
+}

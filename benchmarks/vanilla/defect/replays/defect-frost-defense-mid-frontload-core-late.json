@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "defect-frost-defense-mid",
+  "character": "defect",
+  "tier": "A",
+  "scenario": "frontload",
+  "draw": "core-late",
+  "strategy": "package-policy",
+  "seed": 6042,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "STRIKE_DEFECT:0:2",
+    "DEFEND_DEFECT:0:4",
+    "DEFEND_DEFECT:0:2",
+    "DEFEND_DEFECT:0:3",
+    "DEFEND_DEFECT:0:1",
+    "ZAP:0:1",
+    "DUALCAST:0:1",
+    "STRIKE_DEFECT:0:1",
+    "STRIKE_DEFECT:0:3",
+    "SWEEPING_BEAM:0:1",
+    "COLD_SNAP:0:1",
+    "COOLHEADED:1:1",
+    "GLACIER:0:1",
+    "DEFRAGMENT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "DUALCAST:0:1",
+      "DEFEND_DEFECT:0:2",
+      "DEFEND_DEFECT:0:4",
+      "DEFEND_DEFECT:0:3",
+      "STRIKE_DEFECT:0:1",
+      "STRIKE_DEFECT:0:3",
+      "DEFEND_DEFECT:0:1",
+      "ZAP:0:1",
+      "STRIKE_DEFECT:0:2",
+      "COLD_SNAP:0:1",
+      "SWEEPING_BEAM:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    },
+    {
+      "kind": "lightning_target",
+      "value": "A"
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "STRIKE_DEFECT:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SWEEPING_BEAM:0:1"
+      },
+      {
+        "card": "COLD_SNAP:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DUALCAST:0:1"
+      }
+    ],
+    [
+      {
+        "card": "GLACIER:0:1"
+      },
+      {
+        "card": "COOLHEADED:1:1"
+      }
+    ]
+  ]
+}

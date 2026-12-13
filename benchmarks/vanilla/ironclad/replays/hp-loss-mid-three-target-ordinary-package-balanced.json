@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "hp-loss-mid",
+  "scenario": "three-target",
+  "draw": "ordinary",
+  "strategy": "package-balanced",
+  "evidence": "ESTIMATED",
+  "authorship": "LLM-authored explicit action sequence; instance binding only",
+  "draw_note": "Mixed opening, illustrative scenario.",
+  "draw_pile": [
+    "BASH:1:1",
+    "BREAKTHROUGH:0:1",
+    "SPITE:1:1",
+    "DEFEND_IRONCLAD:0:4",
+    "STRIKE_IRONCLAD:0:2",
+    "BLOOD_WALL:0:1",
+    "BLOODLETTING:1:1",
+    "DEFEND_IRONCLAD:0:1",
+    "STRIKE_IRONCLAD:0:3",
+    "DEFEND_IRONCLAD:0:3",
+    "DEFEND_IRONCLAD:0:2",
+    "HEMOKINESIS:1:1",
+    "STRIKE_IRONCLAD:0:1",
+    "RUPTURE:1:1",
+    "IRON_WAVE:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_IRONCLAD:0:3",
+      "BASH:1:1",
+      "DEFEND_IRONCLAD:0:4",
+      "DEFEND_IRONCLAD:0:1",
+      "HEMOKINESIS:1:1",
+      "BLOODLETTING:1:1",
+      "IRON_WAVE:0:1",
+      "BLOOD_WALL:0:1",
+      "STRIKE_IRONCLAD:0:1",
+      "DEFEND_IRONCLAD:0:3",
+      "SPITE:1:1",
+      "BREAKTHROUGH:0:1",
+      "DEFEND_IRONCLAD:0:2",
+      "STRIKE_IRONCLAD:0:2"
+    ]
+  ],
+  "turns": [
+    [
+      {
+        "card": "BASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "BREAKTHROUGH:0:1"
+      },
+      {
+        "card": "SPITE:1:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BLOODLETTING:1:1"
+      },
+      {
+        "card": "BLOOD_WALL:0:1"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:3",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:3"
+      }
+    ],
+    [
+      {
+        "card": "RUPTURE:1:1"
+      },
+      {
+        "card": "HEMOKINESIS:1:1",
+        "target": "A"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_IRONCLAD:0:4"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:1"
+      },
+      {
+        "card": "HEMOKINESIS:1:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "BLOODLETTING:1:1"
+      },
+      {
+        "card": "BLOOD_WALL:0:1"
+      },
+      {
+        "card": "IRON_WAVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_IRONCLAD:0:3"
+      },
+      {
+        "card": "STRIKE_IRONCLAD:0:1",
+        "target": "A"
+      }
+    ]
+  ]
+}

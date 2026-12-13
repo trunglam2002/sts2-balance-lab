@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-card-creation-early",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "frontload",
+  "draw": "core-first",
+  "strategy": "package-policy",
+  "seed": 6040,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "COLLISION_COURSE:0:1",
+    "PILLAR_OF_CREATION:0:1",
+    "SUPERMASSIVE:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:2",
+    "STRIKE_REGENT:0:4",
+    "FALLING_STAR:0:1",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:4",
+    "STRIKE_REGENT:0:3",
+    "VENERATE:0:1",
+    "DEFEND_REGENT:0:1"
+  ],
+  "reshuffles": [
+    [
+      "STRIKE_REGENT:0:1",
+      "COLLISION_COURSE:0:1",
+      "DEBRIS:0:created-1",
+      "FALLING_STAR:0:1",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:3",
+      "STRIKE_REGENT:0:4",
+      "DEFEND_REGENT:0:2",
+      "SUPERMASSIVE:0:1",
+      "DEFEND_REGENT:0:4"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "COLLISION_COURSE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "PILLAR_OF_CREATION:0:1"
+      },
+      {
+        "card": "SUPERMASSIVE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      },
+      {
+        "card": "STRIKE_REGENT:0:4",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      }
+    ],
+    [
+      {
+        "card": "COLLISION_COURSE:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:1"
+      },
+      {
+        "card": "VENERATE:0:1"
+      },
+      {
+        "card": "STRIKE_REGENT:0:3",
+        "target": "A"
+      }
+    ]
+  ]
+}

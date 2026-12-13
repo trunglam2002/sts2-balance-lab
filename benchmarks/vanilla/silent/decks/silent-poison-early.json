@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "silent-poison-early",
+  "character": "silent",
+  "tier": "A",
+  "archetype": "poison",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "NEUTRALIZE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SURVIVOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DEADLY_POISON",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "POISONED_STAB",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BACKFLIP",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "BACKFLIP",
+    "DEADLY_POISON",
+    "POISONED_STAB"
+  ],
+  "gameplay_strategy": "Stack Poison on durable targets and use Haze for distributed pressure.",
+  "trade_offs": "Poison bypasses Block but pays at enemy start. Fumes consumes setup Energy.",
+  "starting_relic": "RING_OF_THE_SNAKE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "DEADLY_POISON": 1,
+      "POISONED_STAB": 1,
+      "BACKFLIP": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Common": 3
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

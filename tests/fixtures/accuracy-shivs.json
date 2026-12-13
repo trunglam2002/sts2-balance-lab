@@ -1,0 +1,13 @@
+﻿{
+  "name": "Accuracy active, Blade Dance, three Shivs",
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "assumptions": ["Accuracy is active before this segment; its 1 Energy setup is outside the ledger.", "Base cards, at least three free hand slots, one target survives all hits, no other damage modifiers.", "Damage is pre-mitigation."],
+  "initial": {"energy": 1, "shiv_in_hand": 0, "accuracy_bonus": 4},
+  "steps": [
+    {"label":"Blade Dance", "status":"VERIFIED", "spend":{"energy":1}, "gain":{"shiv_in_hand":3}, "evidence":["data/vanilla/silent/cards.json#BLADE_DANCE","research/09-combo-benchmark.md"]},
+    {"label":"Shiv 1", "status":"VERIFIED", "spend":{"shiv_in_hand":1}, "metrics":{"damage":{"base":4,"terms":{"accuracy_bonus":1}}}, "evidence":["data/shared/other_cards.json#SHIV","data/vanilla/silent/cards.json#ACCURACY"]},
+    {"label":"Shiv 2", "status":"VERIFIED", "spend":{"shiv_in_hand":1}, "metrics":{"damage":{"base":4,"terms":{"accuracy_bonus":1}}}, "evidence":["data/shared/other_cards.json#SHIV","data/vanilla/silent/cards.json#ACCURACY"]},
+    {"label":"Shiv 3", "status":"VERIFIED", "spend":{"shiv_in_hand":1}, "metrics":{"damage":{"base":4,"terms":{"accuracy_bonus":1}}}, "evidence":["data/shared/other_cards.json#SHIV","data/vanilla/silent/cards.json#ACCURACY"]}
+  ]
+}

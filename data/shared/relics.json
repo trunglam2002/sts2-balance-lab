@@ -1,0 +1,3015 @@
+[
+  {
+    "id": "AKABEKO",
+    "name": "Akabeko",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ALCHEMICAL_COFFER",
+    "name": "Alchemical Coffer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "AMETHYST_AUBERGINE",
+    "name": "Amethyst Aubergine",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ANCHOR",
+    "name": "Anchor",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_ANCHOR",
+    "name": "Anchor???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ARCANE_SCROLL",
+    "name": "Arcane Scroll",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ARCHAIC_TOOTH",
+    "name": "Archaic Tooth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ART_OF_WAR",
+    "name": "Art of War",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ASTROLABE",
+    "name": "Astrolabe",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BAG_OF_MARBLES",
+    "name": "Bag of Marbles",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BAG_OF_PREPARATION",
+    "name": "Bag of Preparation",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BEATING_REMNANT",
+    "name": "Beating Remnant",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BEAUTIFUL_BRACELET",
+    "name": "Beautiful Bracelet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BELLOWS",
+    "name": "Bellows",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BELT_BUCKLE",
+    "name": "Belt Buckle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BIG_MUSHROOM",
+    "name": "Big Mushroom",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BIIIG_HUG",
+    "name": "Biiig Hug",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BING_BONG",
+    "name": "Bing Bong",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BLACK_STAR",
+    "name": "Black Star",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BLESSED_ANTLER",
+    "name": "Blessed Antler",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BLOOD_VIAL",
+    "name": "Blood Vial",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_BLOOD_VIAL",
+    "name": "Blood Vial???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BLOOD_SOAKED_ROSE",
+    "name": "Blood-Soaked Rose",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BONE_TEA",
+    "name": "Bone Tea",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BOOK_OF_FIVE_RINGS",
+    "name": "Book of Five Rings",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BOOMING_CONCH",
+    "name": "Booming Conch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BOWLER_HAT",
+    "name": "Bowler Hat",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BREAD",
+    "name": "Bread",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BRILLIANT_SCARF",
+    "name": "Brilliant Scarf",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BRONZE_SCALES",
+    "name": "Bronze Scales",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BURNING_STICKS",
+    "name": "Burning Sticks",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "BYRDPIP",
+    "name": "Byrdpip",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CALLING_BELL",
+    "name": "Calling Bell",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CANDELABRA",
+    "name": "Candelabra",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CAPTAINS_WHEEL",
+    "name": "Captain's Wheel",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CAULDRON",
+    "name": "Cauldron",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CENTENNIAL_PUZZLE",
+    "name": "Centennial Puzzle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CHANDELIER",
+    "name": "Chandelier",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CHEMICAL_X",
+    "name": "Chemical X",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CHOICES_PARADOX",
+    "name": "Choices Paradox",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CIRCLET",
+    "name": "Circlet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "None",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CLAWS",
+    "name": "Claws",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CLOAK_CLASP",
+    "name": "Cloak Clasp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CROSSBOW",
+    "name": "Crossbow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CURSED_PEARL",
+    "name": "Cursed Pearl",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DARKSTONE_PERIAPT",
+    "name": "Darkstone Periapt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DAUGHTER_OF_THE_WIND",
+    "name": "Daughter of the Wind",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DELICATE_FROND",
+    "name": "Delicate Frond",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DIAMOND_DIADEM",
+    "name": "Diamond Diadem",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DINGY_RUG",
+    "name": "Dingy Rug",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DISTINGUISHED_CAPE",
+    "name": "Distinguished Cape",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DOLLYS_MIRROR",
+    "name": "Dolly's Mirror",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DOWSING_ROD",
+    "name": "Dowsing Rod",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DRAGON_FRUIT",
+    "name": "Dragon Fruit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DREAM_CATCHER",
+    "name": "Dream Catcher",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DRIFTWOOD",
+    "name": "Driftwood",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "DUSTY_TOME",
+    "name": "Dusty Tome",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ECTOPLASM",
+    "name": "Ectoplasm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ELECTRIC_SHRYMP",
+    "name": "Electric Shrymp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "EMBER_TEA",
+    "name": "Ember Tea",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "EMPTY_CAGE",
+    "name": "Empty Cage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ETERNAL_FEATHER",
+    "name": "Eternal Feather",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FESTIVE_POPPER",
+    "name": "Festive Popper",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FIDDLE",
+    "name": "Fiddle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FISHING_ROD",
+    "name": "Fishing Rod",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FORGOTTEN_SOUL",
+    "name": "Forgotten Soul",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FRAGRANT_MUSHROOM",
+    "name": "Fragrant Mushroom",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FRESNEL_LENS",
+    "name": "Fresnel Lens",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FROZEN_EGG",
+    "name": "Frozen Egg",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FUR_COAT",
+    "name": "Fur Coat",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GAMBLING_CHIP",
+    "name": "Gambling Chip",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GAME_PIECE",
+    "name": "Game Piece",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GHOST_SEED",
+    "name": "Ghost Seed",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GIRYA",
+    "name": "Girya",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GLASS_EYE",
+    "name": "Glass Eye",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GLITTER",
+    "name": "Glitter",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GNARLED_HAMMER",
+    "name": "Gnarled Hammer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GOLDEN_COMPASS",
+    "name": "Golden Compass",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GOLDEN_PEARL",
+    "name": "Golden Pearl",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GORGET",
+    "name": "Gorget",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "GREMLIN_HORN",
+    "name": "Gremlin Horn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "HAND_DRILL",
+    "name": "Hand Drill",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "HAPPY_FLOWER",
+    "name": "Happy Flower",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_HAPPY_FLOWER",
+    "name": "Happy Flower???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "HEFTY_TABLET",
+    "name": "Hefty Tablet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "HISTORY_COURSE",
+    "name": "History Course",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "HORN_CLEAT",
+    "name": "Horn Cleat",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ICE_CREAM",
+    "name": "Ice Cream",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "INTIMIDATING_HELMET",
+    "name": "Intimidating Helmet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "IRON_CLUB",
+    "name": "Iron Club",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "JEWELED_MASK",
+    "name": "Jeweled Mask",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "JEWELRY_BOX",
+    "name": "Jewelry Box",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "JOSS_PAPER",
+    "name": "Joss Paper",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "JUZU_BRACELET",
+    "name": "Juzu Bracelet",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "KALEIDOSCOPE",
+    "name": "Kaleidoscope",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "KIFUDA",
+    "name": "Kifuda",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "KUNAI",
+    "name": "Kunai",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "KUSARIGAMA",
+    "name": "Kusarigama",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LANTERN",
+    "name": "Lantern",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LARGE_CAPSULE",
+    "name": "Large Capsule",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LASTING_CANDY",
+    "name": "Lasting Candy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LAVA_LAMP",
+    "name": "Lava Lamp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LAVA_ROCK",
+    "name": "Lava Rock",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LEAD_PAPERWEIGHT",
+    "name": "Lead Paperweight",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LEAFY_POULTICE",
+    "name": "Leafy Poultice",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LEES_WAFFLE",
+    "name": "Lee's Waffle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_LEES_WAFFLE",
+    "name": "Lee's Waffle???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LETTER_OPENER",
+    "name": "Letter Opener",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LIZARD_TAIL",
+    "name": "Lizard Tail",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LOOMING_FRUIT",
+    "name": "Looming Fruit",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": [
+      "Looming Fruit ships two icons (Cornucopia and Fruit). The game picks one per save based on whether your save's UniqueId ends in an even or odd digit, so half the playerbase sees each variant.",
+      "Both variants are functionally identical — same +31 Max HP effect — and the choice is permanent for a given save file. Use the toggle above to preview the one your save shows."
+    ]
+  },
+  {
+    "id": "LORDS_PARASOL",
+    "name": "Lord's Parasol",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LOST_COFFER",
+    "name": "Lost Coffer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LOST_WISP",
+    "name": "Lost Wisp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "LUCKY_FYSH",
+    "name": "Lucky Fysh",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MANGO",
+    "name": "Mango",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_MANGO",
+    "name": "Mango???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MASSIVE_SCROLL",
+    "name": "Massive Scroll",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MAW_BANK",
+    "name": "Maw Bank",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MEAL_TICKET",
+    "name": "Meal Ticket",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MEAT_CLEAVER",
+    "name": "Meat Cleaver",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MEAT_ON_THE_BONE",
+    "name": "Meat on the Bone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MEMBERSHIP_CARD",
+    "name": "Membership Card",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MERCURY_HOURGLASS",
+    "name": "Mercury Hourglass",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MINIATURE_CANNON",
+    "name": "Miniature Cannon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MINIATURE_TENT",
+    "name": "Miniature Tent",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MOLTEN_EGG",
+    "name": "Molten Egg",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MR_STRUGGLES",
+    "name": "Mr. Struggles",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MUMMIFIED_HAND",
+    "name": "Mummified Hand",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MUSIC_BOX",
+    "name": "Music Box",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "MYSTIC_LIGHTER",
+    "name": "Mystic Lighter",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NEOWS_BONES",
+    "name": "Neow's Bones",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NEOWS_SACRIFICE",
+    "name": "Neow's Sacrifice",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NEOWS_TALISMAN",
+    "name": "Neow's Talisman",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NEOWS_TORMENT",
+    "name": "Neow's Torment",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NEW_LEAF",
+    "name": "New Leaf",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NUNCHAKU",
+    "name": "Nunchaku",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NUTRITIOUS_OYSTER",
+    "name": "Nutritious Oyster",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "NUTRITIOUS_SOUP",
+    "name": "Nutritious Soup",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ODDLY_SMOOTH_STONE",
+    "name": "Oddly Smooth Stone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "OLD_COIN",
+    "name": "Old Coin",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ORICHALCUM",
+    "name": "Orichalcum",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_ORICHALCUM",
+    "name": "Orichalcum???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ORNAMENTAL_FAN",
+    "name": "Ornamental Fan",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ORRERY",
+    "name": "Orrery",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_BLOOD",
+    "name": "Pael's Blood",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_CLAW",
+    "name": "Pael's Claw",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_EYE",
+    "name": "Pael's Eye",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_FLESH",
+    "name": "Pael's Flesh",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_GROWTH",
+    "name": "Pael's Growth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_HORN",
+    "name": "Pael's Horn",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_LEGION",
+    "name": "Pael's Legion",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_TEARS",
+    "name": "Pael's Tears",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_TOOTH",
+    "name": "Pael's Tooth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PAELS_WING",
+    "name": "Pael's Wing",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PANDORAS_BOX",
+    "name": "Pandora's Box",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PANTOGRAPH",
+    "name": "Pantograph",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PARRYING_SHIELD",
+    "name": "Parrying Shield",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PEAR",
+    "name": "Pear",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PEN_NIB",
+    "name": "Pen Nib",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PENDULUM",
+    "name": "Pendulum",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PERMAFROST",
+    "name": "Permafrost",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PETRIFIED_TOAD",
+    "name": "Petrified Toad",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PHIAL_HOLSTER",
+    "name": "Phial Holster",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PHILOSOPHERS_STONE",
+    "name": "Philosopher's Stone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PLANISPHERE",
+    "name": "Planisphere",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "POCKETWATCH",
+    "name": "Pocketwatch",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "POLLINOUS_CORE",
+    "name": "Pollinous Core",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "POMANDER",
+    "name": "Pomander",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "POTION_BELT",
+    "name": "Potion Belt",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PRAYER_WHEEL",
+    "name": "Prayer Wheel",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PRECARIOUS_SHEARS",
+    "name": "Precarious Shears",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PRECISE_SCISSORS",
+    "name": "Precise Scissors",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PRESERVED_FOG",
+    "name": "Preserved Fog",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PRISMATIC_GEM",
+    "name": "Prismatic Gem",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PUMPKIN_CANDLE",
+    "name": "Pumpkin Candle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "PUNCH_DAGGER",
+    "name": "Punch Dagger",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RADIANT_PEARL",
+    "name": "Radiant Pearl",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RAINBOW_RING",
+    "name": "Rainbow Ring",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RAZOR_TOOTH",
+    "name": "Razor Tooth",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RED_MASK",
+    "name": "Red Mask",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "REGAL_PILLOW",
+    "name": "Regal Pillow",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "REPTILE_TRINKET",
+    "name": "Reptile Trinket",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RINGING_TRIANGLE",
+    "name": "Ringing Triangle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RIPPLE_BASIN",
+    "name": "Ripple Basin",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ROYAL_POISON",
+    "name": "Royal Poison",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "ROYAL_STAMP",
+    "name": "Royal Stamp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "RUNIC_PYRAMID",
+    "name": "Runic Pyramid",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SAI",
+    "name": "Sai",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SAND_CASTLE",
+    "name": "Sand Castle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SCREAMING_FLAGON",
+    "name": "Screaming Flagon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SCROLL_BOXES",
+    "name": "Scroll Boxes",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SEA_GLASS",
+    "name": "Sea Glass",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SEAL_OF_GOLD",
+    "name": "Seal of Gold",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SERE_TALON",
+    "name": "Sere Talon",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SHOVEL",
+    "name": "Shovel",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SHURIKEN",
+    "name": "Shuriken",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SIGNET_RING",
+    "name": "Signet Ring",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SILKEN_TRESS",
+    "name": "Silken Tress",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SILVER_CRUCIBLE",
+    "name": "Silver Crucible",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SLING_OF_COURAGE",
+    "name": "Sling of Courage",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SMALL_CAPSULE",
+    "name": "Small Capsule",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SNECKO_EYE",
+    "name": "Snecko Eye",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_SNECKO_EYE",
+    "name": "Snecko Eye???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SOZU",
+    "name": "Sozu",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SPARKLING_ROUGE",
+    "name": "Sparkling Rouge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SPIKED_GAUNTLETS",
+    "name": "Spiked Gauntlets",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STONE_CALENDAR",
+    "name": "Stone Calendar",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STONE_CRACKER",
+    "name": "Stone Cracker",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STONE_HUMIDIFIER",
+    "name": "Stone Humidifier",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STORYBOOK",
+    "name": "Storybook",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STRAWBERRY",
+    "name": "Strawberry",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STRIKE_DUMMY",
+    "name": "Strike Dummy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_STRIKE_DUMMY",
+    "name": "Strike Dummy???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "STURDY_CLAMP",
+    "name": "Sturdy Clamp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SWORD_OF_JADE",
+    "name": "Sword of Jade",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "SWORD_OF_STONE",
+    "name": "Sword of Stone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TANXS_WHISTLE",
+    "name": "Tanx's Whistle",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TEA_OF_DISCOURTESY",
+    "name": "Tea of Discourtesy",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "THE_ABACUS",
+    "name": "The Abacus",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "THE_BOOT",
+    "name": "The Boot",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "CHOSEN_CHEESE",
+    "name": "The Chosen Cheese",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "THE_COURIER",
+    "name": "The Courier",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_MERCHANTS_RUG",
+    "name": "The Merchant's Rug???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "THROWING_AXE",
+    "name": "Throwing Axe",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TINY_MAILBOX",
+    "name": "Tiny Mailbox",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOASTY_MITTENS",
+    "name": "Toasty Mittens",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOOLBOX",
+    "name": "Toolbox",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOUCH_OF_OROBAS",
+    "name": "Touch of Orobas",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOXIC_EGG",
+    "name": "Toxic Egg",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TOY_BOX",
+    "name": "Toy Box",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": [
+      "Wax Relics are pulled from the normal relic pool — any non-Ancient relic can be waxed.",
+      "Wax Relic rarity: 50% Common, 33% Uncommon, 17% Rare (standard relic rarity roll).",
+      "All wax relics melt after 12 total combats, then Toy Box is used up."
+    ]
+  },
+  {
+    "id": "TRI_BOOMERANG",
+    "name": "Tri-Boomerang",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TUNGSTEN_ROD",
+    "name": "Tungsten Rod",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "TUNING_FORK",
+    "name": "Tuning Fork",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "UNCEASING_TOP",
+    "name": "Unceasing Top",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "UNSETTLING_LAMP",
+    "name": "Unsettling Lamp",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VAJRA",
+    "name": "Vajra",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VAMBRACE",
+    "name": "Vambrace",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Uncommon",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 225,
+      "min": 191,
+      "max": 259
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VELVET_CHOKER",
+    "name": "Velvet Choker",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VENERABLE_TEA_SET",
+    "name": "Venerable Tea Set",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "FAKE_VENERABLE_TEA_SET",
+    "name": "Venerable Tea Set???",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 50,
+      "min": 42,
+      "max": 57
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VERY_HOT_COCOA",
+    "name": "Very Hot Cocoa",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "VEXING_PUZZLEBOX",
+    "name": "Vexing Puzzlebox",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WAR_HAMMER",
+    "name": "War Hammer",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WAR_PAINT",
+    "name": "War Paint",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WHETSTONE",
+    "name": "Whetstone",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Common",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 175,
+      "min": 149,
+      "max": 201
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WHISPERING_EARRING",
+    "name": "Whispering Earring",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WHITE_BEAST_STATUE",
+    "name": "White Beast Statue",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WHITE_STAR",
+    "name": "White Star",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Rare",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 275,
+      "min": 234,
+      "max": 316
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WING_CHARM",
+    "name": "Wing Charm",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Shop",
+    "pool": "shared",
+    "merchant_price": {
+      "base": 200,
+      "min": 170,
+      "max": 230
+    },
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WINGED_BOOTS",
+    "name": "Winged Boots",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WONGO_CUSTOMER_APPRECIATION_BADGE",
+    "name": "Wongo Customer Appreciation Badge",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "WONGOS_MYSTERY_TICKET",
+    "name": "Wongo's Mystery Ticket",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Event",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  },
+  {
+    "id": "YUMMY_COOKIE",
+    "name": "Yummy Cookie",
+    "description": "UNKNOWN",
+    "description_raw": "UNKNOWN",
+    "rarity_key": "Ancient",
+    "pool": "shared",
+    "merchant_price": "UNKNOWN",
+    "notes": "UNKNOWN"
+  }
+]

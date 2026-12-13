@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-energy-power-early",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "energy-power",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "FUSION",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "CHARGE_BATTERY",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SUBROUTINE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "CHARGE_BATTERY",
+    "FUSION",
+    "SUBROUTINE"
+  ],
+  "gameplay_strategy": "Build Plasma and Subroutine to finance expensive or repeated plays.",
+  "trade_offs": "Energy has low return without cards to spend it on. Plasma competes for orb slots.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "FUSION": 1,
+      "CHARGE_BATTERY": 1,
+      "SUBROUTINE": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Uncommon": 2,
+      "Common": 1
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "scope": "vanilla_solo",
+  "locale": "eng",
+  "game_version": "v0.111.1",
+  "build_id": "26655341",
+  "sources": {
+    "codex": {
+      "commit": "c31d99db33204a97fd4ca2ff9ebf222160adb3cb",
+      "game_version": "v0.111.1",
+      "snapshot_channel": "Steam main branch",
+      "repository": "https://github.com/ptrlrd/spire-codex",
+      "data_path": "data/eng",
+      "build_id": "26655341"
+    },
+    "archive": {
+      "commit": "c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd",
+      "game_version": "v0.111.1",
+      "version_evidence": "Current cards and relics are Git blob-identical to the v0.111.1 history copy. Character and mechanics tables have no separate version pin.",
+      "repository": "https://github.com/nkhoit/spire-archive"
+    }
+  },
+  "collected_at_utc": "2026-12-12T20:44:38.669117+00:00",
+  "files": {
+    "v0.111.1/cards.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/cards.json",
+      "sha256": "9f3a70f6bdb7cad0d5edf4c3fe7001b808e00e7c911efaff75cc03db2cb44535"
+    },
+    "v0.111.1/relics.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/relics.json",
+      "sha256": "6d7ac3b7430e8d32bed7e17a459c23bcb12698cc404ffc81fe1e7f4338a36364"
+    },
+    "v0.111.1/characters.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/characters.json",
+      "sha256": "1859e629d5feeb4fed75dd24746ad84a3986831b36a66f44c628fab85a05b9a6"
+    },
+    "v0.111.1/potions.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/potions.json",
+      "sha256": "89cbd0fa2672cdb2868f75032a91b010a668940ce8a1ad8edb2941155c2a2cac"
+    },
+    "v0.111.1/monsters.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/monsters.json",
+      "sha256": "0a78c7feda0cab8331203ed01d94ead464e9fdf281d0c98c1c9c818bea052ffb"
+    },
+    "v0.111.1/encounters.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/encounters.json",
+      "sha256": "ad6b910c3b4fa42fd956dfe09b7f60b9c2d48ba695ee3d00f6b288655bdf6ad7"
+    },
+    "v0.111.1/powers.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/powers.json",
+      "sha256": "71baf3e477eca77fd694ed7f6fa151c22d8619b4d17d04ecb0c1883b4a80e4ca"
+    },
+    "v0.111.1/keywords.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/keywords.json",
+      "sha256": "849205173d0e94bf421eb022e148ab3a17a5ea8a37a756e501efe6f03207fc88"
+    },
+    "v0.111.1/orbs.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/orbs.json",
+      "sha256": "9fa9eb49f046486a7785471638b3ff22019042c41791f398f8363105ab061a61"
+    },
+    "v0.111.1/intents.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/intents.json",
+      "sha256": "064a527eb8efd3ee5e8287eb97fb8a6a83112f95b1ea4cd213841a51b48f1d52"
+    },
+    "v0.111.1/afflictions.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/afflictions.json",
+      "sha256": "10f301a733f75d61014de916cbe2dd444a2cb698bbb2489f0a9935b8c719adf6"
+    },
+    "v0.111.1/ascensions.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/ascensions.json",
+      "sha256": "6761e069cb15db051ac364d75793846739f840dac9d9c65b05c5f836f049afc6"
+    },
+    "v0.111.1/glossary.json": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/data/eng/glossary.json",
+      "sha256": "11ca971ee0de9e8245e7610f977005a31e81e6527ee02eb2a0f0e1d179a8e8a5"
+    },
+    "v0.111.1/extraction.json.gz": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/extraction-manifests/v0.111.1.json.gz",
+      "sha256": "9081eca6f7e4ebeeae1f622d9ae3dbb2001dbaabbcdae1a9c7f8326c8b11d373"
+    },
+    "v0.111.1/LICENSE.md": {
+      "url": "https://raw.githubusercontent.com/ptrlrd/spire-codex/c31d99db33204a97fd4ca2ff9ebf222160adb3cb/LICENSE.md",
+      "sha256": "2f9aec3426be07b95de11700c1f2e5fda07f25eba974fb29741cbad8a1b6a6a0"
+    },
+    "archive/cards.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/cards.json",
+      "sha256": "57826f232c5bbd96c978a343cf1d6da065f7042afd9d1c8c9f2f1495180c5c33"
+    },
+    "archive/relics.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/relics.json",
+      "sha256": "7bce8f505084e378d1ffe41cc69ded250a8db15c11355da9e3afcd6fbe9d2180"
+    },
+    "archive/characters.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/characters.json",
+      "sha256": "bad2cb04b190d01bef8cbcfbd40edecefe87164e675b2e866caeb54673e858af"
+    },
+    "archive/mechanics.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/mechanics.json",
+      "sha256": "eb89595e11abaa235e8894a48faa25b705c8ad893788b5ef998ec1950ce56220"
+    },
+    "archive/history/cards.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/history/0.111.1/cards.json",
+      "sha256": "57826f232c5bbd96c978a343cf1d6da065f7042afd9d1c8c9f2f1495180c5c33"
+    },
+    "archive/history/relics.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/history/0.111.1/relics.json",
+      "sha256": "7bce8f505084e378d1ffe41cc69ded250a8db15c11355da9e3afcd6fbe9d2180"
+    },
+    "archive-versions.json": {
+      "url": "https://raw.githubusercontent.com/nkhoit/spire-archive/c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd/data/sts2/history/versions.json",
+      "sha256": "5f54787d2d830f1a379e35526cd28c38cbad396c3ecde62e8aaea9bd0c62e899"
+    }
+  },
+  "excluded_characters": [],
+  "excluded_cards": [
+    "BEACON_OF_HOPE",
+    "BELIEVE_IN_YOU",
+    "BLADE_SYMPHONY",
+    "BLAZE",
+    "CACOPHONY",
+    "CONCOCT",
+    "CONSTELLATION",
+    "COORDINATE",
+    "DEMONIC_SHIELD",
+    "ENERGY_SURGE",
+    "FADE",
+    "FLANKING",
+    "GANG_UP",
+    "GLIMPSE_BEYOND",
+    "HAMMER_TIME",
+    "HIBERNATE",
+    "HUDDLE_UP",
+    "IGNITION",
+    "IMITATION_LEARNING",
+    "INTERCEPT",
+    "KNOCKDOWN",
+    "LARGESSE",
+    "LEGION_OF_BONE",
+    "LIFT",
+    "MIDNIGHT",
+    "MIMIC",
+    "ONE_FOR_ALL",
+    "OUTRAGE",
+    "PLOT",
+    "RALLY",
+    "SNEAKY",
+    "SOULBOUND",
+    "TAG_TEAM",
+    "TANK",
+    "THE_BALL",
+    "TUTOR",
+    "UNDERWORLD"
+  ],
+  "excluded_relics": []
+}

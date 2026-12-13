@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "regent-stars-mid",
+  "character": "regent",
+  "tier": "A",
+  "archetype": "stars",
+  "stage": "mid",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_REGENT",
+      "count": 3,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_REGENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "FALLING_STAR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "VENERATE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "GATHER_LIGHT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "SOLAR_STRIKE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "ASTRAL_PULSE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "COMET",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "ASTRAL_PULSE",
+    "COMET",
+    "GATHER_LIGHT",
+    "SOLAR_STRIKE"
+  ],
+  "gameplay_strategy": "Earn Stars with renewable cards and spend on the best available target pattern.",
+  "trade_offs": "Stars spent on Falling Star or AoE cannot fund Comet. Retaining Stars delays damage.",
+  "starting_relic": "DIVINE_RIGHT",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "GATHER_LIGHT": 2,
+      "SOLAR_STRIKE": 1,
+      "ASTRAL_PULSE": 1,
+      "COMET": 1
+    },
+    "removed": {
+      "STRIKE_REGENT": 1
+    },
+    "added_by_rarity": {
+      "Common": 4,
+      "Rare": 1
+    },
+    "upgrade_budget": 2,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

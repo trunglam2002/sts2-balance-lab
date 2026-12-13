@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-forge-late",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "scaling",
+  "draw": "core-first",
+  "strategy": "package-policy",
+  "seed": 6040,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "REFINE_BLADE:1:1",
+    "WROUGHT_IN_WAR:0:1",
+    "BULWARK:0:1",
+    "PROPHESIZE:0:1",
+    "WROUGHT_IN_WAR:0:2",
+    "FURNACE:0:1",
+    "GATHER_LIGHT:0:1",
+    "STRIKE_REGENT:0:2",
+    "STRIKE_REGENT:0:1",
+    "DEFEND_REGENT:0:4",
+    "FALLING_STAR:0:1",
+    "DEFEND_REGENT:0:2",
+    "VENERATE:0:1",
+    "DEFEND_REGENT:0:1",
+    "DEFEND_REGENT:0:3"
+  ],
+  "reshuffles": [
+    [
+      "WROUGHT_IN_WAR:0:2",
+      "SOVEREIGN_BLADE:0:created-1",
+      "BULWARK:0:1",
+      "DEFEND_REGENT:0:1",
+      "GATHER_LIGHT:0:1",
+      "DEFEND_REGENT:0:3",
+      "REFINE_BLADE:1:1",
+      "FALLING_STAR:0:1",
+      "PROPHESIZE:0:1",
+      "DEFEND_REGENT:0:2",
+      "VENERATE:0:1",
+      "DEFEND_REGENT:0:4",
+      "STRIKE_REGENT:0:2",
+      "STRIKE_REGENT:0:1",
+      "WROUGHT_IN_WAR:0:1"
+    ],
+    [
+      "DEFEND_REGENT:0:3",
+      "WROUGHT_IN_WAR:0:2",
+      "DEFEND_REGENT:0:1",
+      "GATHER_LIGHT:0:1",
+      "FALLING_STAR:0:1",
+      "BULWARK:0:1",
+      "SOVEREIGN_BLADE:0:created-1"
+    ],
+    [
+      "REFINE_BLADE:1:1",
+      "DEFEND_REGENT:0:1",
+      "WROUGHT_IN_WAR:0:1",
+      "DEFEND_REGENT:0:3",
+      "GATHER_LIGHT:0:1",
+      "STRIKE_REGENT:0:2",
+      "WROUGHT_IN_WAR:0:2",
+      "VENERATE:0:1",
+      "STRIKE_REGENT:0:1",
+      "BULWARK:0:1",
+      "FALLING_STAR:0:1",
+      "PROPHESIZE:0:1",
+      "DEFEND_REGENT:0:2",
+      "DEFEND_REGENT:0:4"
+    ],
+    [
+      "WROUGHT_IN_WAR:0:1",
+      "DEFEND_REGENT:0:3",
+      "GATHER_LIGHT:0:1",
+      "BULWARK:0:1",
+      "DEFEND_REGENT:0:4",
+      "REFINE_BLADE:1:1",
+      "STRIKE_REGENT:0:1",
+      "STRIKE_REGENT:0:2",
+      "WROUGHT_IN_WAR:0:2",
+      "DEFEND_REGENT:0:1",
+      "FALLING_STAR:0:1",
+      "VENERATE:0:1",
+      "SOVEREIGN_BLADE:0:created-1",
+      "PROPHESIZE:0:1",
+      "DEFEND_REGENT:0:2"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:2",
+        "target": "A"
+      },
+      {
+        "card": "REFINE_BLADE:1:1"
+      }
+    ],
+    [
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "A"
+      },
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "FURNACE:0:1"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      },
+      {
+        "card": "VENERATE:0:1"
+      },
+      {
+        "card": "DEFEND_REGENT:0:1"
+      }
+    ],
+    [
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "A"
+      },
+      {
+        "card": "GATHER_LIGHT:0:1"
+      }
+    ],
+    [
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "PROPHESIZE:0:1"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:2",
+        "target": "A"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "A"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:2",
+        "target": "A"
+      },
+      {
+        "card": "VENERATE:0:1"
+      }
+    ],
+    [
+      {
+        "card": "BULWARK:0:1"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "GATHER_LIGHT:0:1"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      }
+    ]
+  ]
+}

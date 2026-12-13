@@ -1,0 +1,154 @@
+{
+  "silent": {
+    "poison": {
+      "packages": [
+        "DEADLY_POISON POISONED_STAB BACKFLIP",
+        "DEADLY_POISON+ POISONED_STAB NOXIOUS_FUMES HAZE BACKFLIP",
+        "DEADLY_POISON+ DEADLY_POISON+ POISONED_STAB NOXIOUS_FUMES HAZE BACKFLIP DAGGER_SPRAY"
+      ],
+      "strategy": "Stack Poison on durable targets and use Haze for distributed pressure.",
+      "tradeoff": "Poison bypasses Block but pays at enemy start. Fumes consumes setup Energy."
+    },
+    "shiv": {
+      "packages": [
+        "BLADE_DANCE CLOAK_AND_DAGGER ACCURACY",
+        "BLADE_DANCE+ BLADE_DANCE ACCURACY CLOAK_AND_DAGGER BACKFLIP",
+        "BLADE_DANCE+ BLADE_DANCE+ ACCURACY+ CLOAK_AND_DAGGER CLOAK_AND_DAGGER DAGGER_SPRAY BACKFLIP"
+      ],
+      "strategy": "Play Accuracy before exhausting Blade Dance and use free Shivs before filling the hand.",
+      "tradeoff": "Exhaust limits repeat cycles. Accuracy competes with immediate Block."
+    },
+    "discard-sly": {
+      "packages": [
+        "PREPARED REFLEX MEMENTO_MORI",
+        "PREPARED+ ACROBATICS REFLEX TACTICIAN MEMENTO_MORI",
+        "PREPARED+ PREPARED+ ACROBATICS REFLEX TACTICIAN MEMENTO_MORI BACKFLIP"
+      ],
+      "strategy": "Choose Sly cards for discard, collect free draw or Energy, then play Memento Mori.",
+      "tradeoff": "Draw order can strand three-Energy Sly payoffs without outlets."
+    },
+    "draw-burst": {
+      "packages": [
+        "BACKFLIP PREDATOR DAGGER_SPRAY",
+        "BACKFLIP BACKFLIP PREDATOR SPEEDSTER DAGGER_SPRAY",
+        "BACKFLIP BACKFLIP PREDATOR SPEEDSTER ADRENALINE DAGGER_SPRAY NEUTRALIZE+"
+      ],
+      "strategy": "Use Predator for next-turn tempo and extra draws after Speedster.",
+      "tradeoff": "Speedster excludes normal opening draws. Draw and setup can compete for Energy."
+    }
+  },
+  "defect": {
+    "orb-focus": {
+      "packages": [
+        "BALL_LIGHTNING DEFRAGMENT CAPACITOR",
+        "BALL_LIGHTNING+ BALL_LIGHTNING DEFRAGMENT+ CAPACITOR SWEEPING_BEAM",
+        "BALL_LIGHTNING+ BALL_LIGHTNING+ DEFRAGMENT+ CAPACITOR SWEEPING_BEAM COOLHEADED+ CHARGE_BATTERY"
+      ],
+      "strategy": "Set up Focus and slots, then cycle Lightning and time Dualcast.",
+      "tradeoff": "Extra slots sustain passive output and delay overflow Evokes. Lightning targets are stipulated replay draws."
+    },
+    "frost-defense": {
+      "packages": [
+        "COLD_SNAP COOLHEADED GLACIER",
+        "COLD_SNAP COOLHEADED+ GLACIER DEFRAGMENT SWEEPING_BEAM",
+        "COLD_SNAP COOLHEADED+ GLACIER GLACIER DEFRAGMENT+ CAPACITOR SWEEPING_BEAM"
+      ],
+      "strategy": "Build Frost before enemy attacks and Evoke it when facing heavy hits.",
+      "tradeoff": "Frost occupies slots that could produce damage. Block may expire before use."
+    },
+    "zero-recursion": {
+      "packages": [
+        "CLAW BEAM_CELL HOLOGRAM",
+        "CLAW CLAW BEAM_CELL HOLOGRAM+ ALL_FOR_ONE",
+        "CLAW CLAW CLAW BEAM_CELL HOLOGRAM+ ALL_FOR_ONE SWEEPING_BEAM"
+      ],
+      "strategy": "Scale Claw and retrieve zero-cost cards after using them.",
+      "tradeoff": "Retrieval requires a populated discard. Claw needs repeat cycles to pay off."
+    },
+    "energy-power": {
+      "packages": [
+        "FUSION CHARGE_BATTERY SUBROUTINE",
+        "FUSION+ CHARGE_BATTERY SUBROUTINE+ DEFRAGMENT SWEEPING_BEAM",
+        "FUSION+ CHARGE_BATTERY SUBROUTINE+ DEFRAGMENT+ CAPACITOR SUPERCRITICAL SWEEPING_BEAM"
+      ],
+      "strategy": "Build Plasma and Subroutine to finance expensive or repeated plays.",
+      "tradeoff": "Energy has low return without cards to spend it on. Plasma competes for orb slots."
+    }
+  },
+  "regent": {
+    "stars": {
+      "packages": [
+        "GATHER_LIGHT SOLAR_STRIKE ASTRAL_PULSE",
+        "GATHER_LIGHT SOLAR_STRIKE+ ASTRAL_PULSE+ COMET GATHER_LIGHT",
+        "GATHER_LIGHT GATHER_LIGHT SOLAR_STRIKE+ SOLAR_STRIKE+ ASTRAL_PULSE+ COMET PROPHESIZE"
+      ],
+      "strategy": "Earn Stars with renewable cards and spend on the best available target pattern.",
+      "tradeoff": "Stars spent on Falling Star or AoE cannot fund Comet. Retaining Stars delays damage."
+    },
+    "forge": {
+      "packages": [
+        "WROUGHT_IN_WAR REFINE_BLADE BULWARK",
+        "WROUGHT_IN_WAR REFINE_BLADE+ BULWARK FURNACE GATHER_LIGHT",
+        "WROUGHT_IN_WAR WROUGHT_IN_WAR REFINE_BLADE+ BULWARK FURNACE GATHER_LIGHT PROPHESIZE"
+      ],
+      "strategy": "Forge before swinging Sovereign Blade and use Retain to wait for Energy.",
+      "tradeoff": "Forge competes with immediate output. The retained Blade is a two-Energy attack and uses a hand slot."
+    },
+    "skill-chain": {
+      "packages": [
+        "GATHER_LIGHT LUNAR_BLAST PROPHESIZE",
+        "GATHER_LIGHT GATHER_LIGHT LUNAR_BLAST+ PROPHESIZE MAKE_IT_SO",
+        "GATHER_LIGHT GATHER_LIGHT LUNAR_BLAST+ LUNAR_BLAST+ PROPHESIZE MAKE_IT_SO REFINE_BLADE"
+      ],
+      "strategy": "Play Skills before Lunar Blast and recover Make It So on each third Skill.",
+      "tradeoff": "Draw spends Energy and may cap the hand. Lunar Blast has a weak floor without Skills."
+    },
+    "card-creation": {
+      "packages": [
+        "COLLISION_COURSE PILLAR_OF_CREATION SUPERMASSIVE",
+        "COLLISION_COURSE+ PILLAR_OF_CREATION SUPERMASSIVE ARSENAL WROUGHT_IN_WAR",
+        "COLLISION_COURSE+ COLLISION_COURSE+ PILLAR_OF_CREATION SUPERMASSIVE SUPERMASSIVE ARSENAL WROUGHT_IN_WAR"
+      ],
+      "strategy": "Create Debris and the Blade for combat-long Strength and Supermassive scaling.",
+      "tradeoff": "Debris dilutes future hands. Creation Powers reward generating cards after setup."
+    }
+  },
+  "necrobinder": {
+    "osty-summon": {
+      "packages": [
+        "AFTERLIFE FETCH SPUR",
+        "AFTERLIFE FETCH SPUR SACRIFICE UNLEASH+",
+        "AFTERLIFE AFTERLIFE FETCH SPUR SACRIFICE+ UNLEASH+ GRAVE_WARDEN"
+      ],
+      "strategy": "Grow Osty, attack before Sacrifice and spend his max HP to cover heavy hits.",
+      "tradeoff": "Redirected hits reduce attack output. Sacrifice trades accumulated Osty HP for temporary Block."
+    },
+    "doom": {
+      "packages": [
+        "NEGATIVE_PULSE SCOURGE DEFILE",
+        "NEGATIVE_PULSE+ SCOURGE+ SHROUD DEATHBRINGER DEFILE",
+        "NEGATIVE_PULSE+ NEGATIVE_PULSE+ SCOURGE+ SHROUD DEATHBRINGER DEFILE SPUR"
+      ],
+      "strategy": "Stack Doom on durable targets while keeping enough defense to survive the enemy turn.",
+      "tradeoff": "Threshold kills happen after enemy actions. Doom stacks alone contribute zero damage."
+    },
+    "soul": {
+      "packages": [
+        "REAVE GRAVE_WARDEN DEVOUR_LIFE",
+        "REAVE+ GRAVE_WARDEN DEVOUR_LIFE CAPTURE_SPIRIT SOUL_STORM",
+        "REAVE+ REAVE+ GRAVE_WARDEN DEVOUR_LIFE CAPTURE_SPIRIT SOUL_STORM DEFILE"
+      ],
+      "strategy": "Generate Souls, use their zero-cost draw and stack Soul Storm from Exhaust.",
+      "tradeoff": "Soul insertion is random in game. Drawing Souls early and spending setup Energy changes the cycle."
+    },
+    "ethereal": {
+      "packages": [
+        "DEFILE PARSE PULL_FROM_BELOW",
+        "DEFILE+ PARSE PULL_FROM_BELOW SPIRIT_OF_ASH WISP",
+        "DEFILE+ DEFILE+ PARSE PARSE PULL_FROM_BELOW SPIRIT_OF_ASH WISP"
+      ],
+      "strategy": "Play Ethereal cards before they expire and cash in repeated hits from Pull From Below.",
+      "tradeoff": "Unplayed Ethereal cards leave the cycle without adding to the play count."
+    }
+  }
+}

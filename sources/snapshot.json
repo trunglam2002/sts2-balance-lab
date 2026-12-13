@@ -1,0 +1,16 @@
+{
+  "codex": {
+    "commit": "c31d99db33204a97fd4ca2ff9ebf222160adb3cb",
+    "game_version": "v0.111.1",
+    "snapshot_channel": "Steam main branch",
+    "repository": "https://github.com/ptrlrd/spire-codex",
+    "data_path": "data/eng",
+    "build_id": "26655341"
+  },
+  "archive": {
+    "commit": "c63cdde07cdcb54dfd578e1c1b82326c9c9bc0dd",
+    "game_version": "v0.111.1",
+    "version_evidence": "Current cards and relics are Git blob-identical to the v0.111.1 history copy. Character and mechanics tables have no separate version pin.",
+    "repository": "https://github.com/nkhoit/spire-archive"
+  }
+}

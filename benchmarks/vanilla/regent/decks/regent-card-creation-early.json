@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "regent-card-creation-early",
+  "character": "regent",
+  "tier": "A",
+  "archetype": "card-creation",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_REGENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_REGENT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "FALLING_STAR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "VENERATE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "COLLISION_COURSE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "PILLAR_OF_CREATION",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SUPERMASSIVE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "COLLISION_COURSE",
+    "PILLAR_OF_CREATION",
+    "SUPERMASSIVE"
+  ],
+  "gameplay_strategy": "Create Debris and the Blade for combat-long Strength and Supermassive scaling.",
+  "trade_offs": "Debris dilutes future hands. Creation Powers reward generating cards after setup.",
+  "starting_relic": "DIVINE_RIGHT",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "COLLISION_COURSE": 1,
+      "PILLAR_OF_CREATION": 1,
+      "SUPERMASSIVE": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Common": 1,
+      "Uncommon": 2
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

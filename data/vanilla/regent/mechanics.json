@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "name": "Stars",
+      "rule": "Venerate tạo 2 Stars, hoặc 3 khi nâng cấp. Chi phí Stars nằm trong star_cost và is_x_star_cost của card.",
+      "evidence": [
+        "cards:VENERATE"
+      ]
+    },
+    {
+      "name": "Forge",
+      "rule": "Lần Forge đầu combat đưa Sovereign Blade vào tay. Forge cộng damage cho Sovereign Blade.",
+      "evidence": [
+        "glossary:FORGE",
+        "cards:SOVEREIGN_BLADE"
+      ]
+    },
+    {
+      "name": "Relic khởi đầu",
+      "rule": "Divine Right cho 3 Stars khi bắt đầu combat.",
+      "evidence": [
+        "relics:DIVINE_RIGHT"
+      ]
+    }
+  ],
+  "token_ids": [
+    "SOVEREIGN_BLADE"
+  ],
+  "power_ids": [],
+  "resource_limits": "UNKNOWN",
+  "game_version": "v0.111.1"
+}

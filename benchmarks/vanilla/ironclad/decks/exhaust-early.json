@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "exhaust-early",
+  "archetype": "exhaust",
+  "stage": "early",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "ordinary_reference",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "FEEL_NO_PAIN",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SECOND_WIND",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "ASHEN_STRIKE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "FEEL_NO_PAIN",
+    "SECOND_WIND",
+    "ASHEN_STRIKE"
+  ],
+  "support_cards": [
+    "BASH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "STRIKE_IRONCLAD"
+  ],
+  "gameplay_strategy": "Establish Feel No Pain, then Exhaust expendable cards before Ashen Strike.",
+  "setup_requirements": "Keep disposable non-Attacks for Second Wind. Burning Pact selects a card before drawing.",
+  "trade_offs": "Exhaust makes the cycle thinner and can permanently remove needed Block or unplayed Powers.",
+  "acquisition_assumptions": {
+    "added": {
+      "FEEL_NO_PAIN": 1,
+      "SECOND_WIND": 1,
+      "ASHEN_STRIKE": 1,
+      "IRON_WAVE": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 1
+    },
+    "upgrade_budget": 0,
+    "added_by_rarity": {
+      "Common": 1,
+      "Uncommon": 3,
+      "Rare": 0
+    },
+    "note": "Assume these rewards, removals and upgrades are obtained by this stage.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "block-early",
+  "archetype": "block",
+  "stage": "early",
+  "source": "designer-authored",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "acquisition_tier": "ordinary_reference",
+  "cards": [
+    {
+      "id": "STRIKE_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_IRONCLAD",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "BASH",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BODY_SLAM",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BLOOD_WALL",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "TAUNT",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "IRON_WAVE",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "base_energy": 3,
+  "starting_relic": "BURNING_BLOOD",
+  "additional_relics": [],
+  "core_cards": [
+    "BODY_SLAM",
+    "BLOOD_WALL",
+    "TAUNT"
+  ],
+  "support_cards": [
+    "BASH",
+    "DEFEND_IRONCLAD",
+    "IRON_WAVE",
+    "STRIKE_IRONCLAD"
+  ],
+  "gameplay_strategy": "Build Block before Body Slam, using Taunt for Vulnerable and Barricade for carry when available.",
+  "setup_requirements": "Draw Body Slam with Block, or play Barricade before a surplus turn.",
+  "trade_offs": "Incoming hits spend the same Block that Barricade could carry. Body Slam can be weak on a dry hand.",
+  "acquisition_assumptions": {
+    "added": {
+      "BODY_SLAM": 1,
+      "BLOOD_WALL": 1,
+      "TAUNT": 1,
+      "IRON_WAVE": 1
+    },
+    "removed": {
+      "STRIKE_IRONCLAD": 1
+    },
+    "upgrade_budget": 0,
+    "added_by_rarity": {
+      "Common": 4,
+      "Uncommon": 0,
+      "Rare": 0
+    },
+    "note": "Assume these rewards, removals and upgrades are obtained by this stage.",
+    "route_and_offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

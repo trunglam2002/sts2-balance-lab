@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "regent-card-creation-mid",
+  "character": "regent",
+  "tier": "A",
+  "scenario": "three-target",
+  "draw": "core-late",
+  "strategy": "package-policy",
+  "seed": 6042,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "STRIKE_REGENT:0:2",
+    "DEFEND_REGENT:0:4",
+    "DEFEND_REGENT:0:2",
+    "DEFEND_REGENT:0:3",
+    "DEFEND_REGENT:0:1",
+    "FALLING_STAR:0:1",
+    "VENERATE:0:1",
+    "STRIKE_REGENT:0:1",
+    "STRIKE_REGENT:0:3",
+    "WROUGHT_IN_WAR:0:1",
+    "COLLISION_COURSE:1:1",
+    "PILLAR_OF_CREATION:0:1",
+    "SUPERMASSIVE:0:1",
+    "ARSENAL:0:1"
+  ],
+  "reshuffles": [
+    [
+      "FALLING_STAR:0:1",
+      "DEFEND_REGENT:0:4",
+      "DEFEND_REGENT:0:3",
+      "STRIKE_REGENT:0:1",
+      "STRIKE_REGENT:0:2",
+      "DEFEND_REGENT:0:2",
+      "VENERATE:0:1",
+      "STRIKE_REGENT:0:3",
+      "DEFEND_REGENT:0:1",
+      "WROUGHT_IN_WAR:0:1"
+    ],
+    [
+      "COLLISION_COURSE:1:1",
+      "DEBRIS:0:created-2",
+      "SUPERMASSIVE:0:1",
+      "STRIKE_REGENT:0:2",
+      "FALLING_STAR:0:1",
+      "DEFEND_REGENT:0:2",
+      "DEFEND_REGENT:0:3",
+      "DEFEND_REGENT:0:4",
+      "STRIKE_REGENT:0:1"
+    ]
+  ],
+  "decisions": [],
+  "turns": [
+    [
+      {
+        "card": "DEFEND_REGENT:0:4"
+      },
+      {
+        "card": "DEFEND_REGENT:0:2"
+      },
+      {
+        "card": "STRIKE_REGENT:0:2",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "B"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "B"
+      },
+      {
+        "card": "VENERATE:0:1"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "B"
+      }
+    ],
+    [
+      {
+        "card": "COLLISION_COURSE:1:1",
+        "target": "C"
+      },
+      {
+        "card": "PILLAR_OF_CREATION:0:1"
+      },
+      {
+        "card": "ARSENAL:0:1"
+      },
+      {
+        "card": "FALLING_STAR:0:1",
+        "target": "C"
+      },
+      {
+        "card": "SUPERMASSIVE:0:1",
+        "target": "C"
+      }
+    ],
+    [
+      {
+        "card": "DEFEND_REGENT:0:4"
+      },
+      {
+        "card": "DEFEND_REGENT:0:3"
+      },
+      {
+        "card": "STRIKE_REGENT:0:1",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "COLLISION_COURSE:1:1",
+        "target": "A"
+      },
+      {
+        "card": "WROUGHT_IN_WAR:0:1",
+        "target": "A"
+      },
+      {
+        "card": "SOVEREIGN_BLADE:0:created-1",
+        "target": "A"
+      }
+    ]
+  ]
+}

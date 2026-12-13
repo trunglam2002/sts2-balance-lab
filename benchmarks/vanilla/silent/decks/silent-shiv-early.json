@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "silent-shiv-early",
+  "character": "silent",
+  "tier": "A",
+  "archetype": "shiv",
+  "stage": "early",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_SILENT",
+      "count": 5,
+      "upgrade": 0
+    },
+    {
+      "id": "NEUTRALIZE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SURVIVOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "BLADE_DANCE",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "CLOAK_AND_DAGGER",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "ACCURACY",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "ACCURACY",
+    "BLADE_DANCE",
+    "CLOAK_AND_DAGGER"
+  ],
+  "gameplay_strategy": "Play Accuracy before exhausting Blade Dance and use free Shivs before filling the hand.",
+  "trade_offs": "Exhaust limits repeat cycles. Accuracy competes with immediate Block.",
+  "starting_relic": "RING_OF_THE_SNAKE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "BLADE_DANCE": 1,
+      "CLOAK_AND_DAGGER": 1,
+      "ACCURACY": 1
+    },
+    "removed": {},
+    "added_by_rarity": {
+      "Common": 2,
+      "Uncommon": 1
+    },
+    "upgrade_budget": 0,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

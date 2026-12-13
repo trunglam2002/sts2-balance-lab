@@ -1,0 +1,1817 @@
+{
+  "codex_version": "v0.111.1",
+  "archive_version": "v0.111.1",
+  "same_version": true,
+  "archive_table_versions": {
+    "cards": "v0.111.1",
+    "relics": "v0.111.1",
+    "characters": "UNKNOWN"
+  },
+  "tables": {
+    "cards": {
+      "only_codex": [],
+      "only_archive": [],
+      "differences": [
+        {
+          "id": "ADAPTIVE_STRIKE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ADRENALINE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ALIGNMENT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ALL_FOR_ONE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ASCENDERS_BANE",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "AUTOMATION",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BAD_LUCK",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "BANSHEES_CRY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BELIEVE_IN_YOU",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BIG_BANG",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BLACK_HOLE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BLOODLETTING",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BORROWED_TIME",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BRIGHTEST_FLAME",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BURN",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "BYRDONIS_EGG",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "CHARGE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CHARGE_BATTERY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CHILD_OF_THE_STARS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CLUMSY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "CONSTELLATION",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CONVERGENCE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CORRUPTION",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CRESCENT_SPEAR",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CURSE_OF_THE_BELL",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DANSE_MACABRE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "DAZED",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DEBT",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DECAY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DELAY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "DEMESNE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "DIRGE",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "DISINTEGRATION",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DOUBT",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DOWSING",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "DRUM_OF_BATTLE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ENERGY_SURGE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ERADICATE",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "FERAL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FLATTEN",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FOLLY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "FORGOTTEN_RITUAL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FRIENDSHIP",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FUEL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "GATHER_LIGHT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "GENESIS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "GLOW",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "GREED",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "GUILTY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "HEAVENLY_DRILL",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "HEGEMONY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "HELIX_DRILL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "HIDDEN_CACHE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "HIDDEN_DAGGERS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "INFECTION",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "INJURY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "INVOKE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "JACKPOT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "KNOCKOUT_BLOW",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "LANTERN_KEY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "LUMINESCE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MAD_SCIENCE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MALAISE",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "MELANCHOLY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MIDNIGHT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MIND_ROT",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "MOMENTUM_STRIKE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MULTI_CAST",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "NEUROSURGE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "NO_ESCAPE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "NORMALITY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "OFFERING",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ONE_FOR_ALL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ORBIT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "OUTMANEUVER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PINPOINT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "POOR_SLEEP",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "POUNCE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PRODUCTION",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PYRE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "RADIATE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "REFINE_BLADE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "REGRET",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "RELAX",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "RESTLESSNESS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "RIGHT_HAND_HAND",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ROCKET_PUNCH",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ROYAL_GAMBLE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SCAVENGE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SCRAPE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SHAME",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "SHINING_STRIKE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SIDESTEP",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SKEWER",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "SLOTH",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "SOLAR_STRIKE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SOOT",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "SPOILS_MAP",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "STOMP",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SUBROUTINE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SUNDER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SUPERCRITICAL",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SYNTHESIS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "TACTICIAN",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "TEMPEST",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "THE_SEALED_THRONE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "TIMES_UP",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "TRANSFIGURE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "TURBO",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "UNRELENTING",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VEILPIERCER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VENERATE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VOID",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "VOID",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VOLLEY",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "WASTE_AWAY",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "WASTE_AWAY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "WHIRLWIND",
+          "field": "cost",
+          "codex": 0,
+          "archive": -1
+        },
+        {
+          "id": "WISP",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "WITHER",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "WOUND",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        },
+        {
+          "id": "WRITHE",
+          "field": "cost",
+          "codex": -1,
+          "archive": null
+        }
+      ]
+    },
+    "relics": {
+      "only_codex": [],
+      "only_archive": [],
+      "differences": [
+        {
+          "id": "ALCHEMICAL_COFFER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "ARCANE_SCROLL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "ARCHAIC_TOOTH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "ART_OF_WAR",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ASTROLABE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BEAUTIFUL_BRACELET",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BIG_MUSHROOM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BIIIG_HUG",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BING_BONG",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BLACK_BLOOD",
+          "field": "pool",
+          "codex": "ironclad",
+          "archive": "event"
+        },
+        {
+          "id": "BLACK_STAR",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BLESSED_ANTLER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BLESSED_ANTLER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BLOOD_SOAKED_ROSE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BLOOD_SOAKED_ROSE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BONE_TEA",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BOOMING_CONCH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BOOMING_CONCH",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BREAD",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "BRILLIANT_SCARF",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "BYRDPIP",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CALLING_BELL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CANDELABRA",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CHANDELIER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "CHOICES_PARADOX",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CHOSEN_CHEESE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CLAWS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CROSSBOW",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "CURSED_PEARL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DARKSTONE_PERIAPT",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DAUGHTER_OF_THE_WIND",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DELICATE_FROND",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DIAMOND_DIADEM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DISTINGUISHED_CAPE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DIVINE_DESTINY",
+          "field": "pool",
+          "codex": "regent",
+          "archive": "event"
+        },
+        {
+          "id": "DIVINE_DESTINY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "DIVINE_RIGHT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "DOWSING_ROD",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DREAM_CATCHER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DRIFTWOOD",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "DUSTY_TOME",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "ECTOPLASM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "ECTOPLASM",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "ELECTRIC_SHRYMP",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "EMBER_TEA",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "EMBER_TEA",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "EMPTY_CAGE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_ANCHOR",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_BLOOD_VIAL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_HAPPY_FLOWER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_HAPPY_FLOWER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FAKE_LEES_WAFFLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_MANGO",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_MERCHANTS_RUG",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_ORICHALCUM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_SNECKO_EYE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_STRIKE_DUMMY",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_VENERABLE_TEA_SET",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FAKE_VENERABLE_TEA_SET",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "FIDDLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FISHING_ROD",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FORGOTTEN_SOUL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FRAGRANT_MUSHROOM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "FUR_COAT",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "GALACTIC_DUST",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "GLASS_EYE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "GLITTER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "GOLDEN_COMPASS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "GOLDEN_PEARL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "GREMLIN_HORN",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "HAND_DRILL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "HAPPY_FLOWER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "HEFTY_TABLET",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "HISTORY_COURSE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "INFUSED_CORE",
+          "field": "pool",
+          "codex": "defect",
+          "archive": "event"
+        },
+        {
+          "id": "INTIMIDATING_HELMET",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "IRON_CLUB",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "IVORY_TILE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "JEWELED_MASK",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "JEWELRY_BOX",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "KALEIDOSCOPE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LANTERN",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "LARGE_CAPSULE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LASTING_CANDY",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LAVA_ROCK",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LEAD_PAPERWEIGHT",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LEAFY_POULTICE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LORDS_PARASOL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LOST_COFFER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LOST_WISP",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "LUNAR_PASTRY",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MASSIVE_SCROLL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "MAW_BANK",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "MEAT_CLEAVER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "MINI_REGENT",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "MR_STRUGGLES",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "MUSIC_BOX",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NEOWS_BONES",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NEOWS_SACRIFICE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NEOWS_TALISMAN",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NEOWS_TORMENT",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NEW_LEAF",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NUNCHAKU",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "NUTRITIOUS_OYSTER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "NUTRITIOUS_SOUP",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_BLOOD",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_CLAW",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_EYE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_FLESH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_FLESH",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PAELS_GROWTH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_HORN",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_LEGION",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_TEARS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_TEARS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PAELS_TOOTH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PAELS_WING",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PANDORAS_BOX",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PHIAL_HOLSTER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PHILOSOPHERS_STONE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PHILOSOPHERS_STONE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PHYLACTERY_UNBOUND",
+          "field": "pool",
+          "codex": "necrobinder",
+          "archive": "event"
+        },
+        {
+          "id": "POLLINOUS_CORE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "POMANDER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PRECARIOUS_SHEARS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PRECISE_SCISSORS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PRESERVED_FOG",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PRISMATIC_GEM",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PRISMATIC_GEM",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "PUMPKIN_CANDLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "PUMPKIN_CANDLE",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "RADIANT_PEARL",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "RAZOR_TOOTH",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "RING_OF_THE_DRAKE",
+          "field": "pool",
+          "codex": "silent",
+          "archive": "event"
+        },
+        {
+          "id": "ROYAL_POISON",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "RUNIC_PYRAMID",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SAI",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SAND_CASTLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SCROLL_BOXES",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SEA_GLASS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SEAL_OF_GOLD",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SEAL_OF_GOLD",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SERE_TALON",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SIGNET_RING",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SILKEN_TRESS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SILVER_CRUCIBLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SMALL_CAPSULE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SNECKO_EYE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SOZU",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SOZU",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "SPARKLING_ROUGE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SPIKED_GAUNTLETS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SPIKED_GAUNTLETS",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "STONE_HUMIDIFIER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "STORYBOOK",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SWORD_OF_JADE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "SWORD_OF_STONE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TANXS_WHISTLE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TEA_OF_DISCOURTESY",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "THE_BOOT",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "THROWING_AXE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TOASTY_MITTENS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TOUCH_OF_OROBAS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TOY_BOX",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "TRI_BOOMERANG",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "VELVET_CHOKER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "VELVET_CHOKER",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VENERABLE_TEA_SET",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "VERY_HOT_COCOA",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "WAR_HAMMER",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "WHISPERING_EARRING",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "WHISPERING_EARRING",
+          "field": "description",
+          "codex": "OMITTED",
+          "archive": "OMITTED"
+        },
+        {
+          "id": "WINGED_BOOTS",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "WONGO_CUSTOMER_APPRECIATION_BADGE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "WONGOS_MYSTERY_TICKET",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        },
+        {
+          "id": "YUMMY_COOKIE",
+          "field": "pool",
+          "codex": "shared",
+          "archive": "event"
+        }
+      ]
+    },
+    "characters": {
+      "only_codex": [],
+      "only_archive": [],
+      "differences": []
+    }
+  }
+}

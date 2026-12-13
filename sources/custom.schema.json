@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "STS2 Balance Lab normalized custom input",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "character",
+    "cards"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "character": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "game_version": {
+          "type": "string"
+        },
+        "starter_deck": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "type",
+          "rarity",
+          "description",
+          "upgrade_description",
+          "source",
+          "cost",
+          "star_cost",
+          "damage",
+          "block",
+          "hit_count",
+          "is_x_cost",
+          "is_x_star_cost",
+          "source_attributes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "rarity": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "upgrade_description": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "cost": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "star_cost": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "damage": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "block": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "hit_count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "is_x_cost": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "is_x_star_cost": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "const": "UNKNOWN"
+              }
+            ]
+          },
+          "source_attributes": {
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

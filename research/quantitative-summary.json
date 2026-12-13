@@ -1,0 +1,221 @@
+{
+  "version": "v0.111.1",
+  "status": "CALCULATED",
+  "method": "Recomputed from normalized cards.json; numeric raw field / positive printed cost; no hit count, target, condition, star cost, upgrade or other effects adjustment. Missing excluded; not a net card power score.",
+  "counts": {
+    "ironclad": 85,
+    "defect": 86,
+    "regent": 86,
+    "silent": 86,
+    "necrobinder": 86
+  },
+  "groups": [
+    {
+      "rarity": "Ancient",
+      "cost": 1,
+      "metric": "damage_field_per_energy",
+      "n": 2,
+      "min": 10.0,
+      "median": 15.0,
+      "max": 20.0
+    },
+    {
+      "rarity": "Basic",
+      "cost": 1,
+      "metric": "block_field_per_energy",
+      "n": 6,
+      "min": 5.0,
+      "median": 5.0,
+      "max": 8.0
+    },
+    {
+      "rarity": "Basic",
+      "cost": 1,
+      "metric": "damage_field_per_energy",
+      "n": 6,
+      "min": 6.0,
+      "median": 6.0,
+      "max": 6.0
+    },
+    {
+      "rarity": "Basic",
+      "cost": 2,
+      "metric": "damage_field_per_energy",
+      "n": 1,
+      "min": 4.0,
+      "median": 4.0,
+      "max": 4.0
+    },
+    {
+      "rarity": "Common",
+      "cost": 1,
+      "metric": "block_field_per_energy",
+      "n": 18,
+      "min": 3.0,
+      "median": 6.0,
+      "max": 9.0
+    },
+    {
+      "rarity": "Common",
+      "cost": 1,
+      "metric": "damage_field_per_energy",
+      "n": 39,
+      "min": 0.0,
+      "median": 7.0,
+      "max": 13.0
+    },
+    {
+      "rarity": "Common",
+      "cost": 2,
+      "metric": "block_field_per_energy",
+      "n": 4,
+      "min": 3.0,
+      "median": 4.5,
+      "max": 8.0
+    },
+    {
+      "rarity": "Common",
+      "cost": 2,
+      "metric": "damage_field_per_energy",
+      "n": 7,
+      "min": 1.5,
+      "median": 3.0,
+      "max": 9.0
+    },
+    {
+      "rarity": "Common",
+      "cost": 3,
+      "metric": "damage_field_per_energy",
+      "n": 1,
+      "min": 9.0,
+      "median": 9.0,
+      "max": 9.0
+    },
+    {
+      "rarity": "Rare",
+      "cost": 1,
+      "metric": "block_field_per_energy",
+      "n": 3,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 10.0
+    },
+    {
+      "rarity": "Rare",
+      "cost": 1,
+      "metric": "damage_field_per_energy",
+      "n": 10,
+      "min": 2.0,
+      "median": 9.0,
+      "max": 21.0
+    },
+    {
+      "rarity": "Rare",
+      "cost": 2,
+      "metric": "block_field_per_energy",
+      "n": 1,
+      "min": 15.0,
+      "median": 15.0,
+      "max": 15.0
+    },
+    {
+      "rarity": "Rare",
+      "cost": 2,
+      "metric": "damage_field_per_energy",
+      "n": 11,
+      "min": 0.0,
+      "median": 4.0,
+      "max": 12.0
+    },
+    {
+      "rarity": "Rare",
+      "cost": 3,
+      "metric": "damage_field_per_energy",
+      "n": 6,
+      "min": 0.0,
+      "median": 6.166666666666666,
+      "max": 8.333333333333334
+    },
+    {
+      "rarity": "Rare",
+      "cost": 5,
+      "metric": "damage_field_per_energy",
+      "n": 1,
+      "min": 4.8,
+      "median": 4.8,
+      "max": 4.8
+    },
+    {
+      "rarity": "Rare",
+      "cost": 9,
+      "metric": "damage_field_per_energy",
+      "n": 1,
+      "min": 3.6666666666666665,
+      "median": 3.6666666666666665,
+      "max": 3.6666666666666665
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 1,
+      "metric": "block_field_per_energy",
+      "n": 15,
+      "min": 0.0,
+      "median": 6.0,
+      "max": 15.0
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 1,
+      "metric": "damage_field_per_energy",
+      "n": 25,
+      "min": 0.0,
+      "median": 8.0,
+      "max": 35.0
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 2,
+      "metric": "block_field_per_energy",
+      "n": 7,
+      "min": 3.0,
+      "median": 5.5,
+      "max": 6.0
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 2,
+      "metric": "damage_field_per_energy",
+      "n": 11,
+      "min": 2.5,
+      "median": 6.5,
+      "max": 7.5
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 3,
+      "metric": "block_field_per_energy",
+      "n": 2,
+      "min": 4.333333333333333,
+      "median": 4.666666666666666,
+      "max": 5.0
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 3,
+      "metric": "damage_field_per_energy",
+      "n": 7,
+      "min": 3.3333333333333335,
+      "median": 6.0,
+      "max": 10.666666666666666
+    },
+    {
+      "rarity": "Uncommon",
+      "cost": 4,
+      "metric": "damage_field_per_energy",
+      "n": 2,
+      "min": 6.75,
+      "median": 9.875,
+      "max": 13.0
+    }
+  ]
+}

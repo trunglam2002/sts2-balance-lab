@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "id": "defect-energy-power-late",
+  "character": "defect",
+  "tier": "A",
+  "archetype": "energy-power",
+  "stage": "late",
+  "evidence": "ESTIMATED",
+  "frequency": "UNKNOWN",
+  "cards": [
+    {
+      "id": "STRIKE_DEFECT",
+      "count": 2,
+      "upgrade": 0
+    },
+    {
+      "id": "DEFEND_DEFECT",
+      "count": 4,
+      "upgrade": 0
+    },
+    {
+      "id": "ZAP",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "DUALCAST",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "FUSION",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "CHARGE_BATTERY",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SUBROUTINE",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "DEFRAGMENT",
+      "count": 1,
+      "upgrade": 1
+    },
+    {
+      "id": "CAPACITOR",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SUPERCRITICAL",
+      "count": 1,
+      "upgrade": 0
+    },
+    {
+      "id": "SWEEPING_BEAM",
+      "count": 1,
+      "upgrade": 0
+    }
+  ],
+  "core_cards": [
+    "CAPACITOR",
+    "CHARGE_BATTERY",
+    "DEFRAGMENT",
+    "FUSION",
+    "SUBROUTINE",
+    "SUPERCRITICAL",
+    "SWEEPING_BEAM"
+  ],
+  "gameplay_strategy": "Build Plasma and Subroutine to finance expensive or repeated plays.",
+  "trade_offs": "Energy has low return without cards to spend it on. Plasma competes for orb slots.",
+  "starting_relic": "CRACKED_CORE",
+  "additional_relics": [],
+  "base_energy": 3,
+  "acquisition_assumptions": {
+    "added": {
+      "FUSION": 1,
+      "CHARGE_BATTERY": 1,
+      "SUBROUTINE": 1,
+      "DEFRAGMENT": 1,
+      "CAPACITOR": 1,
+      "SUPERCRITICAL": 1,
+      "SWEEPING_BEAM": 1
+    },
+    "removed": {
+      "STRIKE_DEFECT": 2
+    },
+    "added_by_rarity": {
+      "Uncommon": 3,
+      "Common": 2,
+      "Rare": 2
+    },
+    "upgrade_budget": 3,
+    "offer_rates": "UNKNOWN",
+    "upgrade_sources": "UNKNOWN"
+  }
+}

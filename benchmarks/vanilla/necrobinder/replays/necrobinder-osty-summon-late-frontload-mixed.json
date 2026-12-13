@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "game_version": "v0.111.1",
+  "scope": "vanilla_solo",
+  "steam_build": 26655341,
+  "deck": "necrobinder-osty-summon-late",
+  "character": "necrobinder",
+  "tier": "A",
+  "scenario": "frontload",
+  "draw": "mixed",
+  "strategy": "package-policy",
+  "seed": 6041,
+  "evidence": "ESTIMATED",
+  "draw_pile": [
+    "DEFEND_NECROBINDER:0:3",
+    "SPUR:0:1",
+    "STRIKE_NECROBINDER:0:2",
+    "DEFEND_NECROBINDER:0:1",
+    "GRAVE_WARDEN:0:1",
+    "DEFEND_NECROBINDER:0:2",
+    "UNLEASH:1:1",
+    "UNLEASH:0:1",
+    "DEFEND_NECROBINDER:0:4",
+    "BODYGUARD:0:1",
+    "AFTERLIFE:0:1",
+    "FETCH:0:1",
+    "AFTERLIFE:0:2",
+    "STRIKE_NECROBINDER:0:1",
+    "SACRIFICE:1:1"
+  ],
+  "reshuffles": [
+    [
+      "SPUR:0:1",
+      "DEFEND_NECROBINDER:0:3",
+      "BODYGUARD:0:1",
+      "STRIKE_NECROBINDER:0:2",
+      "SACRIFICE:1:1",
+      "GRAVE_WARDEN:0:1",
+      "UNLEASH:1:1",
+      "DEFEND_NECROBINDER:0:4",
+      "DEFEND_NECROBINDER:0:2",
+      "FETCH:0:1",
+      "DEFEND_NECROBINDER:0:1",
+      "UNLEASH:0:1"
+    ]
+  ],
+  "decisions": [
+    {
+      "kind": "draw_insert",
+      "value": 10
+    }
+  ],
+  "turns": [
+    [
+      {
+        "card": "SPUR:0:1"
+      },
+      {
+        "card": "GRAVE_WARDEN:0:1"
+      },
+      {
+        "card": "STRIKE_NECROBINDER:0:2",
+        "target": "A"
+      }
+    ],
+    [
+      {
+        "card": "UNLEASH:1:1",
+        "target": "A"
+      },
+      {
+        "card": "UNLEASH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "BODYGUARD:0:1"
+      }
+    ],
+    [
+      {
+        "card": "SACRIFICE:1:1"
+      },
+      {
+        "card": "AFTERLIFE:0:1"
+      },
+      {
+        "card": "FETCH:0:1",
+        "target": "A"
+      },
+      {
+        "card": "AFTERLIFE:0:2"
+      },
+      {
+        "card": "SOUL:0:created-1"
+      },
+      {
+        "card": "SPUR:0:1"
+      }
+    ]
+  ]
+}

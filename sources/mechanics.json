@@ -1,0 +1,230 @@
+{
+  "characters": {
+    "ironclad": {
+      "rules": [
+        {
+          "name": "HP và Energy",
+          "rule": "Bloodletting mất 3 HP để nhận 2 Energy, hoặc 3 Energy khi nâng cấp.",
+          "evidence": [
+            "cards:BLOODLETTING"
+          ]
+        },
+        {
+          "name": "Exhaust",
+          "rule": "Card Exhaust rời vòng rút cho đến hết combat. Hiệu ứng từng card có thể tận dụng hành động này.",
+          "evidence": [
+            "keywords:EXHAUST",
+            "cards:DARK_EMBRACE"
+          ]
+        },
+        {
+          "name": "Hồi HP",
+          "rule": "Burning Blood hồi HP ở cuối combat theo mô tả relic.",
+          "evidence": [
+            "relics:BURNING_BLOOD"
+          ]
+        }
+      ],
+      "token_ids": [],
+      "power_ids": [
+        "STRENGTH",
+        "VULNERABLE",
+        "DARK_EMBRACE"
+      ],
+      "resource_limits": "UNKNOWN"
+    },
+    "silent": {
+      "rules": [
+        {
+          "name": "Discard và Sly",
+          "rule": "Survivor yêu cầu discard một card. Sly chơi card miễn phí nếu card bị discard khỏi tay trước khi lượt kết thúc.",
+          "evidence": [
+            "cards:SURVIVOR",
+            "keywords:SLY"
+          ]
+        },
+        {
+          "name": "Poison",
+          "rule": "Đối tượng bị Poison mất HP lúc bắt đầu lượt của nó. Poison giảm 1 mỗi lượt.",
+          "evidence": [
+            "powers:POISON"
+          ]
+        },
+        {
+          "name": "Shiv",
+          "rule": "Shiv gây 4 damage, hoặc 6 khi nâng cấp. Accuracy bổ sung damage cho Shiv.",
+          "evidence": [
+            "cards:SHIV",
+            "cards:ACCURACY"
+          ]
+        },
+        {
+          "name": "Relic khởi đầu",
+          "rule": "Ring of the Snake cho rút thêm 2 card khi bắt đầu combat.",
+          "evidence": [
+            "relics:RING_OF_THE_SNAKE"
+          ]
+        }
+      ],
+      "token_ids": [
+        "SHIV"
+      ],
+      "power_ids": [
+        "POISON",
+        "ACCURACY"
+      ],
+      "resource_limits": "UNKNOWN"
+    },
+    "defect": {
+      "rules": [
+        {
+          "name": "Orb slots",
+          "rule": "Defect bắt đầu với 3 slot. Channel đặt Orb vào slot trống đầu tiên. Khi đầy, Channel kích hoạt Orb đầu tiên để giải phóng chỗ.",
+          "evidence": [
+            "characters:DEFECT",
+            "glossary:CHANNELING"
+          ]
+        },
+        {
+          "name": "Evoke",
+          "rule": "Glossary của bản này chỉ định Evoke chung dùng Orb ở ngoài cùng bên phải. Dualcast kích hoạt Orb đó hai lần.",
+          "evidence": [
+            "glossary:EVOKE",
+            "cards:DUALCAST"
+          ]
+        },
+        {
+          "name": "Focus",
+          "rule": "Focus thay đổi hiệu lực Orb. Plasma được mô tả là ngoại lệ.",
+          "evidence": [
+            "powers:FOCUS",
+            "orbs:PLASMA_ORB"
+          ]
+        },
+        {
+          "name": "Relic khởi đầu",
+          "rule": "Cracked Core Channel 1 Lightning khi bắt đầu combat.",
+          "evidence": [
+            "relics:CRACKED_CORE"
+          ]
+        }
+      ],
+      "token_ids": [],
+      "power_ids": [
+        "FOCUS"
+      ],
+      "resource_limits": "UNKNOWN"
+    },
+    "regent": {
+      "rules": [
+        {
+          "name": "Stars",
+          "rule": "Venerate tạo 2 Stars, hoặc 3 khi nâng cấp. Chi phí Stars nằm trong star_cost và is_x_star_cost của card.",
+          "evidence": [
+            "cards:VENERATE"
+          ]
+        },
+        {
+          "name": "Forge",
+          "rule": "Lần Forge đầu combat đưa Sovereign Blade vào tay. Forge cộng damage cho Sovereign Blade.",
+          "evidence": [
+            "glossary:FORGE",
+            "cards:SOVEREIGN_BLADE"
+          ]
+        },
+        {
+          "name": "Relic khởi đầu",
+          "rule": "Divine Right cho 3 Stars khi bắt đầu combat.",
+          "evidence": [
+            "relics:DIVINE_RIGHT"
+          ]
+        }
+      ],
+      "token_ids": [
+        "SOVEREIGN_BLADE"
+      ],
+      "power_ids": [],
+      "resource_limits": "UNKNOWN"
+    },
+    "necrobinder": {
+      "rules": [
+        {
+          "name": "Summon Osty",
+          "rule": "Summon gọi Osty hoặc tăng Max HP của Osty nếu đã được gọi. Bodyguard có Summon 5, tăng lên 7 khi nâng cấp. Die For You để Osty nhận attack damage còn lại sau block.",
+          "evidence": [
+            "glossary:SUMMON",
+            "cards:BODYGUARD",
+            "powers:DIE_FOR_YOU"
+          ]
+        },
+        {
+          "name": "Unleash",
+          "rule": "Mô tả cơ bản ghi Osty gây 6 damage cộng HP hiện tại của Osty. Upgrade có delta calculationbase +3 trong nguồn; mô tả nâng cấp và thứ tự áp dụng modifier là UNKNOWN.",
+          "evidence": [
+            "cards:UNLEASH"
+          ]
+        },
+        {
+          "name": "Doom và Soul",
+          "rule": "Theo mô tả power, Doom giết đối tượng có HP không lớn hơn Doom ở cuối lượt địch. Soul rút 2 card, hoặc 3 khi nâng cấp.",
+          "evidence": [
+            "powers:DOOM",
+            "cards:SOUL"
+          ]
+        },
+        {
+          "name": "Relic khởi đầu",
+          "rule": "Bound Phylactery kích Summon 1 ở đầu lượt của người chơi.",
+          "evidence": [
+            "relics:BOUND_PHYLACTERY"
+          ]
+        }
+      ],
+      "token_ids": [
+        "SOUL"
+      ],
+      "power_ids": [
+        "DOOM",
+        "DIE_FOR_YOU"
+      ],
+      "resource_limits": "UNKNOWN"
+    }
+  },
+  "game_version": "v0.111.1",
+  "card_evidence": {
+    "UNLEASH": {
+      "scaling_formula": "Base description: Osty damage = 6 + current Osty HP, before unspecified modifiers."
+    },
+    "ACCURACY": {
+      "scaling_formula": "Adds 4 damage to Shiv damage; upgraded description adds 6."
+    },
+    "BLOODLETTING": {
+      "execution_logic": "Description: lose 3 HP and gain 2 Energy (3 upgraded)."
+    },
+    "BODYGUARD": {
+      "execution_logic": "Description: Summon 5 (7 upgraded). See glossary SUMMON for existing Osty."
+    },
+    "DUALCAST": {
+      "execution_logic": "Description: Evoke your rightmost Orb twice."
+    },
+    "VENERATE": {
+      "execution_logic": "Description: gain 2 Stars (3 upgraded)."
+    },
+    "SURVIVOR": {
+      "execution_logic": "Description: gain Block, then discard 1 card."
+    },
+    "ASHEN_STRIKE": {
+      "scaling_formula": "Description: 6 + 3 per card in Exhaust Pile; upgrade uses 4 per card, before unspecified modifiers."
+    },
+    "GRAND_FINALE": {
+      "conditions": "Draw Pile must be empty."
+    },
+    "COUNTDOWN": {
+      "triggers": "At the start of your turn, apply 6 Doom (9 upgraded) to a random enemy."
+    },
+    "KINGLY_PUNCH": {
+      "triggers": "Drawing this card increases its damage for this combat.",
+      "scaling_formula": "Description: starts at 8 damage and adds 4 per draw; upgrade starts at 10 and adds 6 per draw."
+    }
+  }
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "BLOCK",
+    "name": "Block",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "CARD_REWARD",
+    "name": "Card Reward",
+    "description": "UNKNOWN",
+    "category": "progression"
+  },
+  {
+    "id": "CHANNELING",
+    "name": "Channel",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "COOK",
+    "name": "Cook",
+    "description": "UNKNOWN",
+    "category": "mechanics"
+  },
+  {
+    "id": "DECK",
+    "name": "Deck",
+    "description": "UNKNOWN",
+    "category": "zones"
+  },
+  {
+    "id": "DISCARD_PILE",
+    "name": "Discard Pile",
+    "description": "UNKNOWN",
+    "category": "zones"
+  },
+  {
+    "id": "DRAW_PILE",
+    "name": "Draw Pile",
+    "description": "UNKNOWN",
+    "category": "zones"
+  },
+  {
+    "id": "ENERGY",
+    "name": "Energy",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "EVOKE",
+    "name": "Evoke",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "EXHAUST_PILE",
+    "name": "Exhausted Cards",
+    "description": "UNKNOWN",
+    "category": "zones"
+  },
+  {
+    "id": "FATAL",
+    "name": "Fatal",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "FORGE",
+    "name": "Forge",
+    "description": "UNKNOWN",
+    "category": "mechanics"
+  },
+  {
+    "id": "HIT_POINTS",
+    "name": "Hit Points",
+    "description": "UNKNOWN",
+    "category": "progression"
+  },
+  {
+    "id": "LINKED_REWARDS",
+    "name": "Linked Rewards",
+    "description": "UNKNOWN",
+    "category": "progression"
+  },
+  {
+    "id": "MONEY_POUCH",
+    "name": "Gold",
+    "description": "UNKNOWN",
+    "category": "progression"
+  },
+  {
+    "id": "POTION_SLOT",
+    "name": "Potion Slot",
+    "description": "UNKNOWN",
+    "category": "progression"
+  },
+  {
+    "id": "REPLAY",
+    "name": "Replay",
+    "description": "UNKNOWN",
+    "category": "mechanics"
+  },
+  {
+    "id": "ROOM_ANCIENT",
+    "name": "Ancient",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_BOSS",
+    "name": "Boss",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_ELITE",
+    "name": "Elite",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_ENEMY",
+    "name": "Enemy",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_EVENT",
+    "name": "Event",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_MERCHANT",
+    "name": "Shop",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_REST",
+    "name": "Rest Site",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "ROOM_TREASURE",
+    "name": "Treasure Room",
+    "description": "UNKNOWN",
+    "category": "rooms"
+  },
+  {
+    "id": "STUN",
+    "name": "Stun",
+    "description": "UNKNOWN",
+    "category": "combat"
+  },
+  {
+    "id": "SUMMON",
+    "name": "Summon",
+    "description": "UNKNOWN",
+    "category": "mechanics"
+  },
+  {
+    "id": "TRANSFORM",
+    "name": "Transform",
+    "description": "UNKNOWN",
+    "category": "mechanics"
+  }
+]
